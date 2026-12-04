@@ -1,6 +1,6 @@
 # mChen AI 军火库 · 海外 AI 与会员订阅指南
 
-官方商城：[https://mchenhub.me?from=61353](https://mchenhub.me?from=61353) ｜ 自动发货 ｜ 开通不成功全额退款
+官方商城：[https://mchenhub.me?from=61353](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm) ｜ 自动发货 ｜ 开通不成功全额退款
 
 ## 分组攻略导航
 
