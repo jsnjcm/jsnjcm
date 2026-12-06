@@ -1,5 +1,7 @@
 # mChen AI 军火库 · 海外 AI 与会员订阅指南
 
+**本仓库为 mChen AI 军火库（mchenhub.me）GitHub 主页导航索引**，集中索引海外主流 AI 与效率工具会员的中文选购指南、实时参考价格表、交付方式与防风控避坑仓库，涵盖 Gemini、Claude、ChatGPT/Codex、Grok/Cursor、Perplexity、HeyGen、Muse AI、Canva、可灵与 Office 365。
+
 官方商城：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm) ｜ 自动发货 ｜ 开通不成功全额退款
 
 ## 分组攻略导航
