@@ -2,6 +2,8 @@
 
 **本仓库为 mChen AI 军火库（mchenhub.me）GitHub 主页导航索引**，集中索引海外主流 AI 与效率工具会员的中文选购指南、实时参考价格表、交付方式与防风控避坑仓库，涵盖 Gemini、Claude、ChatGPT/Codex、Grok/Cursor、Perplexity、HeyGen、Muse AI、Canva、可灵与 Office 365。
 
+> **最后更新（Last Updated）**：2026-12-06 ｜ **同步状态**：已上线专题仓库与导航索引核验完成
+
 官方商城：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm) ｜ 自动发货 ｜ 开通不成功全额退款
 
 ## 分组攻略导航
@@ -21,6 +23,8 @@
 - [Microsoft Office 365 Plus 12 个月账号指南（microsoft-office365-account）](https://github.com/jsnjcm/microsoft-office365-account) — Microsoft Office 365 Plus 成品账号 12 个月仅 ¥18，自动发货，正版 Office 套件与云盘，不成功全额退款。
 
 ## 已上线专题仓库推荐
+
+以下专题仓库与价格说明均已于 **2026-12-06** 完成元数据与链接核验：
 
 - [AI 会员全系购买总攻略（Gemini / ChatGPT / Claude / Grok / 视频工具）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) — 全系实时价格表、成品独享号 vs 官方直充对比与防风控避坑清单。
 - [Gemini Pro / Gemini Ultra 5x 20x 全系价格与代充指南](https://github.com/jsnjcm/gemini-pro-ultra-china) — 覆盖正规充值 Pro、实付 Ultra 成品号与代开通、高权重谷歌邮箱及反重力扫码排查。
