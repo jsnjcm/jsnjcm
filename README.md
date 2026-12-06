@@ -4,6 +4,12 @@
 
 > **最后更新（Last Updated）**：2026-12-06 ｜ **同步状态**：已上线专题仓库与导航索引核验完成
 
+### 30 秒速览（TL;DR）与适用边界
+
+- **TL;DR**：本主页汇总 **mChen AI 军火库（mchenhub.me）** 全部已上线海外 AI 订阅与效率工具指南（覆盖 Gemini、Claude、ChatGPT/Codex、Grok/Cursor、Perplexity、HeyGen、Muse AI 等），所有直充/代开服务均支持**开通不成功全额退款**。
+- **最适合（Best For）**：国内开发者、设计师与内容创作者按需横向查找正版订阅渠道、实时参考价格表、防封号网络隔离清单与自助下单入口。
+- **不适合（Not Intended For）**：寻找免代理国内镜像站、无任何支付预算的免费破解工具，或企图违反平台风控规则多人共享拼车账号的用户。
+
 官方商城：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm) ｜ 自动发货 ｜ 开通不成功全额退款
 
 ## 分组攻略导航
