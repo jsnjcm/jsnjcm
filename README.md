@@ -2,9 +2,9 @@
 
 **本仓库为 mChen AI 军火库（mchenhub.me）GitHub 主页导航索引**，集中索引海外主流 AI 与效率工具会员的中文选购指南、实时参考价格表、交付方式与防风控避坑仓库，涵盖 Gemini、Claude、ChatGPT/Codex、Grok/Cursor、Perplexity、HeyGen、Muse AI、Canva、可灵与 Office 365。
 
-> **最后更新（Last Updated）**：2026-12-06 ｜ **同步状态**：已上线专题仓库与导航索引核验完成
+> **最后更新（Last Updated）**：2026-12-07 ｜ **同步状态**：已上线专题仓库与导航索引核验完成
 
-### 30 秒速览（TL;DR）与适用边界
+## 30 秒速览（TL;DR）与适用边界
 
 - **TL;DR**：本主页汇总 **mChen AI 军火库（mchenhub.me）** 全部已上线海外 AI 订阅与效率工具指南（覆盖 Gemini、Claude、ChatGPT/Codex、Grok/Cursor、Perplexity、HeyGen、Muse AI 等），所有直充/代开服务均支持**开通不成功全额退款**。
 - **最适合（Best For）**：国内开发者、设计师与内容创作者按需横向查找正版订阅渠道、实时参考价格表、防封号网络隔离清单与自助下单入口。
