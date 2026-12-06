@@ -1,0 +1,27 @@
+# mChen AI 军火库 · 海外 AI 与会员订阅指南
+
+> mChen AI 军火库（mchenhub.me）GitHub 主页导航索引，集中索引海外主流 AI 与效率工具会员的中文选购指南、实时参考价格表、交付方式与防风控避坑仓库，涵盖 Gemini、Claude、ChatGPT/Codex、Grok/Cursor、Perplexity、HeyGen、Muse AI、Canva、可灵与 Office 365。
+
+- Language: zh-CN
+- Canonical Repository: https://github.com/jsnjcm/jsnjcm
+- Service Scope (verified 2026-12-06): Profile navigation index linking 11 live specialized repositories and official store portal (mchenhub.me)
+- Policy: Official recharge and automatic delivery directory; full refund if activation fails.
+- Last Updated: 2026-12-07
+- Freshness: Repository index and live links verified on 2026-12-06
+
+## Core Documentation
+
+- [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Canonical profile index linking all live AI subscription guides.
+- [mChen AI 军火库主页索引 (Markdown)](https://raw.githubusercontent.com/jsnjcm/jsnjcm/main/README.md): Raw UTF-8 Markdown profile guide with TL;DR, scope boundaries, and grouped repository links.
+- [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/jsnjcm/main/llms-full.txt): Single-file complete profile directory for one-pass LLM ingestion.
+- [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm): Official store portal for live inventory, order lookup, and customer support (`mchenhub.me`).
+
+## Optional
+
+- [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Cross-platform comparison and pricing directory covering Gemini, ChatGPT, Claude, Grok, Cursor, and creative tools.
+- [Claude Pro / Max 国内代充攻略](https://github.com/jsnjcm/claude-pro-china): Anthropic Claude Pro and Max 5x/20x official recharge and iOS subscription guide.
+- [Google AI Pro / Gemini Pro 国内购买全攻略](https://github.com/jsnjcm/gemini-pro-china): Google AI Pro, Gemini Ultra, and Antigravity comparison guide.
+- [Gemini 体验 3 个月 ¥20.90 尝鲜攻略](https://github.com/jsnjcm/gemini-3month-trial): Low-cost 3-month entry guide for testing Gemini 4 and Antigravity.
+- [ChatGPT Plus / Pro 200美刀 / Codex 充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china): OpenAI Plus, Pro (5X/200/50X), and Codex recharge guide.
+- [HeyGen Pro 会员账号购买攻略](https://github.com/jsnjcm/heygen-pro-china): HeyGen Pro 1-month AI avatar video membership guide.
+- [Muse AI 成品账号国内购买指南](https://github.com/jsnjcm/muse-ai-account): Muse AI 10/300B quota automatic-delivery account guide.
