@@ -17,6 +17,7 @@
 - [30 秒速览（TL;DR）与适用边界](#30-秒速览tldr与适用边界)
 - [国内怎么买海外 AI 会员？分组攻略导航](#国内怎么买海外-ai-会员分组攻略导航)
 - [哪些海外 AI 订阅专题仓库已上线？专题仓库推荐](#哪些海外-ai-订阅专题仓库已上线专题仓库推荐)
+- [常见问题与报错排查（FAQ）](#常见问题与报错排查faq)
 
 ## 国内怎么买海外 AI 会员？分组攻略导航
 
@@ -45,6 +46,21 @@
 - [ChatGPT Plus / Pro 200 美刀 / Codex 点数充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china) — 涵盖 GPT Plus 成品号、官方直充、GPT GO、ChatGPT Pro 5X/200/50X 及 Codex 点数充值。
 - [HeyGen Pro AI 数字人视频生成会员购买攻略](https://github.com/jsnjcm/heygen-pro-china) — HeyGen Pro 1 个月会员账号购买指南，支持 AI 数字人生成与多语言口型同步。
 - [Muse AI 10/300 亿超大额度成品账号购买攻略](https://github.com/jsnjcm/muse-ai-china) — Muse AI 10/300 亿额度成品号 ¥12 自动发货，发货异常全额退款。
+
+## 常见问题与报错排查（FAQ）
+
+### 提示 "此优惠不适用于您的地区" 或 "Your country is not supported" 怎么办？
+
+访问 Google AI Pro、Claude 或 ChatGPT 出现 `"此优惠不适用于您的地区"` / `"Your country is not supported"` 时，先用 `curl -s https://www.cloudflare.com/cdn-cgi/trace` 核对全局代理出口地区是否固定为美/日等支持区域，再按需在 [gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china) 或 [claude-pro-china](https://github.com/jsnjcm/claude-pro-china) 选择对应成品号或直充方案。
+
+### 报错 "Something went wrong" 或绑卡被拒怎么办？
+
+海外 AI 平台提示 `"Something went wrong"` 多数源于共享机场 IP 复用过高，而绑卡被拒则源于国内卡段风控。请切换静态住宅 IP 与独立浏览器 Profile，并改用对应专题仓库中的官方直充或成品独享号，所有直充/代开开通不成功均支持 100% 全额退款。
+
+### 收到成品账号需要 2FA 动态验证码或遇到首登扫码怎么解决？
+
+带有 2FA 密钥的成品账号可直接前往 [mChen AI 军火库官网](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm) 顶部「2FA生成」粘贴密钥实时取码；若遇到谷歌账号首登扫码或反重力（Antigravity）扫码卡住，可参考 [gemini-3month-trial](https://github.com/jsnjcm/gemini-3month-trial) 中的 ¥69 谷歌疑难杂症解决服务。
+
 
 ```bash
 # 登录任意海外 AI 订阅账号前，先验证全局代理出口 IP 与国家地区是否稳定
