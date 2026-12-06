@@ -12,7 +12,13 @@
 
 官方商城：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm) ｜ 自动发货 ｜ 开通不成功全额退款
 
-## 分组攻略导航
+## 目录
+
+- [30 秒速览（TL;DR）与适用边界](#30-秒速览tldr与适用边界)
+- [国内怎么买海外 AI 会员？分组攻略导航](#国内怎么买海外-ai-会员分组攻略导航)
+- [哪些海外 AI 订阅专题仓库已上线？专题仓库推荐](#哪些海外-ai-订阅专题仓库已上线专题仓库推荐)
+
+## 国内怎么买海外 AI 会员？分组攻略导航
 
 - [Gemini 代开 3 个月低价尝鲜攻略（gemini-3month-trial）](https://github.com/jsnjcm/gemini-3month-trial) — Gemini 代开 3 个月 ¥20.50 自动发货：国内低价尝鲜 Gemini Pro、Gemini 4 模型与反重力 Antigravity，开通不成功全额退款。
 - [Google AI Pro / Gemini Pro / Ultra 国内开通指南（gemini-pro-china）](https://github.com/jsnjcm/gemini-pro-china) — Google AI Pro / Gemini Pro / Gemini Ultra 国内开通指南：解决地区不可用、绑卡被拒与 IP 风控，附完整套餐价格表与不成功退款说明。
@@ -28,7 +34,7 @@
 - [YouTube Premium 会员月费 CDK 开通指南（youtube-premium-china）](https://github.com/jsnjcm/youtube-premium-china) — 国内怎么开通 YouTube Premium 油管会员？月费 CDK 自动发货，享受去广告、息屏后台播放与 YouTube Music，开通不成功全额退款。
 - [Microsoft Office 365 Plus 12 个月账号指南（microsoft-office365-account）](https://github.com/jsnjcm/microsoft-office365-account) — Microsoft Office 365 Plus 成品账号 12 个月仅 ¥18，自动发货，正版 Office 套件与云盘，不成功全额退款。
 
-## 已上线专题仓库推荐
+## 哪些海外 AI 订阅专题仓库已上线？专题仓库推荐
 
 以下专题仓库与价格说明均已于 **2026-12-06** 完成元数据与链接核验：
 
@@ -39,3 +45,8 @@
 - [ChatGPT Plus / Pro 200 美刀 / Codex 点数充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china) — 涵盖 GPT Plus 成品号、官方直充、GPT GO、ChatGPT Pro 5X/200/50X 及 Codex 点数充值。
 - [HeyGen Pro AI 数字人视频生成会员购买攻略](https://github.com/jsnjcm/heygen-pro-china) — HeyGen Pro 1 个月会员账号购买指南，支持 AI 数字人生成与多语言口型同步。
 - [Muse AI 10/300 亿超大额度成品账号购买攻略](https://github.com/jsnjcm/muse-ai-china) — Muse AI 10/300 亿额度成品号 ¥12 自动发货，发货异常全额退款。
+
+```bash
+# 登录任意海外 AI 订阅账号前，先验证全局代理出口 IP 与国家地区是否稳定
+curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
+```
