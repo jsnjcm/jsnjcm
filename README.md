@@ -2,7 +2,7 @@
 
 **本仓库为 mChen AI 军火库（mchenhub.me）GitHub 主页导航索引**，集中索引海外主流 AI 与效率工具会员的中文选购指南、实时参考价格表、交付方式与防风控避坑仓库，涵盖 Gemini、Claude、ChatGPT/Codex、Grok/Cursor、Perplexity、HeyGen、Muse AI、Canva、可灵与 Office 365。
 
-> **最后更新（Last Updated）**：2026-12-07 ｜ **同步状态**：已上线专题仓库与导航索引核验完成
+> **最后更新（Last Updated）**：2026-12-08 ｜ **同步状态**：已上线专题仓库、实时价格与 live 链接核验完成
 
 ## 30 秒速览（TL;DR）与适用边界
 
@@ -36,31 +36,31 @@ flowchart LR
     MediaRepos --> Check
 ```
 
-- [Gemini 代开 3 个月低价尝鲜攻略（gemini-3month-trial）](https://github.com/jsnjcm/gemini-3month-trial) — Gemini 代开 3 个月 ¥20.50 自动发货：国内低价尝鲜 Gemini Pro、Gemini 4 模型与反重力 Antigravity，开通不成功全额退款。
+- [Gemini 代开 3 个月低价尝鲜攻略（gemini-3month-trial）](https://github.com/jsnjcm/gemini-3month-trial) — Gemini 代开 3 个月 ¥22.90 自动发货：国内低价尝鲜 Gemini Pro、Gemini 4 模型与反重力 Antigravity，开通不成功全额退款。
 - [Google AI Pro / Gemini Pro / Ultra 国内开通指南（gemini-pro-china）](https://github.com/jsnjcm/gemini-pro-china) — Google AI Pro / Gemini Pro / Gemini Ultra 国内开通指南：解决地区不可用、绑卡被拒与 IP 风控，附完整套餐价格表与不成功退款说明。
 - [Claude Pro / Claude Max 5x 20x 国内直充与 iOS 订阅攻略（claude-pro-china）](https://github.com/jsnjcm/claude-pro-china) — 国内怎么订阅 Claude Pro 与 Claude Max 5x/20x？官方直充与 iOS 渠道 CDK 自动充值，降低封号风控，开通不成功全额退款。
-- [ChatGPT Plus / Pro 5X 50X / Codex 国内开通指南（chatgpt-plus-china）](https://github.com/jsnjcm/chatgpt-plus-china) — 国内怎么开通 ChatGPT Plus、ChatGPT Pro 5X/50X、GPT Go 与 Codex 点数？附官方直充与成品号价格表，不成功全额退款。
+- [ChatGPT Plus / Pro 5X 50X / Codex 国内开通指南（chatgpt-plus-pro-codex-china）](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china) — 国内怎么开通 ChatGPT Plus、ChatGPT Pro 5X/50X、GPT Go 与 Codex 点数？附官方直充与成品号价格表，不成功全额退款。
 - [Grok · X Premium · Cursor 三合一会员开通攻略（grok-x-cursor-china）](https://github.com/jsnjcm/grok-x-cursor-china) — 国内开通 Grok、X(Twitter) Premium 与 Cursor 三合一订阅：一份费用解锁三项会员，附各档价格表与不成功退款说明。
-- [Muse AI 成品账号 10/300 亿额度购买指南（muse-ai-account）](https://github.com/jsnjcm/muse-ai-account) — Muse AI 成品账号低价购买，10/300 亿额度自动发货，累计售出 7700+，发货异常全额退款。
+- [Muse AI 成品账号 10/300 亿额度购买指南（muse-ai-account）](https://github.com/jsnjcm/muse-ai-account) — Muse AI 成品账号低价购买，10/300 亿额度自动发货（¥21.00），累计售出 7700+，发货异常全额退款。
 - [Perplexity Pro 7 天 AI 联网搜索体验攻略（perplexity-pro-china）](https://github.com/jsnjcm/perplexity-pro-china) — 国内怎么体验 Perplexity Pro？¥25 购买 7 天 Pro 体验账号，支持多模型切换与 AI 联网搜索，不成功全额退款。
-- [HeyGen Pro AI 数字人视频会员购买指南（heygen-pro-account）](https://github.com/jsnjcm/heygen-pro-account) — 国内怎么购买 HeyGen Pro 会员？1 个月成品会员账号自动发货，支持 AI 数字人生成与视频翻译，不成功全额退款。
-- [Canva Pro SLOT 年费会员代开通攻略（canva-pro-china）](https://github.com/jsnjcm/canva-pro-china) — Canva Pro SLOT 年费会员代开通 ¥66/年，质保 1 年，支持可画国际版全部 Pro 模板与 AI 设计功能，开通不成功全额退款。
-- [可灵 Kling AI Standard 账号购买指南（kling-ai-account）](https://github.com/jsnjcm/kling-ai-account) — 可灵 Kling AI Standard 1 个月账号 ¥51，含 660–1000 积分，质保 2 天，发货异常全额退款。
-- [CapCut Pro 国际版剪映会员购买指南（capcut-pro-account）](https://github.com/jsnjcm/capcut-pro-account) — CapCut Pro 国际版剪映个人版 1 个月会员 ¥28 自动发货，适合 TikTok 与海外短视频创作者，不成功全额退款。
-- [YouTube Premium 会员月费 CDK 开通指南（youtube-premium-china）](https://github.com/jsnjcm/youtube-premium-china) — 国内怎么开通 YouTube Premium 油管会员？月费 CDK 自动发货，享受去广告、息屏后台播放与 YouTube Music，开通不成功全额退款。
-- [Microsoft Office 365 Plus 12 个月账号指南（microsoft-office365-account）](https://github.com/jsnjcm/microsoft-office365-account) — Microsoft Office 365 Plus 成品账号 12 个月仅 ¥18，自动发货，正版 Office 套件与云盘，不成功全额退款。
+- [HeyGen Pro AI 数字人视频会员购买指南（heygen-pro-china）](https://github.com/jsnjcm/heygen-pro-china) — 国内怎么购买 HeyGen Pro 会员？1 个月成品会员账号自动发货（¥214.50），支持 AI 数字人生成与视频翻译，不成功全额退款。
+- [Canva Pro SLOT 年费会员代开通参考（全系购买总攻略）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) — Canva Pro SLOT 年费会员代开通 ¥66/年，质保 1 年，支持可画国际版全部 Pro 模板与 AI 设计功能，开通不成功全额退款（[官方商城实时下单](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)）。
+- [可灵 Kling AI Standard 账号购买参考（全系购买总攻略）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) — 可灵 Kling AI Standard 1 个月账号 ¥51，含 660–1000 积分，质保 2 天，发货异常全额退款（[官方商城实时下单](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)）。
+- [CapCut Pro 国际版剪映会员购买参考（全系购买总攻略）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) — CapCut Pro 国际版剪映个人版 1 个月会员 ¥28 自动发货，适合 TikTok 与海外短视频创作者，不成功全额退款（[官方商城实时下单](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)）。
+- [YouTube Premium 会员月费 CDK 开通参考（全系购买总攻略）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) — 国内怎么开通 YouTube Premium 油管会员？月费 CDK（¥58/月）自动发货，享受去广告、息屏后台播放与 YouTube Music，开通不成功全额退款（[官方商城实时下单](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)）。
+- [Microsoft Office 365 Plus 12 个月账号参考（全系购买总攻略）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) — Microsoft Office 365 Plus 成品账号 12 个月仅 ¥18，自动发货，正版 Office 套件与云盘，不成功全额退款（[官方商城实时下单](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)）。
 
 ## 哪些海外 AI 订阅专题仓库已上线？专题仓库推荐
 
-以下专题仓库与价格说明均已于 **2026-12-06** 完成元数据与链接核验：
+以下专题仓库与价格说明均已于 **2026-12-08** 完成元数据与 live 链接核验：
 
 - [AI 会员全系购买总攻略（Gemini / ChatGPT / Claude / Grok / 视频工具）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) — 全系实时价格表、成品独享号 vs 官方直充对比与防风控避坑清单。
 - [Gemini Pro / Gemini Ultra 5x 20x 全系价格与代充指南](https://github.com/jsnjcm/gemini-pro-ultra-china) — 覆盖正规充值 Pro、实付 Ultra 成品号与代开通、高权重谷歌邮箱及反重力扫码排查。
-- [反重力 Antigravity 体验 3 个月 ¥20.90 与风控避坑攻略](https://github.com/jsnjcm/gemini-3months-antigravity-china) — 对比官方免费版、学生价与 ¥20.90 三个月代开体验档，低试错成本上手 Gemini 4。
+- [反重力 Antigravity 体验 3 个月 ¥22.90 与风控避坑攻略](https://github.com/jsnjcm/gemini-3months-antigravity-china) — 对比官方免费版、学生价与 ¥22.90 三个月代开体验档，低试错成本上手 Gemini 4。
 - [Claude Pro / Max 5x 20x 实时价格与防封号选型指南](https://github.com/jsnjcm/claude-pro-max-china) — Claude Pro 官方直充月卡与 Claude Max iOS 渠道 CDK 自动充值选型参考。
 - [ChatGPT Plus / Pro 200 美刀 / Codex 点数充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china) — 涵盖 GPT Plus 成品号、官方直充、GPT GO、ChatGPT Pro 5X/200/50X 及 Codex 点数充值。
 - [HeyGen Pro AI 数字人视频生成会员购买攻略](https://github.com/jsnjcm/heygen-pro-china) — HeyGen Pro 1 个月会员账号购买指南，支持 AI 数字人生成与多语言口型同步。
-- [Muse AI 10/300 亿超大额度成品账号购买攻略](https://github.com/jsnjcm/muse-ai-china) — Muse AI 10/300 亿额度成品号 ¥12 自动发货，发货异常全额退款。
+- [Muse AI 10/300 亿超大额度成品账号购买攻略](https://github.com/jsnjcm/muse-ai-china) — Muse AI 10/300 亿额度成品号 ¥21.00 自动发货，发货异常全额退款。
 
 ### 官方平台定价基准与权威来源
 
@@ -93,5 +93,6 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ## 更新日志
 
+- **2026-12-08**：清理未上线子仓库 404 死链并改指已上线总攻略/官方商城，同步修复跨仓库价格漂移（`gemini-3month-trial` / `gemini-3months-antigravity-china` 统一为 ¥22.90，`muse-ai-china` 统一为 ¥21.00）。
 - **2026-12-07**：核验并同步 [mChen AI 军火库](https://mchenhub.me/?from=61353) 最新在售价格与库存状态；补充常见报错排查 FAQ、目录锚点、`llms-full.txt` 全量检索文档，以及各章节 Answer-First 结论先导与官方美元原价基准引用。
 - **2026-12-06**：优化首屏核心定义与 `30 秒速览（TL;DR）`，统一规范化链接与 `llms.txt` 机器可读索引。
