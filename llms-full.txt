@@ -30,6 +30,8 @@
 
 ## 国内怎么买海外 AI 会员？分组攻略导航
 
+按场景选择对应专题仓库即可获取实时价格与防封指南：代码研发重点看 **Claude Pro/Max（¥155–¥820）** 与 **ChatGPT/Codex（¥43–¥3,280）**，Gemini 4 尝鲜与主力选 **¥22.90 三个月体验** 或 **¥34–¥685 Pro/Ultra**，视频设计覆盖 **HeyGen（¥214.50）** 与 **Muse AI（¥21）**。
+
 - [Gemini 代开 3 个月低价尝鲜攻略（gemini-3month-trial）](https://github.com/jsnjcm/gemini-3month-trial) — Gemini 代开 3 个月 ¥20.50 自动发货：国内低价尝鲜 Gemini Pro、Gemini 4 模型与反重力 Antigravity，开通不成功全额退款。
 - [Google AI Pro / Gemini Pro / Ultra 国内开通指南（gemini-pro-china）](https://github.com/jsnjcm/gemini-pro-china) — Google AI Pro / Gemini Pro / Gemini Ultra 国内开通指南：解决地区不可用、绑卡被拒与 IP 风控，附完整套餐价格表与不成功退款说明。
 - [Claude Pro / Claude Max 5x 20x 国内直充与 iOS 订阅攻略（claude-pro-china）](https://github.com/jsnjcm/claude-pro-china) — 国内怎么订阅 Claude Pro 与 Claude Max 5x/20x？官方直充与 iOS 渠道 CDK 自动充值，降低封号风控，开通不成功全额退款。
