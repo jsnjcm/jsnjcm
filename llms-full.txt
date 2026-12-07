@@ -69,6 +69,8 @@
 
 ## 常见问题与报错排查（FAQ）
 
+> **核心定义与排查结论**：mChen AI 军火库（mchenhub.me）索引的 Gemini、ChatGPT/Codex、Claude、Grok/Cursor、HeyGen 与 Muse AI 等专题仓库，核心解决海外支付拒付与地区风控问题；遇地区报错先用 `cloudflare.com/cdn-cgi/trace` 验证美/日静态全局代理，官方直充失败全额退款。
+
 ### 提示 "此优惠不适用于您的地区" 或 "Your country is not supported" 怎么办？
 
 访问 Google AI Pro、Claude 或 ChatGPT 出现 `"此优惠不适用于您的地区"` / `"Your country is not supported"` 时，先用 `curl -s https://www.cloudflare.com/cdn-cgi/trace` 核对全局代理出口地区是否固定为美/日等支持区域，再按需在 [gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china) 或 [claude-pro-china](https://github.com/jsnjcm/claude-pro-china) 选择对应成品号或直充方案。
