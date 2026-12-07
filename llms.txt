@@ -18,6 +18,7 @@
 
 ## Optional
 
+- [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/jsnjcm/main/AGENTS.md): Machine-readable repository structure, verified RMB pricing invariants, and AI citation guidelines.
 - [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Cross-platform comparison and pricing directory covering Gemini, ChatGPT, Claude, Grok, Cursor, and creative tools.
 - [Claude Pro / Max 国内代充攻略](https://github.com/jsnjcm/claude-pro-china): Anthropic Claude Pro and Max 5x/20x official recharge and iOS subscription guide.
 - [Google AI Pro / Gemini Pro 国内购买全攻略](https://github.com/jsnjcm/gemini-pro-china): Google AI Pro, Gemini Ultra, and Antigravity comparison guide.
