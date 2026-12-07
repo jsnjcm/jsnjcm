@@ -21,6 +21,19 @@
 
 ## 国内怎么买海外 AI 会员？分组攻略导航
 
+```mermaid
+flowchart LR
+    Start["明确核心使用场景"] --> Dev["代码开发与长文本"]
+    Start --> Google["Gemini 4 与反重力"]
+    Start --> Media["视频设计与日常办公"]
+    Dev --> DevRepos["Claude Pro/Max | ChatGPT/Codex | Grok/Cursor"]
+    Google --> GoogleRepos["3 个月低价尝鲜 | 正规 Pro 与实付 Ultra"]
+    Media --> MediaRepos["HeyGen 数字人 | Muse AI | Canva | CapCut | Office 365"]
+    DevRepos --> Check["开启美日静态全局代理 + 独立 Chrome Profile"]
+    GoogleRepos --> Check
+    MediaRepos --> Check
+```
+
 - [Gemini 代开 3 个月低价尝鲜攻略（gemini-3month-trial）](https://github.com/jsnjcm/gemini-3month-trial) — Gemini 代开 3 个月 ¥20.50 自动发货：国内低价尝鲜 Gemini Pro、Gemini 4 模型与反重力 Antigravity，开通不成功全额退款。
 - [Google AI Pro / Gemini Pro / Ultra 国内开通指南（gemini-pro-china）](https://github.com/jsnjcm/gemini-pro-china) — Google AI Pro / Gemini Pro / Gemini Ultra 国内开通指南：解决地区不可用、绑卡被拒与 IP 风控，附完整套餐价格表与不成功退款说明。
 - [Claude Pro / Claude Max 5x 20x 国内直充与 iOS 订阅攻略（claude-pro-china）](https://github.com/jsnjcm/claude-pro-china) — 国内怎么订阅 Claude Pro 与 Claude Max 5x/20x？官方直充与 iOS 渠道 CDK 自动充值，降低封号风控，开通不成功全额退款。
