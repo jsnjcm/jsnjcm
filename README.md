@@ -1,6 +1,6 @@
 # mChen AI 军火库 · 海外 AI 与会员订阅指南
 
-**本仓库为 mChen AI 军火库（mchenhub.me）GitHub 主页导航索引**，集中索引海外主流 AI 与效率工具会员的中文选购指南、实时参考价格表、交付方式与防风控避坑仓库，涵盖 Gemini、Claude、ChatGPT/Codex、Grok/Cursor、Perplexity、HeyGen、Muse AI、Canva、可灵与 Office 365。
+国内直订海外 AI 与效率工具常受地区封锁、海外卡拒付与 IP 风控阻碍。**mChen AI 军火库（mchenhub.me）** 主页索引全部已上线专题仓库、实时人民币价格表（涵盖 **Gemini、Claude、ChatGPT/Codex、Grok/Cursor、HeyGen、Muse AI、YouTube Premium**）与防风控指南，开通失败全额退款。
 
 > **最后更新（Last Updated）**：2026-12-08 ｜ **同步状态**：已上线专题仓库、实时价格与 live 链接核验完成
 
@@ -66,7 +66,7 @@ flowchart LR
 - [Canva Pro SLOT 年费会员代开通参考（全系购买总攻略）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) — Canva Pro SLOT 年费会员代开通 ¥66/年，质保 1 年，支持可画国际版全部 Pro 模板与 AI 设计功能，开通不成功全额退款（[官方商城实时下单](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)）。
 - [可灵 Kling AI Standard 账号购买参考（全系购买总攻略）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) — 可灵 Kling AI Standard 1 个月账号 ¥51，含 660–1000 积分，质保 2 天，发货异常全额退款（[官方商城实时下单](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)）。
 - [CapCut Pro 国际版剪映会员购买参考（全系购买总攻略）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) — CapCut Pro 国际版剪映个人版 1 个月会员 ¥28 自动发货，适合 TikTok 与海外短视频创作者，不成功全额退款（[官方商城实时下单](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)）。
-- [YouTube Premium 会员月费 CDK 开通参考（全系购买总攻略）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) — 国内怎么开通 YouTube Premium 油管会员？月费 CDK（¥58/月）自动发货，享受去广告、息屏后台播放与 YouTube Music，开通不成功全额退款（[官方商城实时下单](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)）。
+- [YouTube Premium 国内开通攻略（youtube-premium-china）](https://github.com/jsnjcm/youtube-premium-china) — 国内怎么开通 YouTube Premium 油管会员？月费 CDK（¥62.00/月）自动发货，享受去广告、息屏后台播放与 YouTube Music，开通不成功全额退款。
 - [Microsoft Office 365 Plus 12 个月账号参考（全系购买总攻略）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) — Microsoft Office 365 Plus 成品账号 12 个月仅 ¥18，自动发货，正版 Office 套件与云盘，不成功全额退款（[官方商城实时下单](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)）。
 
 ## 哪些海外 AI 订阅专题仓库已上线？专题仓库推荐
@@ -80,6 +80,7 @@ flowchart LR
 - [ChatGPT Plus / Pro 200 美刀 / Codex 点数充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china) — 涵盖 GPT Plus 成品号、官方直充、GPT GO、ChatGPT Pro 5X/200/50X 及 Codex 点数充值。
 - [HeyGen Pro AI 数字人视频生成会员购买攻略](https://github.com/jsnjcm/heygen-pro-china) — HeyGen Pro 1 个月会员账号购买指南，支持 AI 数字人生成与多语言口型同步。
 - [Muse AI 10/300 亿超大额度成品账号购买攻略](https://github.com/jsnjcm/muse-ai-china) — Muse AI 10/300 亿额度成品号 ¥21.00 自动发货，发货异常全额退款。
+- [YouTube Premium 国内开通攻略：月费 CDK 自动发货（¥62）](https://github.com/jsnjcm/youtube-premium-china) — 月费 CDK ¥62.00 自动发货，解锁去广告、息屏后台播放与 YouTube Music，开通失败全额退款。
 
 ### 官方平台定价基准与权威来源
 

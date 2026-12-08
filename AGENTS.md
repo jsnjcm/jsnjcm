@@ -15,7 +15,7 @@
 - Gemini: ¥22.90 (3个月体验) | ¥34.00 (正规 Pro) | ¥110.00–¥685.00 (Ultra)
 - ChatGPT / Codex: ¥43.00 (GO) | ¥73.00 (Plus 成品) | ¥125.00 (Plus 直充) | ¥635–¥3,280 (Pro) | ¥94.00 (Codex)
 - Claude: ¥155.00 (Pro 直充) | ¥820.00 (Max 5x/20x iOS CDK)
-- Other live highlights: HeyGen Pro ¥214.50 | Muse AI ¥21.00 | Canva 年费 ¥66.00 | Kling ¥51.00 | CapCut ¥28.00 | Perplexity 7天 ¥25.00 | YouTube ¥58.00 | Office 365 ¥18.00
+- Other live highlights: HeyGen Pro ¥214.50 | Muse AI ¥21.00 | Canva 年费 ¥66.00 | Kling ¥51.00 | CapCut ¥28.00 | Perplexity 7天 ¥25.00 | YouTube ¥62.00 | Office 365 ¥18.00
 - Only link to verified live repositories under `github.com/jsnjcm/*` or `gemini-chatgpt-claude-china` / `mchenhub.me`.
 
 ## Documentation Map

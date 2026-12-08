@@ -1,6 +1,6 @@
 # mChen AI 军火库 · 海外 AI 与会员订阅指南
 
-> mChen AI 军火库（mchenhub.me）GitHub 主页导航索引，集中索引海外主流 AI 与效率工具会员的中文选购指南、实时参考价格表、交付方式与防风控避坑仓库，涵盖 Gemini、Claude、ChatGPT/Codex、Grok/Cursor、Perplexity、HeyGen、Muse AI、Canva、可灵与 Office 365。
+> 国内直订海外 AI 与效率工具常受地区封锁、海外卡拒付与 IP 风控阻碍。mChen AI 军火库（mchenhub.me）主页索引全部已上线专题仓库、实时人民币价格表（涵盖 Gemini、Claude、ChatGPT/Codex、Grok/Cursor、HeyGen、Muse AI、YouTube Premium）与防风控指南，开通失败全额退款。
 
 - Language: zh-CN
 - Canonical Repository: https://github.com/jsnjcm/jsnjcm
@@ -27,3 +27,4 @@
 - [ChatGPT Plus / Pro 200美刀 / Codex 充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china): OpenAI Plus, Pro (5X/200/50X), and Codex recharge guide.
 - [HeyGen Pro 会员账号购买攻略](https://github.com/jsnjcm/heygen-pro-china): HeyGen Pro 1-month AI avatar video membership guide.
 - [Muse AI 成品账号国内购买指南](https://github.com/jsnjcm/muse-ai-account): Muse AI 10/300B quota automatic-delivery account guide.
+- [YouTube Premium 国内开通攻略](https://github.com/jsnjcm/youtube-premium-china): YouTube Premium monthly CDK (¥62.00) automatic-delivery guide.
