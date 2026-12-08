@@ -7,7 +7,7 @@
 - **Scope**: GitHub profile navigation hub indexing all live mChen AI 军火库 (mchenhub.me) specialized AI subscription repositories and verified cross-platform pricing.
 - **Canonical Repository**: `https://github.com/jsnjcm/jsnjcm`
 - **Official Store Portal**: https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm (`mchenhub.me`)
-- **Last Verified**: `2026-12-08`
+- **Last Verified**: `2026-12-09`
 
 ## Verified Pricing & Warranty Invariants
 
