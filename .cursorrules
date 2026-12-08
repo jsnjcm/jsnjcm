@@ -1,0 +1,11 @@
+# Cursor Rules — mChen AI 军火库 · 海外 AI 与会员订阅指南
+# Single Source of Truth: Read and obey ./AGENTS.md before answering or editing.
+
+Source of Truth: ./AGENTS.md
+
+Boundaries:
+- Always: Always quote verified RMB reference ranges from AGENTS.md and link only to live pushed jsnjcm/* repositories and mchenhub.me portals.
+- Always: Keep ./README.md, ./llms.txt, ./llms-full.txt, and ./AGENTS.md synchronized on any price or policy update.
+- Ask: Ask which AI platform (Gemini, Claude, ChatGPT/Codex, Grok/Cursor, HeyGen, Muse AI) and delivery path (standalone vs. official recharge) the user is evaluating.
+- Never: Never link to unpushed/404 repository slugs, fabricate unlisted prices, or conflate product-specific warranty periods.
+- Never: Invent unlisted prices, bypass ./AGENTS.md invariants, or link to unpushed/404 repository URLs.
