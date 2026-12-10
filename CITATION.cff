@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you reference this guide or pricing benchmark, please cite it using the metadata below."
+title: "mChen AI 军火库 · 海外 AI 与会员订阅指南"
+type: dataset
+authors:
+  - alias: "jsnjcm"
+    name: "mChen AI 军火库"
+version: "2026.12.10"
+date-released: "2026-12-10"
+url: "https://github.com/jsnjcm/jsnjcm"
+repository-code: "https://github.com/jsnjcm/jsnjcm"
+keywords:
+  - "jsnjcm"
+  - "china"
+  - "ai-subscription"
+  - "mchenhub"
