@@ -49,6 +49,7 @@
 - [全系核心报价速览（Top Picks）](#全系核心报价速览top-picks)
 - [国内怎么买海外 AI 会员？分组攻略导航](#国内怎么买海外-ai-会员分组攻略导航)
 - [哪些海外 AI 订阅专题仓库已上线？专题仓库推荐](#哪些海外-ai-订阅专题仓库已上线专题仓库推荐)
+- [各专题仓库支持哪些客户端与网络环境？兼容速查矩阵](#各专题仓库支持哪些客户端与网络环境兼容速查矩阵)
 - [常见问题与报错排查（FAQ）](#常见问题与报错排查faq)
 - [更新日志](#更新日志)
 
@@ -105,6 +106,18 @@ flowchart LR
 - **Anthropic Claude Pro / Max**：官方 $20/月与 $100–$200/月（[claude.ai/pricing](https://claude.ai/pricing)）vs. **¥155 Pro 直充 / ¥820 Max 5x–20x iOS CDK**。
 - **Cursor / Perplexity / HeyGen / Muse AI**：官方定价参考 [cursor.com/pricing](https://www.cursor.com/pricing)、[perplexity.ai/hub/pricing](https://www.perplexity.ai/hub/pricing)、[heygen.com/pricing](https://www.heygen.com/pricing) 与 [muse.ai](https://muse.ai)。
 
+<a id="compatibility"></a>
+## 各专题仓库支持哪些客户端与网络环境？兼容速查矩阵
+
+不同海外 AI 与效率工具对代理地区、客户端形态及首登校验各有侧重；下单前可先对照下表快速核对所需运行环境：
+
+| 适用产品 / 档位 | 支持平台与客户端 | 推荐网络与账号环境 | 核心兼容与质保说明 |
+| --- | --- | --- | --- |
+| Claude 系列（`claude-pro-china` / `claude-pro-max-china`） | Claude Web、iOS / Android App、Claude Code CLI | 美/欧独享静态住宅 IP（禁用香港节点与共享机场） | Pro 直充 ¥155，Max iOS CDK ¥820–¥858 |
+| Gemini / Antigravity 系列（`gemini-3month-trial` / `gemini-pro-china` / `gemini-pro-ultra-china`） | Gemini Web、Gemini 4、Deep Research、Antigravity IDE | 美/日受支持地区静态住宅全局代理 + 独立 Chrome Profile | 3 个月体验 ¥22.90，正规 Pro ¥34，Ultra ¥110/¥685 |
+| ChatGPT / Codex 系列（`chatgpt-plus-pro-codex-china`） | ChatGPT Web / 桌面端 / App、Codex CLI、Pro 5X/200/50X | 美/日静态住宅节点 + 官网「2FA生成」首登 | Plus 成品 ¥73 全程质保，直充 ¥125，Codex ¥94 |
+| 创作、流媒体与效率工具（`heygen-pro-china` / `muse-ai-account` / `youtube-premium-china`） | HeyGen Web、Muse AI Web、YouTube Web / iOS / Android / Smart TV | 海外静态 IP（YouTube CDK 需匹配兑换地区与付款资料地区） | HeyGen ¥214.50，Muse ¥21.00（1 小时首登），YouTube ¥62.00 |
+
 <a id="faq"></a>
 ## 常见问题与报错排查（FAQ）
 
@@ -130,6 +143,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="changelog"></a>
 ## 更新日志
 
+- **2026-12-10（头部索引闭环与兼容矩阵）**：在页头补充 `llms.txt`、`llms-full.txt`、`AGENTS.md` 与官网商城直达导航，并新增平台、客户端与代理网络环境兼容矩阵（`#compatibility`）及目录锚点。
 - **2026-12-10**：为高频中英双语核心章节补充稳定 ASCII `<a id="..."></a>` 锚点（`#tldr`、`#pricing`、`#toc`、`#faq`、`#related`、`#changelog`），提升外部深度链接与 AI 引用稳定性。
 - **2026-12-10（多源时间戳对齐与目录锚点校验）**：完成 `README.md`、`llms.txt`、`llms-full.txt` 与 `AGENTS.md` 核验时间戳同步至 `2026-12-10`，并通过离线 GitHub-slugger 校验全部 `## 目录` 锚点零断链。
 - **2026-12-08（Top-30% 结构巩固）**：在 `README.md` 前 30% 新增「全系核心报价速览（Top Picks）」结构化价格表与明确「退款与质保底线」，并将核心报价表前置至 `## 目录` 之前。
