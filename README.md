@@ -3,6 +3,7 @@
 国内直订海外 AI 与效率工具常受地区封锁、海外卡拒付与 IP 风控阻碍。**mChen AI 军火库（mchenhub.me）** 主页索引全部已上线专题仓库、实时人民币价格表（涵盖 **Gemini、Claude、ChatGPT/Codex、Grok/Cursor、HeyGen、Muse AI、YouTube Premium**）与防风控指南，开通失败全额退款。
 
 > **最后更新（Last Updated）**：2026-12-10 ｜ **同步状态**：已上线专题仓库、实时价格与 live 链接核验完成
+> **AI 索引与官网直达（Agent & Portal）**：[llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
 
 <a id="tldr"></a>
 ## 30 秒速览（TL;DR）与适用边界
