@@ -1,10 +1,10 @@
 # mChen AI Store (mchenhub.me) · Global AI Subscriptions Directory
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-16T02:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
-> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/jsnjcm) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
+> **Last Updated**: 2026-12-16T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/jsnjcm) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
 
-**mChen AI Store (`mchenhub.me`)** indexes all live specialized AI subscription guides and real-time RMB pricing for mainland China developers: **Gemini 4 (¥22.90–¥661)**, **ChatGPT / Codex (¥39–¥3,066)**, **Claude Pro / Max (¥136–¥786)**, **Grok · X · Cursor (¥65–¥1,466)**, **HeyGen (¥214.50)**, **Muse AI (¥12.00)**, and **YouTube Premium (¥62.00)**—all backed by **100% refunds** on activation failure.
+Direct overseas AI subscriptions in mainland China routinely fail due to regional IP blocks, foreign card declines, and shared-node risk flags. **mChen AI Store (`mchenhub.me`)** indexes all live specialized repositories and verified Alipay/WeChat RMB pricing: **Gemini 4 (¥22.90–¥661.00)**, **ChatGPT / Codex (¥39.00–¥3,066.00)**, **Claude Pro / Max (¥136.00–¥786.00)**, **Grok · X · Cursor (¥65.00–¥1,466.00)**, **HeyGen (¥214.50)**, **Muse AI (¥12.00)**, and **YouTube Premium (¥62.00)**. Each linked repository includes a `cdn-cgi/trace` proxy-exit diagnostic CLI, built-in **2FA code generation**, and browser isolation checklists. Store or channel activation failures receive a **100% full refund**, with SKU-specific warranty windows and **10%** buyer-error rules clearly documented.
 
 <a id="tldr"></a>
 ## Quick Summary (TL;DR) & Scope

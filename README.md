@@ -1,9 +1,9 @@
 # mChen AI 军火库 · 海外 AI 与会员订阅指南
 
-国内直订海外 AI 与效率工具常受地区封锁、海外卡拒付与 IP 风控阻碍。**mChen AI 军火库（mchenhub.me）** 主页索引全部已上线专题仓库与实时人民币价格表——涵盖 **Gemini 4（¥22.90–¥661）**、**ChatGPT/Codex（¥39–¥3,066）**、**Claude Pro/Max（¥136–¥786）**、**Grok/Cursor（¥65–¥1,466）**、**HeyGen（¥214.50）**、**Muse AI（¥12.00）** 与 **YouTube Premium（¥62.00）**，开通失败全额退款。
+国内直订海外 AI 与效率工具常受地区封锁、海外信用卡拒付与动态节点风控阻碍。**mChen AI 军火库（mchenhub.me）** 主页索引全部已上线专题仓库与支持微信/支付宝的实时人民币价格表——涵盖 **Gemini 4（¥22.90–¥661.00）**、**ChatGPT/Codex（¥39.00–¥3,066.00）**、**Claude Pro/Max（¥136.00–¥786.00）**、**Grok/Cursor（¥65.00–¥1,466.00）**、**HeyGen（¥214.50）**、**Muse AI（¥12.00）** 与 **YouTube Premium（¥62.00）**。每个专题仓库均配套 `cdn-cgi/trace` 代理出口自检命令行、官网「2FA 生成」取码与防封号隔离清单。全站遵循**平台或通道原因开通失败 100% 全额退款**原则，各商品具体质保周期与 **10%** 买家错拍通道费以对应专题指南为准。
 
-> **最后更新（Last Updated）**：2026-12-15（`2026-12-15T14:00:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
-> **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/jsnjcm) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
+> **最后更新（Last Updated）**：2026-12-16（`2026-12-16T08:00:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
+> **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/jsnjcm) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
 > **语言 / Language**：**简体中文（主文档）** ｜ [English Guide (README.en.md)](./README.en.md)
 
 <a id="tldr"></a>
@@ -187,6 +187,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 本更新日志按时间倒序记录 mChen AI 军火库导航总库的价格核验、跨仓互链对齐及 SEO/GEO 结构升级，所有最新修订已同步至 `llms.txt` 与 `llms-full.txt`。
 
+- **2026-12-16（CC-BY-4.0 根许可证、首段 LSI 密度升级与全仓时间戳对齐）**：新增根目录 [`LICENSE`](./LICENSE)（`CC-BY-4.0`）以匹配 `CITATION.cff` 授权元数据；核验 `README.md` / `README.en.md` 体积远低于 GitHub 500 KiB 截断与 350 KiB 搜索上限，并将 `# H1` 下方首段扩展为 3–4 句无徽章干扰的高密度 LSI 声明句；同步更新 `README.md`、`README.en.md`、`llms.txt`、`llms-full.txt`、`AGENTS.md` 与 `CLAUDE.md` 时间戳。
 - **2026-12-15（表格关键词锚点优化与双语零孤立文档闭环）**：优化 `README.en.md` 与 `README.md` 价格及排障表格列头与下单锚文本（消除泛化 `[Order / View]` 与 `[查看 / 购买]` 单元格）；完成 `README.en.md` 官方核验来源英文化与关联仓库描述性锚点升级，并在 `AGENTS.md`、`CLAUDE.md`、`README.md` 与 `README.en.md` 补全 `README.en.md`、`llms-full.txt` 与 `CITATION.cff` 双向导航以消除孤立文档。
 - **2026-12-15（双语 README.en.md 与语言切换导航上线）**：新增英文版精简攻略 [`README.en.md`](./README.en.md) 并在 `README.md` 页头、`llms.txt` 与 `llms-full.txt` 同步上线中英文语言切换入口与最新核验时间戳，提升英文开发者检索与国际 AI 搜索引擎引用覆盖。
 - **2026-12-15（双语语义标题与首屏诊断命令前置）**：为全篇 `##` 标题补充标准英文语义标签（`Pricing` / `Comparison` / `Quick Start & HowTo` / `Compatibility` / `Refund & Warranty` / `FAQ` / `Sources` / `Changelog`）与统一 `<a id="..."></a>` 锚点并同步更新目录；在首屏 `## 30 秒速览（TL;DR）与适用边界` 前置可执行代理自检命令（`cloudflare.com/cdn-cgi/trace`），同步更新 `README.md`、`llms.txt` 与 `llms-full.txt`。
