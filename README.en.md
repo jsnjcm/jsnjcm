@@ -1,7 +1,7 @@
 # mChen AI Store (mchenhub.me) · Global AI Subscriptions Directory
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-15T19:55:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/jsnjcm) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
 
 **mChen AI Store (`mchenhub.me`)** indexes all live specialized AI subscription guides and real-time RMB pricing for mainland China developers: **Gemini 4 (¥22.90–¥661)**, **ChatGPT / Codex (¥39–¥3,066)**, **Claude Pro / Max (¥136–¥786)**, **Grok · X · Cursor (¥65–¥1,466)**, **HeyGen (¥214.50)**, **Muse AI (¥12.00)**, and **YouTube Premium (¥62.00)**—all backed by **100% refunds** on activation failure.
@@ -40,6 +40,29 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 - **Unified Refund Invariant**: 100% full refund (zero fees) if activation/delivery fails due to store or channel issues; 10% channel fee only for buyer errors or unused key returns.
 - **Order Security**: Guest orders require an **11+ character lookup password** (mobile number recommended); in-site **2FA Generator** available at `mchenhub.me`.
+
+<a id="comparison"></a>
+## Official Top-Up vs Dedicated Account vs 3-Month Trial: Quick Selection Matrix
+
+Across the **mChen AI Store (`mchenhub.me`)** directory, pick **3-Month / 7-Day Trials (¥22.90–¥25.00)** for low-cost evaluation, **Dedicated Accounts (¥12.00–¥366.00)** for instant card-free setup, or **Official Top-Ups / iOS CDKs (¥115.00–¥3,066.00)** to preserve your existing account history.
+
+| Fulfillment Model | Price Range (Verified) | Representative SKUs | Best-Fit Buyer |
+| --- | --- | --- | --- |
+| **Low-Cost Trial / Activation** | ¥12.00 – ¥25.00 | Gemini 3-Mo (¥22.90), Muse AI (¥12.00), Perplexity 7-Day (¥25.00) | Testing Gemini 4, Antigravity, or large-quota workflows cheaply |
+| **Dedicated Ready Account** | ¥54.00 – ¥366.00 | Official Gemini Pro (¥54), GPT Plus (¥77), Gemini Ultra (¥366), HeyGen (¥214.50) | Fast plug-and-play setup with isolated credentials & 2FA |
+| **Official Top-Up / CDK** | ¥39.00 – ¥3,066.00 | YouTube CDK (¥62), GPT Plus (¥115), Claude Pro (¥136), Claude Max (¥786), Grok/Cursor (¥65–¥1,466) | Retaining personal chat history, Workspace data, or coding projects |
+
+<a id="compatibility"></a>
+## Cross-Repository Client & Proxy Compatibility Matrix
+
+Each specialized repository in `jsnjcm/*` enforces distinct proxy region and login verification rules. Check the summary matrix below before opening any sub-guide or placing an order.
+
+| Repository Family | Supported Clients & Surfaces | Recommended Proxy & Account Setup | Core Benchmark & Warranty |
+| --- | --- | --- | --- |
+| **Claude (`claude-pro-china` / `claude-pro-max-china`)** | Claude Web, iOS/Android App, Claude Code CLI | Dedicated US/EU static residential IP (strictly no HK or shared airports) | Pro Top-Up ¥136; Max iOS CDK ¥786 |
+| **Gemini (`gemini-3month-trial` / `gemini-pro-china` / `gemini-pro-ultra-china`)** | Gemini Web, Gemini 4, Deep Research, Antigravity IDE | Supported US/JP static residential global proxy + isolated Chrome profile | 3-Mo Trial ¥22.90; Official Pro ¥54; Ultra ¥366/¥661 |
+| **ChatGPT (`chatgpt-plus-china` / `chatgpt-plus-pro-codex-china`)** | ChatGPT Web/Desktop/App, Codex CLI, Pro 5X/200/50X | US/JP static residential IP + in-site `2FA Generator` | Plus ¥77 full-term / ¥115 30-day warranty; Codex ¥88.50 |
+| **Creative & Media (`grok-x-cursor-china` / `heygen-pro-china` / `muse-ai-account` / `youtube-premium-china`)** | Grok/X/Cursor IDE, HeyGen Web, Muse Web, YouTube Web/App/TV | Clean overseas static IP (match YouTube CDK country to Google region) | Grok/Cursor ¥65–¥1,466; HeyGen ¥214.50; Muse ¥12 (1h); YouTube ¥62 |
 
 <a id="howto"></a>
 ## Quick Start: Order, Retrieve 2FA & Verify
