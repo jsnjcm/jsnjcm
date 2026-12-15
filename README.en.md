@@ -23,18 +23,18 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="pricing"></a>
 ## Verified RMB Pricing Table
 
-| Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
+| Product / Tier | Reference Price | Delivery | Highlights & Warranty | Repository Guide |
 | --- | --- | --- | --- | --- |
-| Gemini 3-Month Trial (Gemini 4 / Antigravity) | **¥22.90** | Auto-Delivery | Activation-only; 100% refund on failure | [Order / View](https://github.com/jsnjcm/gemini-3month-trial) |
-| Gemini Official-Paid Pro 1-Month Account | **¥54.00** | Auto-Delivery | 100% Gemini 4 compatible | [Order / View](https://github.com/jsnjcm/gemini-pro-china) |
-| Gemini Ultra 5x/20x (Account / Personal Activation) | **¥366.00 / ¥661.00** | Auto-Delivery | Legit paid non-bug Ultra quotas | [Order / View](https://github.com/jsnjcm/gemini-pro-ultra-china) |
-| Claude Pro Top-Up / Max 5x-20x iOS CDK | **¥136.00 / ¥786.00** | Top-Up / CDK | Applied to your account; heavy Claude Code support | [Order / View](https://github.com/jsnjcm/claude-pro-china) |
-| ChatGPT Plus (Dedicated Account / Official Top-Up) | **¥77.00 / ¥115.00** | Auto-Delivery | ¥77 full-term warranty; ¥115 30-day warranty | [Order / View](https://github.com/jsnjcm/chatgpt-plus-china) |
-| ChatGPT Pro $200 Top-Up / Codex Credits | **¥996.00 / ¥88.50** | Auto-Delivery | High-quota OpenAI Pro & Codex CLI credits | [Order / View](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china) |
-| Grok · X · Cursor 3-in-1 Monthly (8/30/100/200 USD) | **¥65.00–¥1,466.00** | Official Top-Up | One bundle for Grok, X Premium, and Cursor | [Order / View](https://github.com/jsnjcm/grok-x-cursor-china) |
-| HeyGen Pro 1-Month Account | **¥214.50** | Manual Delivery | AI avatar video generation & lip-sync | [Order / View](https://github.com/jsnjcm/heygen-pro-china) |
-| Muse AI Dedicated Account (10/300B Quota) | **¥12.00** | Auto-Delivery | 1-hour first-login verification warranty; 7,700+ sold | [Order / View](https://github.com/jsnjcm/muse-ai-account) |
-| YouTube Premium Monthly CDK | **¥62.00** | Auto-Delivery | Ad-free YouTube, background play & YouTube Music | [Order / View](https://github.com/jsnjcm/youtube-premium-china) |
+| Gemini 3-Month Trial (Gemini 4 / Antigravity) | **¥22.90** | Auto-Delivery | Activation-only; 100% refund on failure | [View Gemini 3-Month Guide](https://github.com/jsnjcm/gemini-3month-trial) |
+| Gemini Official-Paid Pro 1-Month Account | **¥54.00** | Auto-Delivery | 100% Gemini 4 compatible | [View Gemini Pro Guide](https://github.com/jsnjcm/gemini-pro-china) |
+| Gemini Ultra 5x/20x (Account / Personal Activation) | **¥366.00 / ¥661.00** | Auto-Delivery | Legit paid non-bug Ultra quotas | [View Gemini Ultra Guide](https://github.com/jsnjcm/gemini-pro-ultra-china) |
+| Claude Pro Top-Up / Max 5x-20x iOS CDK | **¥136.00 / ¥786.00** | Top-Up / CDK | Applied to your account; heavy Claude Code support | [View Claude Pro & Max Guide](https://github.com/jsnjcm/claude-pro-china) |
+| ChatGPT Plus (Dedicated Account / Official Top-Up) | **¥77.00 / ¥115.00** | Auto-Delivery | ¥77 full-term warranty; ¥115 30-day warranty | [View ChatGPT Plus Guide](https://github.com/jsnjcm/chatgpt-plus-china) |
+| ChatGPT Pro $200 Top-Up / Codex Credits | **¥996.00 / ¥88.50** | Auto-Delivery | High-quota OpenAI Pro & Codex CLI credits | [View ChatGPT Pro & Codex Guide](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china) |
+| Grok · X · Cursor 3-in-1 Monthly (8/30/100/200 USD) | **¥65.00–¥1,466.00** | Official Top-Up | One bundle for Grok, X Premium, and Cursor | [View Grok · X · Cursor Guide](https://github.com/jsnjcm/grok-x-cursor-china) |
+| HeyGen Pro 1-Month Account | **¥214.50** | Manual Delivery | AI avatar video generation & lip-sync | [View HeyGen Pro Guide](https://github.com/jsnjcm/heygen-pro-china) |
+| Muse AI Dedicated Account (10/300B Quota) | **¥12.00** | Auto-Delivery | 1-hour first-login verification warranty; 7,700+ sold | [View Muse AI Guide](https://github.com/jsnjcm/muse-ai-account) |
+| YouTube Premium Monthly CDK | **¥62.00** | Auto-Delivery | Ad-free YouTube, background play & YouTube Music | [View YouTube Premium Guide](https://github.com/jsnjcm/youtube-premium-china) |
 
 ### Official USD Benchmarks & Savings
 
