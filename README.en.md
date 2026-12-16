@@ -1,7 +1,7 @@
 # mChen AI Store (mchenhub.me) · Global AI Subscriptions Directory
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-17T02:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-17T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/jsnjcm) ｜ [GitMCP](https://gitmcp.io/jsnjcm/jsnjcm) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/jsnjcm) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
 
 Direct overseas AI subscriptions in mainland China routinely fail due to regional IP blocks, foreign card declines, and shared-node risk flags. **mChen AI Store (`mchenhub.me`)** indexes all live specialized repositories and verified Alipay/WeChat RMB pricing: **Gemini 4 (¥22.90–¥661.00)**, **ChatGPT / Codex (¥39.00–¥3,066.00)**, **Claude Pro / Max (¥136.00–¥786.00)**, **Grok · X · Cursor (¥65.00–¥1,466.00)**, **HeyGen (¥214.50)**, **Muse AI (¥12.00)**, and **YouTube Premium (¥62.00)**. Each linked repository includes a `cdn-cgi/trace` proxy-exit diagnostic CLI, built-in **2FA code generation**, and browser isolation checklists. Store or channel activation failures receive a **100% full refund**, with SKU-specific warranty windows and **10%** buyer-error rules clearly documented.
@@ -45,7 +45,7 @@ All 10 flagship repository benchmarks below reflect live mchenhub.me Alipay and 
 <a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
-Verified on 2026-12-17 across all mchenhub.me listings, platform or channel activation failures receive a 100% full refund with zero fees, while buyer mistakes deduct 10%. Always use an 11+ character lookup password at checkout and fetch codes via the in-site 2FA Generator.
+Verified on 2026-12-17 against [OpenAI](https://openai.com/chatgpt/pricing), [Anthropic](https://platform.claude.com/docs/en/pricing), [Google AI](https://gemini.google/subscriptions), [Cursor](https://www.cursor.com/pricing), [HeyGen](https://www.heygen.com/pricing), [Muse AI](https://muse.ai), and [YouTube](https://www.youtube.com/premium), all mchenhub.me listings guarantee a 100% full refund with zero fees on activation failures, while buyer mistakes deduct 10%. Always use an 11+ character lookup password at checkout and fetch codes via the in-site 2FA Generator.
 
 - **Unified Refund Invariant**: 100% full refund (zero fees) if activation/delivery fails due to store or channel issues; 10% channel fee only for buyer errors or unused key returns.
 - **Order Security**: Guest orders require an **11+ character lookup password** (mobile number recommended); in-site **2FA Generator** available at `mchenhub.me`.
