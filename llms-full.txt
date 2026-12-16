@@ -101,6 +101,7 @@ flowchart LR
 - [YouTube Premium 国内开通攻略（youtube-premium-china）](https://github.com/jsnjcm/youtube-premium-china) — 国内怎么开通 YouTube Premium 油管会员？月费 CDK（¥62.00/月）自动发货，享受去广告、息屏后台播放与 YouTube Music，开通不成功全额退款。
 - [Microsoft Office 365 Plus 12 个月账号参考（全系购买总攻略）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) — Microsoft Office 365 Plus 成品账号 12 个月仅 ¥18，自动发货，正版 Office 套件与云盘，不成功全额退款（[官方商城实时下单](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)）。
 
+<a id="vs-delivery-modes"></a>
 ### 官方直充 vs 独立成品号 vs CDK 自动充值怎么选？
 
 保住本人老号历史对话与项目上下文首选 **官方直充 / 代开通**（如 ChatGPT Plus 直充 ¥115、Claude Pro 直充 ¥136、Gemini Ultra 代开 ¥661）；追求低首月试错成本选 **独立成品独享号**（如 GPT Plus ¥77、Gemini 正规 Pro ¥54、Muse AI ¥12）；需要灵活随时充值则选 **CDK 卡密自动发货**（如 Claude Max ¥786、YouTube Premium ¥62）。
@@ -115,6 +116,7 @@ flowchart LR
 - **压低试错成本、快速跑通工作流**：首选 **GPT Plus 成品号（¥77.00）**、**Gemini 代开 3 个月（¥22.90）** 或 **Muse AI 10/300 亿成品号（¥12.00）**，避免外币卡拒付且开通失败全额退。
 - **随时自助兑换、免人工等待**：选购 **Claude Max iOS CDK（¥786.00）**、**Codex 点数（¥88.50）** 或 **YouTube Premium CDK（¥62.00）**，付款后在官网「订单查询」即时提卡生效。
 
+<a id="howto-steps"></a>
 ### 三步完成海外 AI 会员下单、提卡与 2FA 首登
 
 按「美/日静态全局代理自检 → 填写 11 位以上手机号下单 → 站内订单查询提卡与 2FA 取码首登」三步即可完成海外 AI 会员激活，平台或通道原因开通失败 100% 全额退款。
@@ -139,6 +141,7 @@ flowchart LR
 - [Muse AI 10/300 亿超大额度成品账号购买攻略](https://github.com/jsnjcm/muse-ai-china) — Muse AI 10/300 亿额度成品号 ¥12.00 自动发货，发货异常全额退款。
 - [YouTube Premium 国内开通攻略：月费 CDK 自动发货（¥62）](https://github.com/jsnjcm/youtube-premium-china) — 月费 CDK ¥62.00 自动发货，解锁去广告、息屏后台播放与 YouTube Music，开通失败全额退款。
 
+<a id="official-benchmarks"></a>
 ### 官方平台定价基准与权威来源
 
 各专题仓库的省钱比例均于 **2026-12-16** 对照 OpenAI、Anthropic、Google、Cursor、HeyGen、Muse 与 YouTube 官方公开定价页核验（按 1 USD ≈ 7.25 RMB 估算）：
@@ -165,14 +168,17 @@ flowchart LR
 
 > **核心定义与排查结论**：mChen AI 军火库（mchenhub.me）索引的 Gemini、ChatGPT/Codex、Claude、Grok/Cursor、HeyGen 与 Muse AI 等专题仓库，核心解决海外支付拒付与地区风控问题；遇地区报错先用 `cloudflare.com/cdn-cgi/trace` 验证美/日静态全局代理，官方直充失败全额退款。
 
+<a id="faq-country-blocked"></a>
 ### 提示 "此优惠不适用于您的地区" 或 "Your country is not supported" 怎么办？
 
 访问 Google AI Pro、Claude 或 ChatGPT 出现 `"此优惠不适用于您的地区"` / `"Your country is not supported"` 时，先用 `curl -s https://www.cloudflare.com/cdn-cgi/trace` 核对全局代理出口地区是否固定为美/日等支持区域，再按需在 [gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china) 或 [claude-pro-china](https://github.com/jsnjcm/claude-pro-china) 选择对应成品号或直充方案。
 
+<a id="faq-card-something-wrong"></a>
 ### 报错 "Something went wrong" 或绑卡被拒怎么办？
 
 海外 AI 平台提示 `"Something went wrong"` 多数源于共享机场 IP 复用过高，而绑卡被拒则源于国内卡段风控。请切换静态住宅 IP 与独立浏览器 Profile，并改用对应专题仓库中的官方直充或成品独享号，所有直充/代开开通不成功均支持 100% 全额退款。
 
+<a id="faq-2fa-qr-login"></a>
 ### 收到成品账号需要 2FA 动态验证码或遇到首登扫码怎么解决？
 
 带有 2FA 密钥的成品账号可直接前往 [mChen AI 军火库官网](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm) 顶部「2FA生成」粘贴密钥实时取码；若遇到谷歌账号首登扫码或反重力（Antigravity）扫码卡住，可参考 [gemini-3month-trial](https://github.com/jsnjcm/gemini-3month-trial) 中的 ¥44.50 谷歌疑难杂症解决服务。

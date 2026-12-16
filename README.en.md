@@ -40,6 +40,7 @@ All 10 flagship repository benchmarks below reflect live mchenhub.me Alipay and 
 | Muse AI Dedicated Account (10/300B Quota) | **¥12.00** | Auto-Delivery | 1-hour first-login verification warranty; 7,700+ sold | [View Muse AI Guide](https://github.com/jsnjcm/muse-ai-account) |
 | YouTube Premium Monthly CDK | **¥62.00** | Auto-Delivery | Ad-free YouTube, background play & YouTube Music | [View YouTube Premium Guide](https://github.com/jsnjcm/youtube-premium-china) |
 
+<a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
 Verified on 2026-12-16 across all mchenhub.me listings, platform or channel activation failures receive a 100% full refund with zero fees, while buyer mistakes deduct 10%. Always use an 11+ character lookup password at checkout and fetch codes via the in-site 2FA Generator.
@@ -84,10 +85,12 @@ Using any repository in the `jsnjcm/*` directory follows three steps verified on
 
 Verified on 2026-12-16, these master directory answers point domestic buyers directly to live inventory, guest order lookup (with 11+ character passwords), and the in-site 2FA Generator on `mchenhub.me`, plus the multi-platform comparison matrix covering all 12+ AI and media subscriptions.
 
+<a id="faq-stock-and-orders"></a>
 ### Where do I check real-time stock and place orders?
 
 Check real-time stock, place Alipay or WeChat orders, look up auto-delivered keys (with an 11+ character lookup password), and generate 6-digit 2FA codes directly at mChen AI Store (`mchenhub.me`), verified live on 2026-12-16 with 100% activation-failure refund protection and 16,000+ Plus top-ups fulfilled.
 
+<a id="faq-master-comparison-repo"></a>
 ### Which repository compares every AI tool side by side?
 
 Verified on 2026-12-16, `gemini-chatgpt-claude-china` provides side-by-side RMB vs. USD comparison tables across Gemini (¥22.90–¥661, 14,000+ trials sold), ChatGPT/Codex (¥39–¥3,066, 16,000+ Plus sold), Claude (¥136/¥786), Grok/Cursor (¥65–¥1,466), Perplexity (¥25), HeyGen (¥214.50), Muse (¥12, 7,700+ sold), and YouTube Premium (¥62.00) with refund rules.
