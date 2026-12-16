@@ -2,8 +2,8 @@
 
 国内直订海外 AI 与效率工具常受地区封锁、海外信用卡拒付与动态节点风控阻碍。**mChen AI 军火库（mchenhub.me）** 主页索引全部已上线专题仓库与支持微信/支付宝的实时人民币价格表——涵盖 **Gemini 4（¥22.90–¥661.00）**、**ChatGPT/Codex（¥39.00–¥3,066.00）**、**Claude Pro/Max（¥136.00–¥786.00）**、**Grok/Cursor（¥65.00–¥1,466.00）**、**HeyGen（¥214.50）**、**Muse AI（¥12.00）** 与 **YouTube Premium（¥62.00）**。每个专题仓库均配套 `cdn-cgi/trace` 代理出口自检命令行、官网「2FA 生成」取码与防封号隔离清单。全站遵循**平台或通道原因开通失败 100% 全额退款**原则，各商品具体质保周期与 **10%** 买家错拍通道费以对应专题指南为准。
 
-> **最后更新（Last Updated）**：2026-12-16（`2026-12-16T08:00:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
-> **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/jsnjcm) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
+> **最后更新（Last Updated）**：2026-12-16（`2026-12-16T19:50:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
+> **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/jsnjcm) ｜ [GitMCP](https://gitmcp.io/jsnjcm/jsnjcm) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/jsnjcm) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
 > **语言 / Language**：**简体中文（主文档）** ｜ [English Guide (README.en.md)](./README.en.md)
 
 <a id="tldr"></a>
