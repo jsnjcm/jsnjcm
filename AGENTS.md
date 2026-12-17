@@ -13,7 +13,7 @@
 
 - Primary Hub Domain: https://mchenhub.me (gateway: https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
 - Gemini: ¥22.90 (3个月体验) | ¥54.00 (正规 Pro) | ¥366.00–¥661.00 (Ultra)
-- ChatGPT / Codex: ¥39.00 (GO) | ¥77.00 (Plus 成品) | ¥115.00 (Plus 直充) | ¥616–¥3,066 (Pro) | ¥88.50 (Codex)
+- ChatGPT / Codex: ¥39.00 (GO) | ¥77.00 (Plus 成品) | ¥115.00 (Plus 直充) | ¥626–¥3,066 (Pro) | ¥88.50 (Codex)
 - Claude: ¥136.00 (Pro 直充) | ¥786.00 (Max 5x/20x iOS CDK)
 - Grok · X · Cursor 三合一: ¥65.00 (8刀 Plus) | ¥238.00 (30刀 Premium) | ¥741.00 (100刀 Super) | ¥1466.00 (200刀 Ultra) | GROK 普号 ¥12.00
 - Other live highlights: HeyGen Pro ¥214.50 | Muse AI ¥12.00 | Canva 年费 ¥66.00 | Kling ¥51.00 | CapCut ¥28.00 | Perplexity 7天 ¥25.00 | YouTube ¥62.00 | Office 365 ¥18.00
