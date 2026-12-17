@@ -1,7 +1,7 @@
 # mChen AI Store (mchenhub.me) · Global AI Subscriptions Directory
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-17T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-17T13:25:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/jsnjcm) ｜ [GitMCP](https://gitmcp.io/jsnjcm/jsnjcm) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/jsnjcm) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
 
 Direct overseas AI subscriptions in mainland China routinely fail due to regional IP blocks, foreign card declines, and shared-node risk flags. **mChen AI Store (`mchenhub.me`)** indexes all live specialized repositories and verified Alipay/WeChat RMB pricing: **Gemini 4 (¥22.90–¥661.00)**, **ChatGPT / Codex (¥39.00–¥3,066.00)**, **Claude Pro / Max (¥136.00–¥786.00)**, **Grok · X · Cursor (¥65.00–¥1,466.00)**, **HeyGen (¥214.50)**, **Muse AI (¥12.00)**, and **YouTube Premium (¥62.00)**. Each linked repository includes a `cdn-cgi/trace` proxy-exit diagnostic CLI, built-in **2FA code generation**, and browser isolation checklists. Store or channel activation failures receive a **100% full refund**, with SKU-specific warranty windows and **10%** buyer-error rules clearly documented.
@@ -39,7 +39,7 @@ All 10 flagship repository benchmarks below reflect live mchenhub.me Alipay and 
 | ChatGPT Pro $200 Top-Up / Codex Credits | **¥996.00 / ¥88.50** | Auto-Delivery | High-quota OpenAI Pro & Codex CLI credits | [View ChatGPT Pro & Codex Guide](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china) |
 | Grok · X · Cursor 3-in-1 Monthly (8/30/100/200 USD) | **¥65.00–¥1,466.00** | Official Top-Up | One bundle for Grok, X Premium, and Cursor | [View Grok · X · Cursor Guide](https://github.com/jsnjcm/grok-x-cursor-china) |
 | HeyGen Pro 1-Month Account | **¥214.50** | Manual Delivery | AI avatar video generation & lip-sync | [View HeyGen Pro Guide](https://github.com/jsnjcm/heygen-pro-china) |
-| Muse AI Dedicated Account (10/300B Quota) | **¥12.00** | Auto-Delivery | 1-hour first-login verification warranty; 7,700+ sold | [View Muse AI Guide](https://github.com/jsnjcm/muse-ai-account) |
+| Muse AI Finished Account (10/300B Quota) | **¥12.00** | 24/7 Auto-Delivery | 7,700+ orders fulfilled; strict 1-hour post-delivery first-login warranty | [Order Muse AI](https://mchenhub.me/item/442?from=61353) \| [Guide](https://github.com/jsnjcm/muse-ai-account) |
 | YouTube Premium Monthly CDK | **¥62.00** | Auto-Delivery | Ad-free YouTube, background play & YouTube Music | [View YouTube Premium Guide](https://github.com/jsnjcm/youtube-premium-china) |
 
 <a id="official-benchmarks"></a>
@@ -103,6 +103,8 @@ Verified on 2026-12-17, `gemini-chatgpt-claude-china` provides side-by-side RMB 
 ## Related Repositories
 
 Explore verified sibling guides across the `jsnjcm/*` catalog (synced 2026-12-17) for side-by-side RMB pricing from ¥12.00 to ¥3,066.00, static proxy isolation checklists, and vendor-specific troubleshooting covering OpenAI ChatGPT, Anthropic Claude, Google Gemini and Antigravity, Grok/Cursor, HeyGen, Muse AI, and YouTube Premium.
+
+> 🔥 **Featured Ready-to-Use Finished Account**: [**Muse AI Finished Account (10/300B Quota)**](https://mchenhub.me/item/442?from=61353) — **¥12.00** · **24/7 Auto-Delivery** · **7,700+ Orders Fulfilled** · In-site 2FA Generator & **1-Hour Post-Delivery First-Login Warranty** (100% full refund on delivery/login failure) | [View Muse AI Account Guide](https://github.com/jsnjcm/muse-ai-account)
 
 - [2026 All-in-One Overseas AI Membership Comparison Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
 - [Gemini Pro & Gemini Ultra 5x/20x China Activation Guide (¥54 / ¥366 / ¥661)](https://github.com/jsnjcm/gemini-pro-ultra-china)
