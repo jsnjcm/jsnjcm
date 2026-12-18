@@ -4,6 +4,7 @@
 
 本更新日志按时间倒序记录 mChen AI 军火库导航总库的价格核验、跨仓互链对齐及 SEO/GEO 结构升级，所有最新修订已同步至 `llms.txt` 与 `llms-full.txt`。
 
+- **2026-12-19（校准 Canva Pro ¥70.00/年实时售价并接入 `canva-pro-china` 互链）**：核验官网 `mchenhub.me/item/172` 实时报价，将 `README.md`、`README.en.md`、`AGENTS.md`、`SKILL.md` 与 `llms-full.txt` 中的 Canva Pro SLOT 年费售价统一校准为 **¥70.00/年（质保 1 年）**，并将原全系攻略跳转链接直接升级为 [`canva-pro-china`](https://github.com/jsnjcm/canva-pro-china) 专题仓库与 `item/172` 入口。
 - **2026-12-19（新增 `examples/` 可执行代理自检脚本并接入索引）**：在仓库新增跨平台 [`examples/check-proxy-exit.sh`](./examples/check-proxy-exit.sh) 与 [`examples/check-proxy-exit.ps1`](./examples/check-proxy-exit.ps1)（支持传入本地代理端口核验 `cloudflare.com/cdn-cgi/trace` 出口地区 `loc` 与 `warp=off` 状态），并在 `README.md`、`README.en.md`、`AGENTS.md`、`SKILL.md` 与 `llms.txt` 同步建链，重建 `llms-full.txt`。
 - **2026-12-19（新增 `SKILL.md` 技能发现清单与 YAML Frontmatter 元数据）**：在仓库根目录新增结构化 [`SKILL.md`](./SKILL.md)（包含 `name`、`description`、`license` 与 `metadata.last_verified` 等 YAML Frontmatter 字段、实时 RMB 报价不变量与 `cdn-cgi/trace` 代理诊断流程），并在 `README.md`、`README.en.md`、`AGENTS.md` 与 `llms.txt` 双向登记，同步重建 `llms-full.txt` 与刷新核验时间戳。
 - **2026-12-18（# H1 主关键词前置对齐与功能型维护/协议徽章同步）**：核验并对齐全仓 `# H1` 主关键词前缀（将年份标签后置以强化首词语义匹配），并在目录区下方统一配置非冗余的 `last-commit`、`CC-BY-4.0` 协议及官网保障功能型徽章，同步刷新 `README.md`、`README.en.md`、`llms.txt`、`llms-full.txt` 与 `CHANGELOG.md` 核验时间戳。
