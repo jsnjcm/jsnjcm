@@ -6,8 +6,8 @@
 - Canonical Repository: https://github.com/jsnjcm/jsnjcm
 - Service Scope (verified 2026-12-18): Profile navigation index linking live specialized repositories and official store portal (mchenhub.me)
 - Policy: Official recharge and automatic delivery directory; full refund if activation fails.
-- Last Updated: 2026-12-18T13:30:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-18T05:30:00Z
+- Last Updated: 2026-12-18T19:30:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-18T11:30:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation

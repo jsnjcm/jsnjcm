@@ -4,7 +4,7 @@
 
 每个专题仓库均配套 `cdn-cgi/trace` 代理出口自检命令行、官网「2FA 生成」取码与防封号隔离清单。全站遵循**平台或通道原因开通失败 100% 全额退款**原则，各商品具体质保周期与 **10%** 买家错拍通道费以对应专题指南为准。
 
-> **最后更新（Last Updated）**：2026-12-18（`2026-12-18T13:30:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
+> **最后更新（Last Updated）**：2026-12-18（`2026-12-18T19:30:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
 > **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/jsnjcm) ｜ [GitMCP](https://gitmcp.io/jsnjcm/jsnjcm) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/jsnjcm) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
 > **语言 / Language**：**简体中文（主文档）** ｜ [English Guide (README.en.md)](./README.en.md)
 
@@ -61,6 +61,11 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 - [仓库文件地图（Repository Map）](#repo-map)
 - [参考与官方核验来源（Sources）](#sources)
 - [更新日志（Changelog）](#changelog)
+
+[![jsnjcm 仓库最近提交](https://img.shields.io/github/last-commit/jsnjcm/jsnjcm?style=flat-square)](https://github.com/jsnjcm/jsnjcm/commits/main)
+[![jsnjcm 仓库协议 CC-BY-4.0](https://img.shields.io/github/license/jsnjcm/jsnjcm?style=flat-square)](./LICENSE)
+[![mChen AI 军火库官方商城](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
+[![开通不成功 100% 全额退款保障](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
 
 <a id="categories"></a>
 ## 国内怎么买海外 AI 会员？分组攻略导航（Categories）
@@ -220,8 +225,8 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 本更新日志按时间倒序记录 mChen AI 军火库导航总库的价格核验、跨仓互链对齐及 SEO/GEO 结构升级，所有最新修订已同步至 `llms.txt` 与 `llms-full.txt`。
 
+- **2026-12-18（# H1 主关键词前置对齐与功能型维护/协议徽章同步）**：核验并对齐全仓 `# H1` 主关键词前缀（将年份标签后置以强化首词语义匹配），并在目录区下方统一配置非冗余的 `last-commit`、`CC-BY-4.0` 协议及官网保障功能型徽章，同步刷新 `README.md`、`README.en.md`、`llms.txt`、`llms-full.txt` 与 `CHANGELOG.md` 核验时间戳。
 - **2026-12-18（Mermaid 节点与导语微片段提纯）**：将全仓 `Mermaid.js` 流程图节点标签精简为含显式产品实体、RMB 报价与退款结论的 5–7 词单行事实微片段（移除冗余换行与泛化标签），同步收紧超长章节导语首句并刷新 `README.md`、`README.en.md`、`llms.txt`、`llms-full.txt` 与 `CHANGELOG.md` 核验时间戳。
 - **2026-12-18（独立 CHANGELOG.md 剥离与 README 信号提纯）**：将长篇历史更新流水账剥离至根目录独立 [`CHANGELOG.md`](./CHANGELOG.md) 并在仓库文件地图与 `README.en.md` 双向建链（`README.md` 仅保留最近 3 条里程碑摘要），同时在 `.repomixignore` 中排除历史日志噪声并重建 `llms-full.txt`。
-- **2026-12-18（自然语言问句标题标准化与倒金字塔导语同步）**：将 `README.en.md` 与 `README.md` 核心章节及官方基准子标题统一重构为高检索意图自然语言问句（配合 `## 目录` 同步并清理残留历史核验日期），保留现有倒金字塔首段结论与 ASCII `<a id="..."></a>` 锚点，并同步重建 `llms-full.txt` 与更新 `llms.txt` 时间戳。
 
 > 📜 **完整历史记录**：查看 [CHANGELOG.md](./CHANGELOG.md) 获取全部历史价格校准与 GEO 优化记录。
