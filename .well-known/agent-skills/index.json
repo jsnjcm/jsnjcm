@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "jsnjcm",
+      "type": "skill-md",
+      "description": "国内直订海外 AI 与效率工具常受地区封锁、海外卡拒付与 IP 风控阻碍。mChen AI 军火库（mchenhub.me）主页索引全部已上线专题仓库、实时人民币价格表（涵盖 Gemini、Claude、ChatGPT/Codex、Grok/Cursor、HeyGen、Muse AI、YouTube Premium）与防风控指南，开通失败全额退款。 Scope: Profile navigation index linking live specialized repositories and official store portal (mchenhub.me) Use when querying verified RMB pricing, refund rules, or proxy diagnostics for jsnjcm/jsnjcm.",
+      "url": "https://raw.githubusercontent.com/jsnjcm/jsnjcm/main/SKILL.md",
+      "digest": "sha256:7f7669cd922efeb67a92fb76de607ee02e2bc72cfc5239ba2ad4a3c780c3bd1d"
+    }
+  ]
+}
