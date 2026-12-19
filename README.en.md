@@ -35,7 +35,7 @@ All 10 flagship repository benchmarks below reflect live mchenhub.me Alipay and 
 | --- | --- | --- | --- | --- |
 | Gemini 3-Month Trial (Gemini 4 / Antigravity) | **¥22.90** | Auto-Delivery | Activation-only; 100% refund on failure | [View Gemini 3-Month Guide](https://github.com/jsnjcm/gemini-3month-trial) |
 | Gemini Official-Paid Pro 1-Month Account | **¥54.00** | Auto-Delivery | 100% Gemini 4 compatible | [View Gemini Pro Guide](https://github.com/jsnjcm/gemini-pro-china) |
-| Gemini Ultra 5x/20x (Account / Personal Activation) | **¥366.00 / ¥661.00** | Auto-Delivery | Legit paid non-bug Ultra quotas | [View Gemini Ultra Guide](https://github.com/jsnjcm/gemini-pro-ultra-china) |
+| Gemini Ultra 5x/20x (Account / Personal Activation) | **¥326.00 / ¥661.00** | Auto-Delivery | Legit paid non-bug Ultra quotas | [View Gemini Ultra Guide](https://github.com/jsnjcm/gemini-pro-ultra-china) |
 | Claude Pro Top-Up / Max 5x-20x iOS CDK | **¥136.00 / ¥786.00** | Top-Up / CDK | Applied to your account; heavy Claude Code support | [View Claude Pro & Max Guide](https://github.com/jsnjcm/claude-pro-china) |
 | ChatGPT Plus (Dedicated Account / Official Top-Up) | **¥77.00 / ¥115.00** | Auto-Delivery | ¥77 full-term warranty; ¥115 30-day warranty | [View ChatGPT Plus Guide](https://github.com/jsnjcm/chatgpt-plus-china) |
 | ChatGPT Pro $200 Top-Up / Codex Credits | **¥996.00 / ¥88.50** | Auto-Delivery | High-quota OpenAI Pro & Codex CLI credits | [View ChatGPT Pro & Codex Guide](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china) |
@@ -57,12 +57,12 @@ Always use an 11+ character lookup password at checkout and fetch codes via the 
 <a id="comparison"></a>
 ## Should You Pick Official Top-Up, Dedicated Account, or 3-Month Trial?
 
-Verified on 2026-12-17, mChen AI Store (`mchenhub.me`) organizes SKUs into three clear tiers: ¥12.00–¥25.00 low-cost trials (Muse 7,700+ sold, Gemini 14,000+ sold), ¥54.00–¥366.00 ready accounts (GPT Plus ¥77, Gemini Pro ¥54), and ¥39.00–¥3,066.00 official top-ups preserving your own account history.
+Verified on 2026-12-17, mChen AI Store (`mchenhub.me`) organizes SKUs into three clear tiers: ¥12.00–¥25.00 low-cost trials (Muse 7,700+ sold, Gemini 14,000+ sold), ¥54.00–¥326.00 ready accounts (GPT Plus ¥77, Gemini Pro ¥54), and ¥39.00–¥3,066.00 official top-ups preserving your own account history.
 
 | Fulfillment Model | Price Range (Verified) | Representative SKUs | Best-Fit Buyer |
 | --- | --- | --- | --- |
 | **Low-Cost Trial / Activation** | ¥12.00 – ¥25.00 | Gemini 3-Mo (¥22.90), Muse AI (¥12.00), Perplexity 7-Day (¥25.00) | Testing Gemini 4, Antigravity, or large-quota workflows cheaply |
-| **Dedicated Ready Account** | ¥54.00 – ¥366.00 | Official Gemini Pro (¥54), GPT Plus (¥77), Gemini Ultra (¥366), HeyGen (¥214.50) | Fast plug-and-play setup with isolated credentials & 2FA |
+| **Dedicated Ready Account** | ¥54.00 – ¥326.00 | Official Gemini Pro (¥54), GPT Plus (¥77), Gemini Ultra (¥326), HeyGen (¥214.50) | Fast plug-and-play setup with isolated credentials & 2FA |
 | **Official Top-Up / CDK** | ¥39.00 – ¥3,066.00 | YouTube CDK (¥62), GPT Plus (¥115), Claude Pro (¥136), Claude Max (¥786), Grok/Cursor (¥65–¥1,466) | Retaining personal chat history, Workspace data, or coding projects |
 
 <a id="compatibility"></a>
@@ -73,7 +73,7 @@ Verified on 2026-12-17 across all `jsnjcm/*` repositories, each vendor enforces 
 | Repository Family | Supported Clients & Surfaces | Recommended Proxy & Account Setup | Core Benchmark & Warranty |
 | --- | --- | --- | --- |
 | **Claude (`claude-pro-china` / `claude-pro-max-china`)** | Claude Web, iOS/Android App, Claude Code CLI | Dedicated US/EU static residential IP (strictly no HK or shared airports) | Pro Top-Up ¥136; Max iOS CDK ¥786 |
-| **Gemini (`gemini-3month-trial` / `gemini-pro-china` / `gemini-pro-ultra-china`)** | Gemini Web, Gemini 4, Deep Research, Antigravity IDE | Supported US/JP static residential global proxy + isolated Chrome profile | 3-Mo Trial ¥22.90; Official Pro ¥54; Ultra ¥366/¥661 |
+| **Gemini (`gemini-3month-trial` / `gemini-pro-china` / `gemini-pro-ultra-china`)** | Gemini Web, Gemini 4, Deep Research, Antigravity IDE | Supported US/JP static residential global proxy + isolated Chrome profile | 3-Mo Trial ¥22.90; Official Pro ¥54; Ultra ¥326/¥661 |
 | **ChatGPT (`chatgpt-plus-china` / `chatgpt-plus-pro-codex-china`)** | ChatGPT Web/Desktop/App, Codex CLI, Pro 5X/200/50X | US/JP static residential IP + in-site `2FA Generator` | Plus ¥77 full-term / ¥115 30-day warranty; Codex ¥88.50 |
 | **Creative & Media (`grok-x-cursor-china` / `heygen-pro-china` / `muse-ai-account` / `youtube-premium-china`)** | Grok/X/Cursor IDE, HeyGen Web, Muse Web, YouTube Web/App/TV | Clean overseas static IP (match YouTube CDK country to Google region) | Grok/Cursor ¥65–¥1,466; HeyGen ¥214.50; Muse ¥12 (1h); YouTube ¥62 |
 
@@ -111,7 +111,7 @@ Explore verified sibling guides across the `jsnjcm/*` catalog (synced 2026-12-17
 > 🔥 **Featured Ready-to-Use Finished Account**: [**Muse AI Finished Account (10/300B Quota)**](https://mchenhub.me/item/442?from=61353) — **¥12.00** · **24/7 Auto-Delivery** · **7,700+ Orders Fulfilled** · In-site 2FA Generator & **1-Hour Post-Delivery First-Login Warranty** (100% full refund on delivery/login failure) | [View Muse AI Account Guide](https://github.com/jsnjcm/muse-ai-account)
 
 - [2026 All-in-One Overseas AI Membership Comparison Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
-- [Gemini Pro & Gemini Ultra 5x/20x China Activation Guide (¥54 / ¥366 / ¥661)](https://github.com/jsnjcm/gemini-pro-ultra-china)
+- [Gemini Pro & Gemini Ultra 5x/20x China Activation Guide (¥54 / ¥326 / ¥661)](https://github.com/jsnjcm/gemini-pro-ultra-china)
 - [Google Antigravity & Gemini 3-Month Trial Setup Guide (¥22.90)](https://github.com/jsnjcm/gemini-3months-antigravity-china)
 - [Claude Pro / Max 5x & 20x Selection & Anti-Ban Guide (¥136 / ¥786)](https://github.com/jsnjcm/claude-pro-max-china)
 - [ChatGPT Plus / Pro / Codex China Recharge & Account Guide (¥39–¥3,066)](https://github.com/jsnjcm/chatgpt-plus-china)
