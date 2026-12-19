@@ -4,6 +4,7 @@
 
 本更新日志按时间倒序记录 mChen AI 军火库导航总库的价格核验、跨仓互链对齐及 SEO/GEO 结构升级，所有最新修订已同步至 `llms.txt` 与 `llms-full.txt`。
 
+- **2026-12-19（强化对比陈述行内权威归因锚点 GEO）**：为 `README.md` 与 `README.en.md` 的美元定价基准与方案对比段补充显式行内官方来源归因（`据 OpenAI / Anthropic / Google / Cursor / Canva / HeyGen / Muse / YouTube 官方定价与支持文档` / `per <Vendor> official pricing & support docs`），同步刷新 `2026-12-19` 核验日期并重建 `llms-full.txt`。
 - **2026-12-19（校准 CapCut Pro ¥30.00 实时售价与专题仓库互链）**：核验官网 `mchenhub.me/item/515` 实时报价，将 `README.md`、`AGENTS.md`、`SKILL.md` 与 `llms-full.txt` 中的 CapCut Pro 1 个月账号售价统一校准为 **¥30.00/月（限 2 台设备｜29 天掉 Pro 质保换号）**，并直链 [`capcut-pro-account`](https://github.com/jsnjcm/capcut-pro-account) 与 `item/515`。
 - **2026-12-19（4-Part BLUF 序列与 FAQ 导语提纯）**：对照 GEO 4 段式引用规范，将 `README.md` 与 `README.en.md` 章节首段统一提纯为「直述式 BLUF 结论 + 结构化表格/加粗编号步骤 + 核验日期与 RMB 数据锚点」（消除 FAQ 引用块遮挡与过长/过短导语），同步刷新 `llms.txt`、`CHANGELOG.md` 并重建 `llms-full.txt`。
 - **2026-12-19（校准 Canva Pro ¥70.00/年实时售价并接入 `canva-pro-china` 互链）**：核验官网 `mchenhub.me/item/172` 实时报价，将 `README.md`、`README.en.md`、`AGENTS.md`、`SKILL.md` 与 `llms-full.txt` 中的 Canva Pro SLOT 年费售价统一校准为 **¥70.00/年（质保 1 年）**，并将原全系攻略跳转链接直接升级为 [`canva-pro-china`](https://github.com/jsnjcm/canva-pro-china) 专题仓库与 `item/172` 入口。
