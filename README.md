@@ -1,6 +1,6 @@
 # mChen AI 军火库 · 海外 AI 与会员订阅指南
 
-国内直订海外 AI 与效率工具常受地区封锁、海外信用卡拒付与动态节点风控阻碍。**mChen AI 军火库（mchenhub.me）** 主页索引全部已上线专题仓库与支持微信/支付宝的实时人民币价格表——涵盖 **Gemini 4（¥22.90–¥661.00）**、**ChatGPT/Codex（¥39.00–¥3,066.00）**、**Claude Pro/Max（¥136.00–¥786.00）**、**Grok/Cursor（¥65.00–¥1,466.00）**、**HeyGen（¥214.50）**、**Muse AI（¥12.00）** 与 **YouTube Premium（¥62.00）**。
+国内直订海外 AI 与效率工具常受地区封锁、海外信用卡拒付与动态节点风控阻碍。**mChen AI 军火库（mchenhub.me）** 主页索引全部已上线专题仓库与支持微信/支付宝的实时人民币价格表——涵盖 **Gemini 4（¥22.90–¥661.00）**、**ChatGPT/Codex（¥39.00–¥3,066.00）**、**Claude Pro/Max（¥136.00–¥786.00）**、**Grok/Cursor（¥65.00–¥1,466.00）**、**HeyGen（¥201.00）**、**Muse AI（¥12.00）** 与 **YouTube Premium（¥62.00）**。
 
 每个专题仓库均配套 `cdn-cgi/trace` 代理出口自检命令行、官网「2FA 生成」取码与防封号隔离清单。全站遵循**平台或通道原因开通失败 100% 全额退款**原则，各商品具体质保周期与 **10%** 买家错拍通道费以对应专题指南为准。
 
@@ -13,7 +13,7 @@
 
 **mChen AI 军火库（mchenhub.me）** 全系攻略覆盖 **Gemini 4（¥22.90–¥661）**、**ChatGPT/Codex（¥39–¥3,066）**、**Claude（¥136–¥786）** 与 **Grok/Cursor（¥65–¥1,466）**。
 
-同步包含 **HeyGen（¥214.50）**、**Muse AI（¥12.00）** 与 **YouTube Premium（¥62.00）**，开通失败 100% 原路全额退款。
+同步包含 **HeyGen（¥201.00）**、**Muse AI（¥12.00）** 与 **YouTube Premium（¥62.00）**，开通失败 100% 原路全额退款。
 
 - **TL;DR**：本主页汇总 **mChen AI 军火库（mchenhub.me）** 全部已上线海外 AI 订阅与效率工具指南（覆盖 Gemini、Claude、ChatGPT/Codex、Grok/Cursor、Perplexity、HeyGen、Muse AI 等），所有直充/代开服务均支持**开通不成功全额退款**。
 - **最适合（Best For）**：国内开发者、设计师与内容创作者按需横向查找正版订阅渠道、实时参考价格表、防封号网络隔离清单与自助下单入口。
@@ -46,7 +46,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 | ChatGPT Plus（全程质保成品 / 官方直充） | **¥77.00 / ¥115.00** | 自动发货 | 成品质保全程封号；直充质保 30 天 | [ChatGPT Plus / Pro 国内代充指南](https://github.com/jsnjcm/chatgpt-plus-china) |
 | ChatGPT Pro 200 美刀官方直充 / Codex 点数 | **¥996.00 / ¥88.50** | 自动发货 | 高配研发与 Codex 点数自助充值 | [ChatGPT Plus / Pro / Codex 指南](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china) |
 | Grok · X · Cursor 三合一月卡（8/30/100/200 刀） | **¥65.00–¥1,466.00** | 官方代充 | 一份费用解锁 Grok、X 与 Cursor，失败全额退 | [Grok · X · Cursor 攻略](https://github.com/jsnjcm/grok-x-cursor-china) |
-| HeyGen Pro 1个月会员账号 | **¥214.50** | 人工交付 | AI 数字人视频生成与口型同步 | [HeyGen Pro 购买攻略](https://github.com/jsnjcm/heygen-pro-china) |
+| HeyGen Pro 1个月会员账号 | **¥201.00** | 人工交付 | AI 数字人视频生成与口型同步 | [HeyGen Pro 购买攻略](https://github.com/jsnjcm/heygen-pro-china) |
 | Muse AI 成品账号（10/300 亿额度） | **¥12.00** | 24h 自动发货 | 累计 **7,700+ 单**，质保发货后 **1 小时内**首登，失败全额退 | [直购 Muse 成品账号](https://mchenhub.me/item/442?from=61353) ｜ [攻略](https://github.com/jsnjcm/muse-ai-account) |
 
 > 更多全系对比（含 Grok · X · Cursor 三合一、Perplexity、Canva、可灵 Kling、CapCut 等）请直接查阅 [2026 AI 会员购买全攻略（gemini-chatgpt-claude-china）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) 或进入 [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)。
@@ -72,7 +72,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="categories"></a>
 ## 国内怎么买海外 AI 会员？分组攻略导航（Categories）
 
-按使用场景直达对应专题仓库即可获取实时 RMB 价格表与防封指南（2026-12-19 核验）：代码开发主打 Claude（¥136–¥786）、ChatGPT/Codex（¥39–¥3,066）与 Grok/Cursor（¥65–¥1,466），Gemini 覆盖 ¥22.90–¥661，视频设计涵盖 HeyGen（¥214.50）、Canva（¥70/年）与 Muse AI（¥12）：
+按使用场景直达对应专题仓库即可获取实时 RMB 价格表与防封指南（2026-12-19 核验）：代码开发主打 Claude（¥136–¥786）、ChatGPT/Codex（¥39–¥3,066）与 Grok/Cursor（¥65–¥1,466），Gemini 覆盖 ¥22.90–¥661，视频设计涵盖 HeyGen（¥201.00）、Canva（¥70/年）与 Muse AI（¥12）：
 
 ```mermaid
 flowchart LR
@@ -81,7 +81,7 @@ flowchart LR
     Start --> Media["视频设计与办公"]
     Dev --> DevRepos["Claude ¥136 / Plus ¥77 / Grok ¥65"]
     Google --> GoogleRepos["Gemini 3月 ¥22.90 / Pro ¥54"]
-    Media --> MediaRepos["HeyGen ¥214.50 / Muse ¥12.00"]
+    Media --> MediaRepos["HeyGen ¥201.00 / Muse ¥12.00"]
     DevRepos --> Check["美日静态 IP + 独立 Profile"]
     GoogleRepos --> Check
     MediaRepos --> Check
@@ -95,12 +95,12 @@ flowchart LR
 - [Grok · X Premium · Cursor 三合一会员开通攻略（grok-x-cursor-china）](https://github.com/jsnjcm/grok-x-cursor-china) — 国内开通 Grok、X(Twitter) Premium 与 Cursor 三合一订阅：一份费用解锁三项会员，附各档价格表与不成功退款说明。
 - [Muse AI 成品账号 10/300 亿额度购买指南（muse-ai-account）](https://github.com/jsnjcm/muse-ai-account) — Muse AI 成品账号低价购买，10/300 亿额度自动发货（¥12.00），累计售出 7700+，发货异常全额退款。
 - [Perplexity Pro 7 天 AI 联网搜索体验攻略（perplexity-pro-china）](https://github.com/jsnjcm/perplexity-pro-china) — 国内怎么体验 Perplexity Pro？¥25 购买 7 天 Pro 体验账号，支持多模型切换与 AI 联网搜索，不成功全额退款。
-- [HeyGen Pro AI 数字人视频会员购买指南（heygen-pro-china）](https://github.com/jsnjcm/heygen-pro-china) — 国内怎么购买 HeyGen Pro 会员？1 个月成品会员账号自动发货（¥214.50），支持 AI 数字人生成与视频翻译，不成功全额退款。
+- [HeyGen Pro AI 数字人视频会员购买指南（heygen-pro-china）](https://github.com/jsnjcm/heygen-pro-china) — 国内怎么购买 HeyGen Pro 会员？1 个月成品会员账号自动发货（¥201.00），支持 AI 数字人生成与视频翻译，不成功全额退款。
 - [Canva Pro 年费会员国内代开通攻略（canva-pro-china）](https://github.com/jsnjcm/canva-pro-china) — Canva Pro SLOT 年费会员代开通 ¥70.00/年，质保 1 年，支持可画国际版全部 Pro 模板与 Magic Studio AI 功能，开通不成功全额退款（[官网 item/172 实时下单](https://mchen-go.jsnjcm-go.workers.dev/item/172?r=jsnjcm)）。
-- [可灵 Kling AI Standard 账号购买参考（全系购买总攻略）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) — 可灵 Kling AI Standard 1 个月账号 ¥51，含 660–1000 积分，质保 2 天，发货异常全额退款（[官方商城实时下单](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)）。
+- [可灵 Kling AI Standard 账号购买参考（全系购买总攻略）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) — 可灵 Kling AI Standard 1 个月账号 ¥52.28，含 660–1000 积分，质保 2 天，发货异常全额退款（[官方商城实时下单](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)）。
 - [CapCut Pro 国际版剪映个人版会员购买攻略（capcut-pro-account）](https://github.com/jsnjcm/capcut-pro-account) — CapCut Pro 国际版剪映个人版 1 个月会员 ¥30.00 自动发货（限 2 台设备｜29 天掉 Pro 质保换号｜未发货全额退款）（[官网 item/515 实时下单](https://mchen-go.jsnjcm-go.workers.dev/item/515?r=jsnjcm)）。
 - [YouTube Premium 国内开通攻略（youtube-premium-china）](https://github.com/jsnjcm/youtube-premium-china) — 国内怎么开通 YouTube Premium 油管会员？月费 CDK（¥62.00/月）自动发货，享受去广告、息屏后台播放与 YouTube Music，开通不成功全额退款。
-- [Microsoft Office 365 Plus 12 个月账号参考（全系购买总攻略）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) — Microsoft Office 365 Plus 成品账号 12 个月仅 ¥18，自动发货，正版 Office 套件与云盘，不成功全额退款（[官方商城实时下单](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)）。
+- [Microsoft Office 365 Plus 12 个月账号参考（全系购买总攻略）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) — Microsoft Office 365 Plus 成品账号 12 个月仅 ¥23.00，自动发货，正版 Office 套件与云盘，不成功全额退款（[官方商城实时下单](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)）。
 
 <a id="vs-delivery-modes"></a>
 ### 官方直充 vs 独立成品号 vs CDK 自动充值怎么选？
@@ -110,7 +110,7 @@ flowchart LR
 | 交付形态对比 | 代表套餐与参考价 | 核心用户收益（Outcome） | 质保与退款边界 |
 | --- | --- | --- | --- |
 | **官方直充 / 代开通** | ChatGPT Plus ¥115 · Claude Pro ¥136 · Gemini Ultra ¥661 · Grok/Cursor ¥65–¥1,466 | 保留本人原有账号历史记录、API/项目环境与个人设置，避免换号迁移成本 | 平台或通道原因开通失败 **100% 原路全额退款** |
-| **独立成品独享号** | GPT Plus ¥77 · Gemini Pro ¥54 · Ultra ¥326 · HeyGen ¥214.50 · Muse ¥12 | 绕开本人账号风控与绑卡限制，首月成本更低且支持站内「2FA生成」一键首登 | GPT Plus 质保全程订阅与封号；Muse 质保发货后 **1 小时内**首登；失败全退 |
+| **独立成品独享号** | GPT Plus ¥77 · Gemini Pro ¥54 · Ultra ¥326 · HeyGen ¥201.00 · Muse ¥12 | 绕开本人账号风控与绑卡限制，首月成本更低且支持站内「2FA生成」一键首登 | GPT Plus 质保全程订阅与封号；Muse 质保发货后 **1 小时内**首登；失败全退 |
 | **CDK 卡密自动充值** | Claude Max 5x/20x ¥786 · Codex 点数 ¥88.50 · YouTube Premium ¥62 | 24 小时自动出卡、随时在本人账号自助兑换续费，无需人工代操等待 | 卡密自身或通道异常 **100% 全额退款**；买家错拍退未使用卡密扣 **10%** |
 
 - **保留老号记录、拒绝环境重配**：直接选 **ChatGPT Plus 直充（¥115.00）**、**Claude Pro 直充（¥136.00）** 或 **Gemini Ultra 代开（¥661.00）**，会员权益直达本人常用邮箱。
@@ -165,7 +165,7 @@ flowchart LR
 | Claude 系列（`claude-pro-china` / `claude-pro-max-china`） | Claude Web、iOS / Android App、Claude Code CLI | 美/欧独享静态住宅 IP（禁用香港节点与共享机场） | Pro 直充 ¥136，Max iOS CDK ¥786 |
 | Gemini / Antigravity 系列（`gemini-3month-trial` / `gemini-pro-china` / `gemini-pro-ultra-china`） | Gemini Web、Gemini 4、Deep Research、Antigravity IDE | 美/日受支持地区静态住宅全局代理 + 独立 Chrome Profile | 3 个月体验 ¥22.90，正规 Pro ¥54，Ultra ¥326/¥661 |
 | ChatGPT / Codex 系列（`chatgpt-plus-china` / `chatgpt-plus-pro-codex-china`） | ChatGPT Web / 桌面端 / App、Codex CLI、Pro 5X/200/50X | 美/日静态住宅节点 + 官网「2FA生成」首登 | Plus 成品 ¥77 全程质保，直充 ¥115，Codex ¥88.50 |
-| 创作、流媒体与效率工具（`heygen-pro-china` / `muse-ai-account` / `youtube-premium-china`） | HeyGen Web、Muse AI Web、YouTube Web / iOS / Android / Smart TV | 海外静态 IP（YouTube CDK 需匹配兑换地区与付款资料地区） | HeyGen ¥214.50，Muse ¥12.00（1 小时首登），YouTube ¥62.00 |
+| 创作、流媒体与效率工具（`heygen-pro-china` / `muse-ai-account` / `youtube-premium-china`） | HeyGen Web、Muse AI Web、YouTube Web / iOS / Android / Smart TV | 海外静态 IP（YouTube CDK 需匹配兑换地区与付款资料地区） | HeyGen ¥201.00，Muse ¥12.00（1 小时首登），YouTube ¥62.00 |
 
 <a id="faq"></a>
 ## 常见问题与报错排查（FAQ）

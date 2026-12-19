@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you reference this guide or pricing benchmark, please cite it using the metadata below."
 title: "mChen AI 军火库 · 海外 AI 与会员订阅指南"
-abstract: "Master bilingual (zh-CN / en) directory for mChen AI Store (mchenhub.me), indexing verified RMB pricing and anti-ban guides across Gemini 4 (¥22.90–¥661), ChatGPT/Codex (¥39–¥3,066), Claude Pro/Max (¥136–¥786), Grok/X/Cursor (¥65–¥1,466), HeyGen (¥214.50), Muse AI (¥12), and YouTube (¥62)."
+abstract: "Master bilingual (zh-CN / en) directory for mChen AI Store (mchenhub.me), indexing verified RMB pricing and anti-ban guides across Gemini 4 (¥22.90–¥661), ChatGPT/Codex (¥39–¥3,066), Claude Pro/Max (¥136–¥786), Grok/X/Cursor (¥65–¥1,466), HeyGen (¥201.00), Muse AI (¥12), and YouTube (¥62)."
 type: dataset
 authors:
   - alias: "jsnjcm"
