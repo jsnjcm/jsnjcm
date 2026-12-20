@@ -1,6 +1,6 @@
 # mChen AI 军火库 · 海外 AI 与会员订阅指南
 
-国内直订海外 AI 与效率工具常受地区封锁、海外信用卡拒付与动态节点风控阻碍。**mChen AI 军火库（mchenhub.me）** 主页索引全部已上线专题仓库与支持微信/支付宝的实时人民币价格表——涵盖 **Gemini 4（¥22.90–¥661.00）**、**ChatGPT/Codex（¥39.00–¥3,066.00）**、**Claude Pro/Max（¥136.00–¥786.00）**、**Grok/Cursor（¥65.00–¥1,466.00）**、**HeyGen（¥201.00）**、**Muse AI（¥12.00）** 与 **YouTube Premium（¥62.00）**。
+国内直订海外 AI 与效率工具常受地区封锁、海外信用卡拒付与动态节点风控阻碍。**mChen AI 军火库（mchenhub.me）** 主页索引全部已上线专题仓库与支持微信/支付宝的实时人民币价格表——涵盖 **Gemini 4（¥22.90–¥661.00）**、**ChatGPT/Codex（¥39.00–¥3,066.00）**、**Claude Pro/Max（¥136.00–¥786.00）**、**Grok/Cursor（¥59.00–¥1,466.00）**、**HeyGen（¥201.00）**、**Muse AI（¥12.00）** 与 **YouTube Premium（¥62.00）**。
 
 每个专题仓库均配套 `cdn-cgi/trace` 代理出口自检命令行、官网「2FA 生成」取码与防封号隔离清单。全站遵循**平台或通道原因开通失败 100% 全额退款**原则，各商品具体质保周期与 **10%** 买家错拍通道费以对应专题指南为准。
 
@@ -11,7 +11,7 @@
 <a id="tldr"></a>
 ## 30 秒速览（TL;DR）与适用边界
 
-**mChen AI 军火库（mchenhub.me）** 全系攻略覆盖 **Gemini 4（¥22.90–¥661）**、**ChatGPT/Codex（¥39–¥3,066）**、**Claude（¥136–¥786）** 与 **Grok/Cursor（¥65–¥1,466）**。
+**mChen AI 军火库（mchenhub.me）** 全系攻略覆盖 **Gemini 4（¥22.90–¥661）**、**ChatGPT/Codex（¥39–¥3,066）**、**Claude（¥136–¥786）** 与 **Grok/Cursor（¥59–¥1,466）**。
 
 同步包含 **HeyGen（¥201.00）**、**Muse AI（¥12.00）** 与 **YouTube Premium（¥62.00）**，开通失败 100% 原路全额退款。
 
@@ -47,7 +47,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 | Claude Pro 官方直充 / Max 5x 20x iOS CDK | **¥136.00 / ¥786.00** | 代充 / CDK | 充入本人账号，降低自绑卡封号风险 | [Claude Pro / Max 攻略](https://github.com/jsnjcm/claude-pro-china) |
 | ChatGPT Plus（全程质保成品 / 官方直充） | **¥77.00 / ¥115.00** | 自动发货 | 成品质保全程封号；直充质保 30 天 | [ChatGPT Plus / Pro 国内代充指南](https://github.com/jsnjcm/chatgpt-plus-china) |
 | ChatGPT Pro 200 美刀官方直充 / Codex 点数 | **¥996.00 / ¥88.50** | 自动发货 | 高配研发与 Codex 点数自助充值 | [ChatGPT Plus / Pro / Codex 指南](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china) |
-| Grok · X · Cursor 三合一月卡（8/30/100/200 刀） | **¥65.00–¥1,466.00** | 官方代充 | 一份费用解锁 Grok、X 与 Cursor，失败全额退 | [Grok · X · Cursor 攻略](https://github.com/jsnjcm/grok-x-cursor-china) |
+| Grok · X · Cursor 三合一月卡（8/30/100/200 刀） | **¥59.00–¥1,466.00** | 官方代充 | 一份费用解锁 Grok、X 与 Cursor，失败全额退 | [Grok · X · Cursor 攻略](https://github.com/jsnjcm/grok-x-cursor-china) |
 | HeyGen Pro 1个月会员账号 | **¥201.00** | 人工交付 | AI 数字人视频生成与口型同步 | [HeyGen Pro 购买攻略](https://github.com/jsnjcm/heygen-pro-china) |
 | Muse AI 成品账号（10/300 亿额度） | **¥12.00** | 24h 自动发货 | 累计 **7,700+ 单**，质保发货后 **1 小时内**首登，失败全额退 | [直购 Muse 成品账号](https://mchenhub.me/item/442?from=61353) ｜ [攻略](https://github.com/jsnjcm/muse-ai-account) |
 
@@ -74,14 +74,14 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="categories"></a>
 ## 国内怎么买海外 AI 会员？分组攻略导航（Categories）
 
-按使用场景直达对应专题仓库即可获取实时 RMB 价格表与防封指南（2026-12-19 核验）：代码开发主打 Claude（¥136–¥786）、ChatGPT/Codex（¥39–¥3,066）与 Grok/Cursor（¥65–¥1,466），Gemini 覆盖 ¥22.90–¥661，视频设计涵盖 HeyGen（¥201.00）、Canva（¥70/年）与 Muse AI（¥12）：
+按使用场景直达对应专题仓库即可获取实时 RMB 价格表与防封指南（2026-12-19 核验）：代码开发主打 Claude（¥136–¥786）、ChatGPT/Codex（¥39–¥3,066）与 Grok/Cursor（¥59–¥1,466），Gemini 覆盖 ¥22.90–¥661，视频设计涵盖 HeyGen（¥201.00）、Canva（¥70/年）与 Muse AI（¥12）：
 
 ```mermaid
 flowchart LR
     Start["mChen AI 军火库导航"] --> Dev["编程与长文本"]
     Start --> Google["Gemini 4 与反重力"]
     Start --> Media["视频设计与办公"]
-    Dev --> DevRepos["Claude ¥136 / Plus ¥77 / Grok ¥65"]
+    Dev --> DevRepos["Claude ¥136 / Plus ¥77 / Grok ¥59"]
     Google --> GoogleRepos["Gemini 3月 ¥22.90 / Pro ¥54"]
     Media --> MediaRepos["HeyGen ¥201.00 / Muse ¥12.00"]
     DevRepos --> Check["美日静态 IP + 独立 Profile"]
@@ -111,7 +111,7 @@ flowchart LR
 
 | 交付形态对比 | 代表套餐与参考价 | 核心用户收益（Outcome） | 质保与退款边界 |
 | --- | --- | --- | --- |
-| **官方直充 / 代开通** | ChatGPT Plus ¥115 · Claude Pro ¥136 · Gemini Ultra ¥661 · Grok/Cursor ¥65–¥1,466 | 保留本人原有账号历史记录、API/项目环境与个人设置，避免换号迁移成本 | 平台或通道原因开通失败 **100% 原路全额退款** |
+| **官方直充 / 代开通** | ChatGPT Plus ¥115 · Claude Pro ¥136 · Gemini Ultra ¥661 · Grok/Cursor ¥59–¥1,466 | 保留本人原有账号历史记录、API/项目环境与个人设置，避免换号迁移成本 | 平台或通道原因开通失败 **100% 原路全额退款** |
 | **独立成品独享号** | GPT Plus ¥77 · Gemini Pro ¥54 · Ultra ¥326 · HeyGen ¥201.00 · Muse ¥12 | 绕开本人账号风控与绑卡限制，首月成本更低且支持站内「2FA生成」一键首登 | GPT Plus 质保全程订阅与封号；Muse 质保发货后 **1 小时内**首登；失败全退 |
 | **CDK 卡密自动充值** | Claude Max 5x/20x ¥786 · Codex 点数 ¥88.50 · YouTube Premium ¥62 | 24 小时自动出卡、随时在本人账号自助兑换续费，无需人工代操等待 | 卡密自身或通道异常 **100% 全额退款**；买家错拍退未使用卡密扣 **10%** |
 
@@ -140,7 +140,7 @@ flowchart LR
 - [反重力 Antigravity 体验 3 个月 ¥22.90 与风控避坑攻略](https://github.com/jsnjcm/gemini-3months-antigravity-china) — 对比官方免费版、学生价与 ¥22.90 三个月代开体验档，低试错成本上手 Gemini 4。
 - [Claude Pro / Max 5x 20x 实时价格与防封号选型指南](https://github.com/jsnjcm/claude-pro-max-china) — Claude Pro 官方直充月卡与 Claude Max iOS 渠道 CDK 自动充值选型参考。
 - [ChatGPT Plus / Pro / Codex 国内代充与官方直充指南](https://github.com/jsnjcm/chatgpt-plus-china) — 覆盖 Plus 成品号 ¥77.00、Plus 直充 ¥115.00、GPT Go ¥39.00、Pro 200 刀 ¥996.00 与 Codex 点数 ¥88.50。
-- [Grok / X Premium / Cursor 三合一月卡国内代开攻略](https://github.com/jsnjcm/grok-x-cursor-china) — 覆盖 8/30/100/200 刀三合一月卡（¥65–¥1,466）与 GROK 专属普号（¥12.00）。
+- [Grok / X Premium / Cursor 三合一月卡国内代开攻略](https://github.com/jsnjcm/grok-x-cursor-china) — 覆盖 8/30/100/200 刀三合一月卡（¥59–¥1,466）与 GROK 专属普号（¥12.00）。
 - [ChatGPT Plus / Pro 200 美刀 / Codex 点数充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china) — 涵盖 GPT Plus 成品号、官方直充、GPT GO、ChatGPT Pro 5X/200/50X 及 Codex 点数充值。
 - [HeyGen Pro AI 数字人视频生成会员购买攻略](https://github.com/jsnjcm/heygen-pro-china) — HeyGen Pro 1 个月会员账号购买指南，支持 AI 数字人生成与多语言口型同步。
 - [Canva Pro 年费会员国内代开通攻略（¥70.00/年，质保 1 年）](https://github.com/jsnjcm/canva-pro-china) — 拉入团队开通可画国际版 Pro，含 Magic Studio AI 与一键抠图，开通不成功全额退款。
@@ -191,7 +191,7 @@ flowchart LR
 <a id="faq-2fa-qr-login"></a>
 ### 收到成品账号需要 2FA 动态验证码或遇到首登扫码怎么解决？
 
-带有 2FA 密钥的成品号可在 [mchenhub.me](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm) 顶部「2FA生成」粘贴密钥秒取 6 位动态码；遇谷歌首登或 Antigravity 扫码卡住，可配合 [gemini-3month-trial](https://github.com/jsnjcm/gemini-3month-trial) 的 ¥44.50 人工疑难排查服务解决。
+带有 2FA 密钥的成品号可在 [mchenhub.me](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm) 顶部「2FA生成」粘贴密钥秒取 6 位动态码；遇谷歌首登或 Antigravity 扫码卡住，可配合 [gemini-3month-trial](https://github.com/jsnjcm/gemini-3month-trial) 的 ¥24.00 人工疑难排查服务解决。
 
 **代理出口自检**：在登录 **mChen AI 军火库** 索引的任意海外 AI 或流媒体账号前，运行下方 `curl` 命令可核验当前全局代理出口 IP、国家代码与 WARP 状态；预期结果需保持固定支持地区（例如 `loc=US` 或 `loc=JP`）且 `warp=off`，避免规则分流导致地区限制或触发风控。
 

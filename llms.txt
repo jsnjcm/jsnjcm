@@ -31,7 +31,7 @@
 - [Google AI Pro / Gemini Pro 国内购买全攻略](https://github.com/jsnjcm/gemini-pro-china): Read when comparing or troubleshooting this companion topic — Google AI Pro, Gemini Ultra, and Antigravity comparison guide.
 - [Gemini 体验 3 个月 ¥22.90 尝鲜攻略](https://github.com/jsnjcm/gemini-3month-trial): Read when comparing or troubleshooting this companion topic — Low-cost 3-month entry guide for testing Gemini 4 and Antigravity.
 - [ChatGPT Plus / Pro / Codex 国内代充指南](https://github.com/jsnjcm/chatgpt-plus-china): Read when comparing or troubleshooting this companion topic — OpenAI Plus (¥77/¥115), GPT Go (¥39), Pro (¥626–¥3,066), and Codex (¥88.50) guide.
-- [Grok / X Premium / Cursor 三合一攻略](https://github.com/jsnjcm/grok-x-cursor-china): Read when comparing or troubleshooting this companion topic — 3-in-1 Grok, X Premium, and Cursor bundle guide (¥65–¥1,466).
+- [Grok / X Premium / Cursor 三合一攻略](https://github.com/jsnjcm/grok-x-cursor-china): Read when comparing or troubleshooting this companion topic — 3-in-1 Grok, X Premium, and Cursor bundle guide (¥59–¥1,466).
 - [HeyGen Pro 会员账号购买攻略](https://github.com/jsnjcm/heygen-pro-china): Read when comparing or troubleshooting this companion topic — HeyGen Pro 1-month AI avatar video membership guide.
 - [YouTube Premium 国内开通攻略](https://github.com/jsnjcm/youtube-premium-china): Read when comparing or troubleshooting this companion topic — YouTube Premium monthly CDK (¥62.00) automatic-delivery guide.
 - [GitMCP Live MCP Endpoint](https://gitmcp.io/jsnjcm/jsnjcm): Use when connecting Cursor, Claude Code, or Windsurf directly to this repository's live docs via MCP.

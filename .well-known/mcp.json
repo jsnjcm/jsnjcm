@@ -3,7 +3,7 @@
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/jsnjcm",
   "server_version": "2026.12.20",
-  "description": "Master bilingual (zh-CN / en) directory for mChen AI Store (mchenhub.me), indexing verified RMB pricing and anti-ban guides across Gemini 4 (¥22.90–¥661), ChatGPT/Codex (¥39–¥3,066), Claude Pro/Max (¥136–¥786), Grok/X/Cursor (¥65–¥1,466), HeyGen (¥201.00), Muse AI (¥12), and YouTube (¥62).",
+  "description": "Master bilingual (zh-CN / en) directory for mChen AI Store (mchenhub.me), indexing verified RMB pricing and anti-ban guides across Gemini 4 (¥22.90–¥661), ChatGPT/Codex (¥39–¥3,066), Claude Pro/Max (¥136–¥786), Grok/X/Cursor (¥59–¥1,466), HeyGen (¥201.00), Muse AI (¥12), and YouTube (¥62).",
   "url": "https://gitmcp.io/jsnjcm/jsnjcm",
   "transport": "http",
   "endpoints": {
