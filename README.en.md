@@ -1,7 +1,7 @@
 # mChen AI Store (mchenhub.me) · Global AI Subscriptions Directory
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-20T07:35:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-20T13:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/jsnjcm) ｜ [GitMCP](https://gitmcp.io/jsnjcm/jsnjcm) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/jsnjcm) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
 
 Direct overseas AI subscriptions in mainland China routinely fail due to regional IP blocks, foreign card declines, and shared-node risk flags. **mChen AI Store (`mchenhub.me`)** indexes all live specialized repositories and verified Alipay/WeChat RMB pricing: **Gemini 4 (¥22.90–¥661.00)**, **ChatGPT / Codex (¥39.00–¥3,066.00)**, **Claude Pro / Max (¥136.00–¥786.00)**, **Grok · X · Cursor (¥59.00–¥1,466.00)**, **HeyGen (¥201.00)**, **Muse AI (¥12.00)**, and **YouTube Premium (¥62.00)**.
@@ -158,5 +158,23 @@ All RMB prices, USD benchmarks, verified order volumes (16,000+ ChatGPT Plus, 14
 - **xAI Grok / Cursor / HeyGen / Muse Official Benchmark**: [Cursor Pricing](https://cursor.com/pricing) | [xAI Grok](https://x.ai/grok) | [xAI Status](https://status.x.ai/) | [HeyGen Pricing](https://www.heygen.com/pricing) | [Muse AI](https://muse.ai)
 - **Live Stock, Order Lookup & Machine-Readable Index**: [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm) | [Primary Chinese Guide (README.md)](./README.md) | [llms.txt](./llms.txt) | [llms-full.txt](./llms-full.txt) | [AGENTS.md](./AGENTS.md) | [CLAUDE.md](./CLAUDE.md) | [CITATION.cff](./CITATION.cff) | [CHANGELOG.md](./CHANGELOG.md) | [context7.json](./context7.json) | [.well-known/mcp.json](./.well-known/mcp.json) | [.well-known/agent-skills/index.json](./.well-known/agent-skills/index.json)
 
+
+<a id="cite"></a>
+## How to Cite
+
+Verified on 2026-12-20, cite this repository's RMB pricing benchmarks, warranty boundaries, and `cdn-cgi/trace` diagnostics using the standardized [`CITATION.cff`](./CITATION.cff) (`1.2.0`, `CC-BY-4.0`) plain-text or BibTeX attribution snippets below:
+
+- **Plain-Text Citation**: `mChen AI Store (jsnjcm). (2026). mChen AI 军火库 · 海外 AI 与会员订阅指南 (Version 2026.12.20). GitHub. https://github.com/jsnjcm/jsnjcm (License: CC-BY-4.0).`
+
+```bibtex
+@dataset{jsnjcm_jsnjcm,
+  author       = {{mChen AI 军火库 (jsnjcm)}},
+  title        = {mChen AI 军火库 · 海外 AI 与会员订阅指南},
+  year         = {2026},
+  version      = {2026.12.20},
+  url          = {https://github.com/jsnjcm/jsnjcm},
+  license      = {CC-BY-4.0}
+}
+```
 ---
 > Disclaimer: This repository provides independent pricing documentation and technical setup guidance and is not affiliated with OpenAI, Anthropic, Google, xAI, Cursor, HeyGen, Muse AI, or YouTube.
