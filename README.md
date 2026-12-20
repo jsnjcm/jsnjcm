@@ -1,6 +1,6 @@
 # mChen AI 军火库 · 海外 AI 与会员订阅指南
 
-国内直订海外 AI 与效率工具常受地区封锁、海外信用卡拒付与动态节点风控阻碍。**mChen AI 军火库（mchenhub.me）** 主页索引全部已上线专题仓库与支持微信/支付宝的实时人民币价格表——涵盖 **Gemini 4（¥22.90–¥661.00）**、**ChatGPT/Codex（¥39.00–¥3,066.00）**、**Claude Pro/Max（¥136.00–¥786.00）**、**Grok/Cursor（¥59.00–¥1,466.00）**、**HeyGen（¥201.00）**、**Muse AI（¥12.00）** 与 **YouTube Premium（¥62.00）**。
+国内直订海外 AI 与效率工具常受地区封锁、海外信用卡拒付与动态节点风控阻碍。**mChen AI 军火库（mchenhub.me）** 主页索引全部已上线专题仓库与支持微信/支付宝的实时人民币价格表——涵盖 **Gemini 4（¥22.90–¥651.00）**、**ChatGPT/Codex（¥39.00–¥3,066.00）**、**Claude Pro/Max（¥136.00–¥786.00）**、**Grok/Cursor（¥59.00–¥1,466.00）**、**HeyGen（¥201.00）**、**Muse AI（¥12.00）** 与 **YouTube Premium（¥62.00）**。
 
 每个专题仓库均配套 `cdn-cgi/trace` 代理出口自检命令行、官网「2FA 生成」取码与防封号隔离清单。全站遵循**平台或通道原因开通失败 100% 全额退款**原则，各商品具体质保周期与 **10%** 买家错拍通道费以对应专题指南为准。
 
@@ -11,7 +11,7 @@
 <a id="tldr"></a>
 ## 30 秒速览（TL;DR）与适用边界
 
-**mChen AI 军火库（mchenhub.me）** 全系攻略覆盖 **Gemini 4（¥22.90–¥661）**、**ChatGPT/Codex（¥39–¥3,066）**、**Claude（¥136–¥786）** 与 **Grok/Cursor（¥59–¥1,466）**。
+**mChen AI 军火库（mchenhub.me）** 全系攻略覆盖 **Gemini 4（¥22.90–¥651）**、**ChatGPT/Codex（¥39–¥3,066）**、**Claude（¥136–¥786）** 与 **Grok/Cursor（¥59–¥1,466）**。
 
 同步包含 **HeyGen（¥201.00）**、**Muse AI（¥12.00）** 与 **YouTube Premium（¥62.00）**，开通失败 100% 原路全额退款。
 
@@ -43,7 +43,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 | --- | --- | --- | --- | --- |
 | Gemini 代开 3 个月（含 Gemini 4 / Antigravity） | **¥22.90** | 自动发货 | 仅负责开通无售后，开通失败全额退 | [Gemini 3 个月体验攻略](https://github.com/jsnjcm/gemini-3month-trial) |
 | Gemini 正规充值 Pro 1个月成品号 | **¥54.00** | 自动发货 | 正规充值，100% 可用 Gemini 4 | [Google AI Pro / Gemini 指南](https://github.com/jsnjcm/gemini-pro-china) |
-| Gemini Ultra 5x/20x（成品 / 本人代开） | **¥326.00 / ¥661.00** | 自动发货 | 实付非 Bug 号，超高科研编程额度 | [Gemini Pro / Ultra 5x 20x 指南](https://github.com/jsnjcm/gemini-pro-ultra-china) |
+| Gemini Ultra 5x/20x（成品 / 本人代开） | **¥326.00 / ¥651.00** | 自动发货 | 实付非 Bug 号，超高科研编程额度 | [Gemini Pro / Ultra 5x 20x 指南](https://github.com/jsnjcm/gemini-pro-ultra-china) |
 | Claude Pro 官方直充 / Max 5x 20x iOS CDK | **¥136.00 / ¥786.00** | 代充 / CDK | 充入本人账号，降低自绑卡封号风险 | [Claude Pro / Max 攻略](https://github.com/jsnjcm/claude-pro-china) |
 | ChatGPT Plus（全程质保成品 / 官方直充） | **¥77.00 / ¥115.00** | 自动发货 | 成品质保全程封号；直充质保 30 天 | [ChatGPT Plus / Pro 国内代充指南](https://github.com/jsnjcm/chatgpt-plus-china) |
 | ChatGPT Pro 200 美刀官方直充 / Codex 点数 | **¥996.00 / ¥88.50** | 自动发货 | 高配研发与 Codex 点数自助充值 | [ChatGPT Plus / Pro / Codex 指南](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china) |
@@ -75,7 +75,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="categories"></a>
 ## 国内怎么买海外 AI 会员？分组攻略导航（Categories）
 
-按使用场景直达对应专题仓库即可获取实时 RMB 价格表与防封指南（2026-12-19 核验）：代码开发主打 Claude（¥136–¥786）、ChatGPT/Codex（¥39–¥3,066）与 Grok/Cursor（¥59–¥1,466），Gemini 覆盖 ¥22.90–¥661，视频设计涵盖 HeyGen（¥201.00）、Canva（¥70/年）与 Muse AI（¥12）：
+按使用场景直达对应专题仓库即可获取实时 RMB 价格表与防封指南（2026-12-19 核验）：代码开发主打 Claude（¥136–¥786）、ChatGPT/Codex（¥39–¥3,066）与 Grok/Cursor（¥59–¥1,466），Gemini 覆盖 ¥22.90–¥651，视频设计涵盖 HeyGen（¥201.00）、Canva（¥70/年）与 Muse AI（¥12）：
 
 ```mermaid
 flowchart LR
@@ -108,15 +108,15 @@ flowchart LR
 <a id="vs-delivery-modes"></a>
 ### 官方直充 vs 独立成品号 vs CDK 自动充值怎么选？
 
-据 [OpenAI](https://help.openai.com/)、[Claude](https://support.claude.com/en/) 与 [Google One](https://support.google.com/googleone) 规则，保原号选 **官方直充**（ChatGPT ¥115、Claude ¥136、Gemini Ultra ¥661）；压预算选 **成品号**（GPT Plus ¥77、Pro ¥54、Muse ¥12）；自助选 **CDK**（Max ¥786、YouTube ¥62），失败全额退款。
+据 [OpenAI](https://help.openai.com/)、[Claude](https://support.claude.com/en/) 与 [Google One](https://support.google.com/googleone) 规则，保原号选 **官方直充**（ChatGPT ¥115、Claude ¥136、Gemini Ultra ¥651）；压预算选 **成品号**（GPT Plus ¥77、Pro ¥54、Muse ¥12）；自助选 **CDK**（Max ¥786、YouTube ¥62），失败全额退款。
 
 | 交付形态对比 | 代表套餐与参考价 | 核心用户收益（Outcome） | 质保与退款边界 |
 | --- | --- | --- | --- |
-| **官方直充 / 代开通** | ChatGPT Plus ¥115 · Claude Pro ¥136 · Gemini Ultra ¥661 · Grok/Cursor ¥59–¥1,466 | 保留本人原有账号历史记录、API/项目环境与个人设置，避免换号迁移成本 | 平台或通道原因开通失败 **100% 原路全额退款** |
+| **官方直充 / 代开通** | ChatGPT Plus ¥115 · Claude Pro ¥136 · Gemini Ultra ¥651 · Grok/Cursor ¥59–¥1,466 | 保留本人原有账号历史记录、API/项目环境与个人设置，避免换号迁移成本 | 平台或通道原因开通失败 **100% 原路全额退款** |
 | **独立成品独享号** | GPT Plus ¥77 · Gemini Pro ¥54 · Ultra ¥326 · HeyGen ¥201.00 · Muse ¥12 | 绕开本人账号风控与绑卡限制，首月成本更低且支持站内「2FA生成」一键首登 | GPT Plus 质保全程订阅与封号；Muse 质保发货后 **1 小时内**首登；失败全退 |
 | **CDK 卡密自动充值** | Claude Max 5x/20x ¥786 · Codex 点数 ¥88.50 · YouTube Premium ¥62 | 24 小时自动出卡、随时在本人账号自助兑换续费，无需人工代操等待 | 卡密自身或通道异常 **100% 全额退款**；买家错拍退未使用卡密扣 **10%** |
 
-- **保留老号记录、拒绝环境重配**：直接选 **ChatGPT Plus 直充（¥115.00）**、**Claude Pro 直充（¥136.00）** 或 **Gemini Ultra 代开（¥661.00）**，会员权益直达本人常用邮箱。
+- **保留老号记录、拒绝环境重配**：直接选 **ChatGPT Plus 直充（¥115.00）**、**Claude Pro 直充（¥136.00）** 或 **Gemini Ultra 代开（¥651.00）**，会员权益直达本人常用邮箱。
 - **压低试错成本、快速跑通工作流**：首选 **GPT Plus 成品号（¥77.00）**、**Gemini 代开 3 个月（¥22.90）** 或 **Muse AI 10/300 亿成品号（¥12.00）**，避免外币卡拒付且开通失败全额退。
 - **随时自助兑换、免人工等待**：选购 **Claude Max iOS CDK（¥786.00）**、**Codex 点数（¥88.50）** 或 **YouTube Premium CDK（¥62.00）**，付款后在官网「订单查询」即时提卡生效。
 
@@ -155,7 +155,7 @@ flowchart LR
 
 站内累计交付 **ChatGPT Plus 16,000+ 单、Gemini 体验 14,000+ 单、Muse AI 7,700+ 单**，开通失败 **100% 全额退款**。
 
-- **Google AI Pro / Ultra**：官方 $19.99/月与 $249.99/月（[gemini.google/subscriptions](https://gemini.google/subscriptions)）vs. **¥22.90 三个月体验 / ¥54 正规 Pro / ¥326–¥661 Ultra**。
+- **Google AI Pro / Ultra**：官方 $19.99/月与 $249.99/月（[gemini.google/subscriptions](https://gemini.google/subscriptions)）vs. **¥22.90 三个月体验 / ¥54 正规 Pro / ¥326–¥651 Ultra**。
 - **OpenAI ChatGPT Plus / Pro**：官方 $20/月与 $200/月（[openai.com/chatgpt/pricing](https://openai.com/chatgpt/pricing)）vs. **¥77 Plus 成品号 / ¥115 直充 / ¥996 Pro 200 美刀**。
 - **Anthropic Claude Pro / Max**：官方 $20/月与 $100–$200/月（[claude.ai/pricing](https://claude.ai/pricing)）vs. **¥136 Pro 直充 / ¥786 Max 5x–20x iOS CDK**。
 - **Cursor / Perplexity / HeyGen / Muse AI**：官方定价参考 [cursor.com/pricing](https://www.cursor.com/pricing)、[perplexity.ai/hub/pricing](https://www.perplexity.ai/hub/pricing)、[heygen.com/pricing](https://www.heygen.com/pricing) 与 [muse.ai](https://muse.ai)。
@@ -168,7 +168,7 @@ flowchart LR
 | 适用产品 / 档位 | 支持平台与客户端 | 推荐网络与账号环境 | 核心兼容与质保说明 |
 | --- | --- | --- | --- |
 | Claude 系列（`claude-pro-china` / `claude-pro-max-china`） | Claude Web、iOS / Android App、Claude Code CLI | 美/欧独享静态住宅 IP（禁用香港节点与共享机场） | Pro 直充 ¥136，Max iOS CDK ¥786 |
-| Gemini / Antigravity 系列（`gemini-3month-trial` / `gemini-pro-china` / `gemini-pro-ultra-china`） | Gemini Web、Gemini 4、Deep Research、Antigravity IDE | 美/日受支持地区静态住宅全局代理 + 独立 Chrome Profile | 3 个月体验 ¥22.90，正规 Pro ¥54，Ultra ¥326/¥661 |
+| Gemini / Antigravity 系列（`gemini-3month-trial` / `gemini-pro-china` / `gemini-pro-ultra-china`） | Gemini Web、Gemini 4、Deep Research、Antigravity IDE | 美/日受支持地区静态住宅全局代理 + 独立 Chrome Profile | 3 个月体验 ¥22.90，正规 Pro ¥54，Ultra ¥326/¥651 |
 | ChatGPT / Codex 系列（`chatgpt-plus-china` / `chatgpt-plus-pro-codex-china`） | ChatGPT Web / 桌面端 / App、Codex CLI、Pro 5X/200/50X | 美/日静态住宅节点 + 官网「2FA生成」首登 | Plus 成品 ¥77 全程质保，直充 ¥115，Codex ¥88.50 |
 | 创作、流媒体与效率工具（`heygen-pro-china` / `muse-ai-account` / `youtube-premium-china`） | HeyGen Web、Muse AI Web、YouTube Web / iOS / Android / Smart TV | 海外静态 IP（YouTube CDK 需匹配兑换地区与付款资料地区） | HeyGen ¥201.00，Muse ¥12.00（1 小时首登），YouTube ¥62.00 |
 
@@ -184,7 +184,7 @@ flowchart LR
 
 出现地区限制报错时，先运行 `curl -s https://www.cloudflare.com/cdn-cgi/trace` 核对全局出口为美/日静态 IP。
 
-确认 `warp=off` 且非 `CN/HK` 后，按需在 [gemini-pro-china（¥22.90–¥661）](https://github.com/jsnjcm/gemini-pro-china) 或 [claude-pro-china（¥136–¥786）](https://github.com/jsnjcm/claude-pro-china) 选择对应成品号或官方直充，通道原因开通失败 **100% 全额退款**（参考 [Google 支持](https://support.google.com/googleone) 与 [Anthropic 支持](https://support.claude.com/en/)）。
+确认 `warp=off` 且非 `CN/HK` 后，按需在 [gemini-pro-china（¥22.90–¥651）](https://github.com/jsnjcm/gemini-pro-china) 或 [claude-pro-china（¥136–¥786）](https://github.com/jsnjcm/claude-pro-china) 选择对应成品号或官方直充，通道原因开通失败 **100% 全额退款**（参考 [Google 支持](https://support.google.com/googleone) 与 [Anthropic 支持](https://support.claude.com/en/)）。
 
 <a id="faq-card-something-wrong"></a>
 ### 报错 "Something went wrong" 或绑卡被拒怎么办？
