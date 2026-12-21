@@ -34,7 +34,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 
 出现地区限制报错时，先运行 `curl -s https://www.cloudflare.com/cdn-cgi/trace` 核对全局出口为美/日静态 IP。
 
-确认 `warp=off` 且非 `CN/HK` 后，按需在 [gemini-pro-china（¥22.90–¥651）](https://github.com/jsnjcm/gemini-pro-china) 或 [claude-pro-china（¥136–¥786）](https://github.com/jsnjcm/claude-pro-china) 选择对应成品号或官方直充，通道原因开通失败 **100% 全额退款**（参考 [Google 支持](https://support.google.com/googleone) 与 [Anthropic 支持](https://support.claude.com/en/)）。
+确认 `warp=off` 且非 `CN/HK` 后，按需在 [gemini-pro-china（¥22.90–¥656）](https://github.com/jsnjcm/gemini-pro-china) 或 [claude-pro-china（¥136–¥786）](https://github.com/jsnjcm/claude-pro-china) 选择对应成品号或官方直充，通道原因开通失败 **100% 全额退款**（参考 [Google 支持](https://support.google.com/googleone) 与 [Anthropic 支持](https://support.claude.com/en/)）。
 
 <a id="faq-card-something-wrong"></a>
 ### 报错 "Something went wrong" 或绑卡被拒怎么办？
@@ -63,7 +63,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 | 适用产品 / 档位 | 支持平台与客户端 | 推荐网络与账号环境 | 核心兼容与质保说明 |
 | --- | --- | --- | --- |
 | Claude 系列（`claude-pro-china` / `claude-pro-max-china`） | Claude Web、iOS / Android App、Claude Code CLI | 美/欧独享静态住宅 IP（禁用香港节点与共享机场） | Pro 直充 ¥136，Max iOS CDK ¥786 |
-| Gemini / Antigravity 系列（`gemini-3month-trial` / `gemini-pro-china` / `gemini-pro-ultra-china`） | Gemini Web、Gemini 4、Deep Research、Antigravity IDE | 美/日受支持地区静态住宅全局代理 + 独立 Chrome Profile | 3 个月体验 ¥22.90，正规 Pro ¥54，Ultra ¥326/¥651 |
+| Gemini / Antigravity 系列（`gemini-3month-trial` / `gemini-pro-china` / `gemini-pro-ultra-china`） | Gemini Web、Gemini 4、Deep Research、Antigravity IDE | 美/日受支持地区静态住宅全局代理 + 独立 Chrome Profile | 3 个月体验 ¥22.90，正规 Pro ¥54，Ultra ¥326/¥656 |
 | ChatGPT / Codex 系列（`chatgpt-plus-china` / `chatgpt-plus-pro-codex-china`） | ChatGPT Web / 桌面端 / App、Codex CLI、Pro 5X/200/50X | 美/日静态住宅节点 + 官网「2FA生成」首登 | Plus 成品 ¥77 全程质保，直充 ¥115，Codex ¥88.50 |
 | 创作、流媒体与效率工具（`heygen-pro-china` / `muse-ai-account` / `youtube-premium-china`） | HeyGen Web、Muse AI Web、YouTube Web / iOS / Android / Smart TV | 海外静态 IP（YouTube CDK 需匹配兑换地区与付款资料地区） | HeyGen ¥201.00，Muse ¥12.00（1 小时首登），YouTube ¥62.00 |
 
@@ -82,7 +82,7 @@ Check real-time stock, place Alipay or WeChat orders, look up auto-delivered key
 <a id="en-faq-master-comparison-repo"></a>
 ### Which repository compares every AI tool side by side?
 
-Verified on 2026-12-20, `gemini-chatgpt-claude-china` provides side-by-side RMB vs. USD comparison tables across Gemini (¥22.90–¥651, 14,000+ trials sold), ChatGPT/Codex (¥39–¥3,066, 16,000+ Plus sold), Claude (¥136/¥786), Grok/Cursor (¥59–¥1,466), Perplexity (¥25), HeyGen (¥201.00), Muse (¥12, 7,700+ sold), and YouTube Premium (¥62.00) with refund rules.
+Verified on 2026-12-20, `gemini-chatgpt-claude-china` provides side-by-side RMB vs. USD comparison tables across Gemini (¥22.90–¥656, 14,000+ trials sold), ChatGPT/Codex (¥39–¥2,986, 16,000+ Plus sold), Claude (¥136/¥786), Grok/Cursor (¥59–¥1,466), Perplexity (¥25), HeyGen (¥201.00), Muse (¥12, 7,700+ sold), and YouTube Premium (¥62.00) with refund rules.
 
 ---
 > Back to: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [定价与对比子文档 (pricing-comparison.md)](./pricing-comparison.md) ｜ [Official Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)

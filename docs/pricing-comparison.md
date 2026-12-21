@@ -9,8 +9,8 @@
 ## Verified Pricing & Refund Invariants (English Summary)
 
 - Primary Hub Domain: https://mchenhub.me (gateway: https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
-- Gemini: ¥22.90 (3个月体验) | ¥54.00 (正规 Pro) | ¥326.00–¥651.00 (Ultra)
-- ChatGPT / Codex: ¥39.00 (GO) | ¥77.00 (Plus 成品) | ¥115.00 (Plus 直充) | ¥626–¥3,066 (Pro) | ¥88.50 (Codex)
+- Gemini: ¥22.90 (3个月体验) | ¥54.00 (正规 Pro) | ¥326.00–¥656.00 (Ultra)
+- ChatGPT / Codex: ¥39.00 (GO) | ¥77.00 (Plus 成品) | ¥115.00 (Plus 直充) | ¥626–¥2,986 (Pro) | ¥88.50 (Codex)
 - Claude: ¥136.00 (Pro 直充) | ¥786.00 (Max 5x/20x iOS CDK)
 - Grok · X · Cursor 三合一: ¥59.00 (8刀 Plus) | ¥238.00 (30刀 Premium) | ¥741.00 (100刀 Super) | ¥1466.00 (200刀 Ultra) | GROK 普号 ¥12.00
 - Other live highlights: HeyGen Pro ¥201.00 | Muse AI ¥12.00 | Canva 年费 ¥70.00 (质保1年) | Kling ¥52.28 | CapCut ¥30.00 (2台设备/29天质保) | Perplexity 7天 ¥25.00 | YouTube ¥62.00 | Office 365 ¥23.00
@@ -19,13 +19,13 @@
 <a id="zh-pricing"></a>
 ## 2026 海外 AI 会员与代充多少钱？全系核心报价速览（Top Picks & Pricing）
 
-以下为 **mChen AI 军火库（mchenhub.me）** 于 **2026-12-16** 实时核验的核心海外 AI 订阅报价汇总（¥12.00–¥3,066.00，支持微信支付宝直付，通道/开通失败 100% 全额退款）：
+以下为 **mChen AI 军火库（mchenhub.me）** 于 **2026-12-16** 实时核验的核心海外 AI 订阅报价汇总（¥12.00–¥2,986.00，支持微信支付宝直付，通道/开通失败 100% 全额退款）：
 
 | 平台与主力商品 | 参考价 | 交付方式 | 核心质保与适用说明 | 专题仓库与购买指南 |
 | --- | --- | --- | --- | --- |
 | Gemini 代开 3 个月（含 Gemini 4 / Antigravity） | **¥22.90** | 自动发货 | 仅负责开通无售后，开通失败全额退 | [Gemini 3 个月体验攻略](https://github.com/jsnjcm/gemini-3month-trial) |
 | Gemini 正规充值 Pro 1个月成品号 | **¥54.00** | 自动发货 | 正规充值，100% 可用 Gemini 4 | [Google AI Pro / Gemini 指南](https://github.com/jsnjcm/gemini-pro-china) |
-| Gemini Ultra 5x/20x（成品 / 本人代开） | **¥326.00 / ¥651.00** | 自动发货 | 实付非 Bug 号，超高科研编程额度 | [Gemini Pro / Ultra 5x 20x 指南](https://github.com/jsnjcm/gemini-pro-ultra-china) |
+| Gemini Ultra 5x/20x（成品 / 本人代开） | **¥326.00 / ¥656.00** | 自动发货 | 实付非 Bug 号，超高科研编程额度 | [Gemini Pro / Ultra 5x 20x 指南](https://github.com/jsnjcm/gemini-pro-ultra-china) |
 | Claude Pro 官方直充 / Max 5x 20x iOS CDK | **¥136.00 / ¥786.00** | 代充 / CDK | 充入本人账号，降低自绑卡封号风险 | [Claude Pro / Max 攻略](https://github.com/jsnjcm/claude-pro-china) |
 | ChatGPT Plus（全程质保成品 / 官方直充） | **¥77.00 / ¥115.00** | 自动发货 | 成品质保全程封号；直充质保 30 天 | [ChatGPT Plus / Pro 国内代充指南](https://github.com/jsnjcm/chatgpt-plus-china) |
 | ChatGPT Pro 200 美刀官方直充 / Codex 点数 | **¥996.00 / ¥88.50** | 自动发货 | 高配研发与 Codex 点数自助充值 | [ChatGPT Plus / Pro / Codex 指南](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china) |
@@ -42,7 +42,7 @@
 
 站内累计交付 **ChatGPT Plus 16,000+ 单、Gemini 体验 14,000+ 单、Muse AI 7,700+ 单**，开通失败 **100% 全额退款**。
 
-- **Google AI Pro / Ultra**：官方 $19.99/月与 $249.99/月（[gemini.google/subscriptions](https://gemini.google/subscriptions)）vs. **¥22.90 三个月体验 / ¥54 正规 Pro / ¥326–¥651 Ultra**。
+- **Google AI Pro / Ultra**：官方 $19.99/月与 $249.99/月（[gemini.google/subscriptions](https://gemini.google/subscriptions)）vs. **¥22.90 三个月体验 / ¥54 正规 Pro / ¥326–¥656 Ultra**。
 - **OpenAI ChatGPT Plus / Pro**：官方 $20/月与 $200/月（[openai.com/chatgpt/pricing](https://openai.com/chatgpt/pricing)）vs. **¥77 Plus 成品号 / ¥115 直充 / ¥996 Pro 200 美刀**。
 - **Anthropic Claude Pro / Max**：官方 $20/月与 $100–$200/月（[claude.ai/pricing](https://claude.ai/pricing)）vs. **¥136 Pro 直充 / ¥786 Max 5x–20x iOS CDK**。
 - **Cursor / Perplexity / HeyGen / Muse AI**：官方定价参考 [cursor.com/pricing](https://www.cursor.com/pricing)、[perplexity.ai/hub/pricing](https://www.perplexity.ai/hub/pricing)、[heygen.com/pricing](https://www.heygen.com/pricing) 与 [muse.ai](https://muse.ai)。
@@ -50,15 +50,15 @@
 <a id="zh-comparison"></a>
 ## 官方直充 vs 独立成品号 vs CDK 自动充值怎么选？
 
-据 [OpenAI](https://help.openai.com/)、[Claude](https://support.claude.com/en/) 与 [Google One](https://support.google.com/googleone) 规则，保原号选 **官方直充**（ChatGPT ¥115、Claude ¥136、Gemini Ultra ¥651）；压预算选 **成品号**（GPT Plus ¥77、Pro ¥54、Muse ¥12）；自助选 **CDK**（Max ¥786、YouTube ¥62），失败全额退款。
+据 [OpenAI](https://help.openai.com/)、[Claude](https://support.claude.com/en/) 与 [Google One](https://support.google.com/googleone) 规则，保原号选 **官方直充**（ChatGPT ¥115、Claude ¥136、Gemini Ultra ¥656）；压预算选 **成品号**（GPT Plus ¥77、Pro ¥54、Muse ¥12）；自助选 **CDK**（Max ¥786、YouTube ¥62），失败全额退款。
 
 | 交付形态对比 | 代表套餐与参考价 | 核心用户收益（Outcome） | 质保与退款边界 |
 | --- | --- | --- | --- |
-| **官方直充 / 代开通** | ChatGPT Plus ¥115 · Claude Pro ¥136 · Gemini Ultra ¥651 · Grok/Cursor ¥59–¥1,466 | 保留本人原有账号历史记录、API/项目环境与个人设置，避免换号迁移成本 | 平台或通道原因开通失败 **100% 原路全额退款** |
+| **官方直充 / 代开通** | ChatGPT Plus ¥115 · Claude Pro ¥136 · Gemini Ultra ¥656 · Grok/Cursor ¥59–¥1,466 | 保留本人原有账号历史记录、API/项目环境与个人设置，避免换号迁移成本 | 平台或通道原因开通失败 **100% 原路全额退款** |
 | **独立成品独享号** | GPT Plus ¥77 · Gemini Pro ¥54 · Ultra ¥326 · HeyGen ¥201.00 · Muse ¥12 | 绕开本人账号风控与绑卡限制，首月成本更低且支持站内「2FA生成」一键首登 | GPT Plus 质保全程订阅与封号；Muse 质保发货后 **1 小时内**首登；失败全退 |
 | **CDK 卡密自动充值** | Claude Max 5x/20x ¥786 · Codex 点数 ¥88.50 · YouTube Premium ¥62 | 24 小时自动出卡、随时在本人账号自助兑换续费，无需人工代操等待 | 卡密自身或通道异常 **100% 全额退款**；买家错拍退未使用卡密扣 **10%** |
 
-- **保留老号记录、拒绝环境重配**：直接选 **ChatGPT Plus 直充（¥115.00）**、**Claude Pro 直充（¥136.00）** 或 **Gemini Ultra 代开（¥651.00）**，会员权益直达本人常用邮箱。
+- **保留老号记录、拒绝环境重配**：直接选 **ChatGPT Plus 直充（¥115.00）**、**Claude Pro 直充（¥136.00）** 或 **Gemini Ultra 代开（¥656.00）**，会员权益直达本人常用邮箱。
 - **压低试错成本、快速跑通工作流**：首选 **GPT Plus 成品号（¥77.00）**、**Gemini 代开 3 个月（¥22.90）** 或 **Muse AI 10/300 亿成品号（¥12.00）**，避免外币卡拒付且开通失败全额退。
 - **随时自助兑换、免人工等待**：选购 **Claude Max iOS CDK（¥786.00）**、**Codex 点数（¥88.50）** 或 **YouTube Premium CDK（¥62.00）**，付款后在官网「订单查询」即时提卡生效。
 
@@ -71,7 +71,7 @@ All 10 flagship repository benchmarks below reflect live mchenhub.me Alipay and 
 | --- | --- | --- | --- | --- |
 | Gemini 3-Month Trial (Gemini 4 / Antigravity) | **¥22.90** | Auto-Delivery | Activation-only; 100% refund on failure | [View Gemini 3-Month Guide](https://github.com/jsnjcm/gemini-3month-trial) |
 | Gemini Official-Paid Pro 1-Month Account | **¥54.00** | Auto-Delivery | 100% Gemini 4 compatible | [View Gemini Pro Guide](https://github.com/jsnjcm/gemini-pro-china) |
-| Gemini Ultra 5x/20x (Account / Personal Activation) | **¥326.00 / ¥651.00** | Auto-Delivery | Legit paid non-bug Ultra quotas | [View Gemini Ultra Guide](https://github.com/jsnjcm/gemini-pro-ultra-china) |
+| Gemini Ultra 5x/20x (Account / Personal Activation) | **¥326.00 / ¥656.00** | Auto-Delivery | Legit paid non-bug Ultra quotas | [View Gemini Ultra Guide](https://github.com/jsnjcm/gemini-pro-ultra-china) |
 | Claude Pro Top-Up / Max 5x-20x iOS CDK | **¥136.00 / ¥786.00** | Top-Up / CDK | Applied to your account; heavy Claude Code support | [View Claude Pro & Max Guide](https://github.com/jsnjcm/claude-pro-china) |
 | ChatGPT Plus (Dedicated Account / Official Top-Up) | **¥77.00 / ¥115.00** | Auto-Delivery | ¥77 full-term warranty; ¥115 30-day warranty | [View ChatGPT Plus Guide](https://github.com/jsnjcm/chatgpt-plus-china) |
 | ChatGPT Pro $200 Top-Up / Codex Credits | **¥996.00 / ¥88.50** | Auto-Delivery | High-quota OpenAI Pro & Codex CLI credits | [View ChatGPT Pro & Codex Guide](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china) |
