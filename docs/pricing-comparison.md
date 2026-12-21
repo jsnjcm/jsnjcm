@@ -1,7 +1,7 @@
 # mChen AI Store (mchenhub.me) · Global AI Subscriptions Directory — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
-> **Last Verified**: `2026-12-21` (`2026-12-21T13:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T01:25:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`jsnjcm`** maintained by **mChen AI Store (mchenhub.me)**. Scope: GitHub profile navigation hub indexing all live mChen AI 军火库 (mchenhub.me) specialized AI subscription repositories and verified cross-platform pricing. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm).
 
@@ -32,8 +32,16 @@
 | Grok · X · Cursor 三合一月卡（8/30/100/200 刀） | **¥59.00–¥1,466.00** | 官方代充 | 一份费用解锁 Grok、X 与 Cursor，失败全额退 | [Grok · X · Cursor 攻略](https://github.com/jsnjcm/grok-x-cursor-china) |
 | HeyGen Pro 1个月会员账号 | **¥201.00** | 人工交付 | AI 数字人视频生成与口型同步 | [HeyGen Pro 购买攻略](https://github.com/jsnjcm/heygen-pro-china) |
 | Muse AI 成品账号（10/300 亿额度） | **¥12.00** | 24h 自动发货 | 累计 **7,700+ 单**，质保发货后 **1 小时内**首登，失败全额退 | [直购 Muse 成品账号](https://mchenhub.me/item/442?from=61353) ｜ [Muse AI 成品号购买攻略](https://github.com/jsnjcm/muse-ai-account) |
+| Canva Pro SLOT 年费会员 | **¥70.00/年** | 人工拉组 | 质保 1 年，失败全额退 | [Canva Pro 年费攻略](https://github.com/jsnjcm/canva-pro-china) |
+| CapCut Pro 个人版 1 个月 | **¥30.00** | 自动发货 | 限 2 台设备，29 天掉 Pro 换号 | [CapCut Pro 购买攻略](https://github.com/jsnjcm/capcut-pro-account) |
+| 可灵 Kling AI Standard 1 个月 | **¥52.28** | 自动发货 | 660–1000 积分，48h 质保换号 | [Kling AI 购买指南](https://github.com/jsnjcm/kling-ai-account) |
+| HeyGen Pro 1 个月成品账号 | **¥201.00** | 自动/预订 | `item/544` 24h 发货，2 天质保 | [HeyGen 成品号指南](https://github.com/jsnjcm/heygen-pro-account) |
+| Perplexity Pro 7 天体验号 | **¥25.00** | 自动发货 | 多模型联网搜索体验，失败全额退 | [Perplexity 7 天攻略](https://github.com/jsnjcm/perplexity-pro-china) |
+| YouTube Premium 月费 CDK | **¥62.00** | 自动发货 | 24h 自动出卡，失败全额退 | [YouTube Premium 攻略](https://github.com/jsnjcm/youtube-premium-china) |
 
 > 更多全系对比（含 Grok · X · Cursor 三合一、Perplexity、Canva、可灵 Kling、CapCut 等）请直接查阅 [2026 AI 会员购买全攻略（gemini-chatgpt-claude-china）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) 或进入 [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)。
+
+> 🧭 **全系专题延伸入口**：[Antigravity 3 个月体验指南](https://github.com/jsnjcm/gemini-3months-antigravity-china) ｜ [Claude Pro / Max 选型对比](https://github.com/jsnjcm/claude-pro-max-china) ｜ [Muse AI 10/300 亿超大额度攻略](https://github.com/jsnjcm/muse-ai-china)
 
 <a id="zh-official-benchmarks"></a>
 ## 官方美元原价是多少？全系定价基准与权威来源（Official Benchmarks）

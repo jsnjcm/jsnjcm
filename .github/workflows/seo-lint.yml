@@ -115,6 +115,24 @@ jobs:
               if not (800 <= wc <= 1500):
                   errors.append(f"README.en.md core digest {wc} words outside 800-1500")
 
+
+          # 6. Zero-orphan profile hub check (jsnjcm links all 19 live guide repos)
+          guide_repos = (
+              "canva-pro-china", "capcut-pro-account", "chatgpt-plus-china",
+              "chatgpt-plus-pro-codex-china", "claude-pro-china", "claude-pro-max-china",
+              "gemini-3month-trial", "gemini-3months-antigravity-china",
+              "gemini-chatgpt-claude-china", "gemini-pro-china", "gemini-pro-ultra-china",
+              "grok-x-cursor-china", "heygen-pro-account", "heygen-pro-china",
+              "kling-ai-account", "muse-ai-account", "muse-ai-china",
+              "perplexity-pro-china", "youtube-premium-china",
+          )
+          for hub_doc in ("README.md", "README.en.md", "docs/pricing-comparison.md"):
+              if os.path.exists(hub_doc):
+                  htxt = open(hub_doc, encoding="utf-8").read()
+                  for gr in guide_repos:
+                      if f"github.com/jsnjcm/{gr}" not in htxt:
+                          errors.append(f"{hub_doc} missing guide link github.com/jsnjcm/{gr}")
+
           if errors:
               print("SEO/GEO validation errors:")
               for e in errors:

@@ -1,10 +1,10 @@
 # mChen AI Store (mchenhub.me) · Global AI Subscriptions Directory
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-21T13:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-22T01:25:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [docs/pricing-comparison.md](./docs/pricing-comparison.md) | [docs/troubleshooting-errors.md](./docs/troubleshooting-errors.md) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/jsnjcm) ｜ [GitMCP](https://gitmcp.io/jsnjcm/jsnjcm) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/jsnjcm) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
 
-**`jsnjcm`** is the master GitHub profile directory by **mChen AI Store (`mchenhub.me`)** indexing all 17 live specialized guides and verified Alipay/WeChat RMB pricing: **Gemini 4 (¥22.90–¥656.00)**, **ChatGPT/Codex (¥39.00–¥2,986.00)**, **Claude (¥136.00–¥786.00)**, **Grok/Cursor (¥59.00–¥1,466.00)**, **HeyGen (¥201.00)**, **Muse AI (¥12.00)**, **Canva (¥70.00)**, **CapCut (¥30.00)**, and **YouTube Premium (¥62.00)**.
+**`jsnjcm`** is the master GitHub profile directory by **mChen AI Store (`mchenhub.me`)** indexing all 19 live specialized guides and verified Alipay/WeChat RMB pricing: **Gemini 4 (¥22.90–¥656.00)**, **ChatGPT/Codex (¥39.00–¥2,986.00)**, **Claude (¥136.00–¥786.00)**, **Grok/Cursor (¥59.00–¥1,466.00)**, **HeyGen (¥201.00)**, **Muse AI (¥12.00)**, **Canva (¥70.00)**, **CapCut (¥30.00)**, and **YouTube Premium (¥62.00)**.
 
 Each linked repository includes a `cdn-cgi/trace` proxy-exit diagnostic CLI, built-in **2FA code generation**, and browser isolation checklists. Store or channel activation failures receive a **100% full refund**, with SKU-specific warranty windows and **10%** buyer-error rules clearly documented.
 
@@ -118,6 +118,12 @@ Companion `jsnjcm/*` guides (full benchmarks in [`docs/pricing-comparison.md`](.
 - [Gemini Pro & Gemini Ultra 5x/20x China Activation Guide (¥54 / ¥326 / ¥656)](https://github.com/jsnjcm/gemini-pro-ultra-china)
 - [Google Antigravity & Gemini 3-Month Trial Setup Guide (¥22.90)](https://github.com/jsnjcm/gemini-3months-antigravity-china)
 - [Claude Pro / Max 5x & 20x Selection & Anti-Ban Guide (¥136 / ¥786)](https://github.com/jsnjcm/claude-pro-max-china)
+- [Canva Pro Annual Slot Activation Guide (¥70/yr, 1-Yr Warranty)](https://github.com/jsnjcm/canva-pro-china)
+- [CapCut Pro Personal 1-Month Account Guide (¥30, 29-Day Warranty)](https://github.com/jsnjcm/capcut-pro-account)
+- [HeyGen Pro 1-Month Finished Account Guide (¥201, 2-Day Warranty)](https://github.com/jsnjcm/heygen-pro-account)
+- [Kling AI Standard 1-Month Account Guide (¥52.28, 48h Warranty)](https://github.com/jsnjcm/kling-ai-account)
+- [Muse AI 10/300B Quota Account Guide (¥12, 1h Warranty)](https://github.com/jsnjcm/muse-ai-china)
+- [Perplexity Pro 7-Day AI Search Trial Guide (¥25)](https://github.com/jsnjcm/perplexity-pro-china)
 
 <a id="repo-map"></a>
 ## Repository Map
