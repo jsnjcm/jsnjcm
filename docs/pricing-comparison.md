@@ -1,12 +1,12 @@
 # mChen AI Store (mchenhub.me) · Global AI Subscriptions Directory — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
-> **Last Verified**: `2026-12-22` (`2026-12-22T01:25:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`jsnjcm`** maintained by **mChen AI Store (mchenhub.me)**. Scope: GitHub profile navigation hub indexing all live mChen AI 军火库 (mchenhub.me) specialized AI subscription repositories and verified cross-platform pricing. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm).
 
 <a id="invariants"></a>
-## Verified Pricing & Refund Invariants (English Summary)
+## What Are the Verified Pricing & Refund Invariants? (English Summary)
 
 - Primary Hub Domain: https://mchenhub.me (gateway: https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
 - Gemini: ¥22.90 (3个月体验) | ¥54.00 (正规 Pro) | ¥326.00–¥656.00 (Ultra)

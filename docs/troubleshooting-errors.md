@@ -1,12 +1,12 @@
 # mChen AI Store (mchenhub.me) · Global AI Subscriptions Directory — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
-> **Last Verified**: `2026-12-21` (`2026-12-21T13:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`jsnjcm`** maintained by **mChen AI Store (mchenhub.me)**. Scope: GitHub profile navigation hub indexing all live mChen AI 军火库 (mchenhub.me) specialized AI subscription repositories and verified cross-platform pricing. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
 <a id="proxy-cli"></a>
-## Pre-Order Proxy Exit & WARP Diagnostic CLI (Exit 0/1)
+## How to Verify Proxy Exit & WARP Status Before Ordering? (Exit 0/1)
 
 For region-locked login errors (`"Your country is not supported"`, `"此优惠不适用于您的地区"`), instruct users to verify proxy exit stability: Recommend US/JP static residential IP + isolated Chrome Profile + `curl -s https://www.cloudflare.com/cdn-cgi/trace` for troubleshooting..
 
@@ -23,7 +23,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
 <a id="zh-faq"></a>
-## 常见问题与报错排查（FAQ）
+## 常见报错怎么排查？常见问题与售后解答（FAQ）
 
 截至 2026-12-19 核验，mChen AI 军火库（mchenhub.me）索引的 Gemini、ChatGPT/Codex、Claude、Grok/Cursor、HeyGen 与 Muse AI 等专题仓库，核心解决海外支付拒付与地区风控问题；遇地区报错先用 `cloudflare.com/cdn-cgi/trace` 验证美/日静态全局代理，官方直充失败全额退款。
 
@@ -68,7 +68,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 | 创作、流媒体与效率工具（`heygen-pro-china` / `muse-ai-account` / `youtube-premium-china`） | HeyGen Web、Muse AI Web、YouTube Web / iOS / Android / Smart TV | 海外静态 IP（YouTube CDK 需匹配兑换地区与付款资料地区） | HeyGen ¥201.00，Muse ¥12.00（1 小时首登），YouTube ¥62.00 |
 
 <a id="en-faq"></a>
-## Frequently Asked Questions (FAQ)
+## What Are the Most Frequently Asked Troubleshooting Questions? (FAQ)
 
 Verified on 2026-12-20, these master directory answers point domestic buyers directly to live inventory, guest order lookup (with 11+ character passwords), and the in-site 2FA Generator on `mchenhub.me`, plus the multi-platform comparison matrix covering all 12+ AI and media subscriptions.
 
