@@ -4,6 +4,7 @@
 
 本更新日志按时间倒序记录 mChen AI 军火库导航总库的价格核验、跨仓互链对齐及 SEO/GEO 结构升级，所有最新修订已同步至 `llms.txt` 与 `llms-full.txt`。
 
+- **2026-12-22（增补首屏可引用定义 Blockquote 锚点并为 Mermaid/目录树/BibTeX 非 CLI 代码块补全 What/When 语义导语）**：在 `README.md` 与 `README.en.md` 开篇 `is-a` 导语下方新增单句可引用核心定义引用块（`>`），并为全部 `mermaid`、`text` 目录树与 `bibtex` 代码块前后补全「展示内容 / 何时使用」纯文本导语与结论句，同步刷新 `llms.txt`、`CHANGELOG.md`、`llms-full.txt` 与 `.well-known/mcp.json`。
 - **2026-12-22（将 `README.en.md` 与 `docs/*.md` 核心小节标题重构为自然语言问句以强化 AEO/GEO 检索匹配）**：把 `README.en.md`、`docs/pricing-comparison.md` 与 `docs/troubleshooting-errors.md` 中其余通用静态小节标题统一升级为面向开发者与采购检索的自然语言问句（保留全部 ASCII `<a id>` 锚点与双语字数预算），同步刷新 `README.md`、`llms.txt`、`CHANGELOG.md`、`llms-full.txt` 与 `.well-known/mcp.json`。
 - **2026-12-22（Profile Hub 零孤岛互链同步，全覆盖 19 个已上线专题仓库）**：补充 [`heygen-pro-account`](https://github.com/jsnjcm/heygen-pro-account) 及 `canva-pro-china`、`capcut-pro-account`、`kling-ai-account`、`muse-ai-china`、`perplexity-pro-china` 等全部 19 个已上线专题仓库至 `README.md`、`README.en.md`、`docs/pricing-comparison.md` 与 `llms-full.txt`，并在 `.github/workflows/seo-lint.yml` 启用零孤岛互链 CI 校验。
 - **2026-12-21（增补 ASCII 目录树 `repo-map` 代码块并校验 `.gitattributes` Linguist 分类规则）**：在 `README.md`、`README.en.md`（`#repo-map`）与 `AGENTS.md`（`## Documentation Map`）增补紧凑 ASCII 文件树索引，突出 `llms.txt`、`AGENTS.md`、`SKILL.md`、`examples/` 与 `.well-known/` 路径以提升 GitHub Blackbird 与编码代理检索效率；同步在 `.gitattributes` 配置 `*.md linguist-detectable=true`（保留 `llms-full.txt linguist-generated=true`），并刷新 `CHANGELOG.md`、`llms-full.txt` 与 `.well-known/mcp.json`。
