@@ -36,8 +36,8 @@
       {
         "path": "llms.txt",
         "role": "curated-index",
-        "bytes": 5660,
-        "approx_tokens": 1887
+        "bytes": 5603,
+        "approx_tokens": 1868
       },
       {
         "path": "AGENTS.md",
