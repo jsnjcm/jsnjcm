@@ -1,7 +1,7 @@
 # mChen AI Store (mchenhub.me) · Global AI Subscriptions Directory — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
-> **Last Verified**: `2026-12-21` (`2026-12-21T07:30:00+08:00`)
+> **Last Verified**: `2026-12-21` (`2026-12-21T13:25:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`jsnjcm`** maintained by **mChen AI Store (mchenhub.me)**. Scope: GitHub profile navigation hub indexing all live mChen AI 军火库 (mchenhub.me) specialized AI subscription repositories and verified cross-platform pricing. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm).
 
@@ -31,7 +31,7 @@
 | ChatGPT Pro 200 美刀官方直充 / Codex 点数 | **¥996.00 / ¥88.50** | 自动发货 | 高配研发与 Codex 点数自助充值 | [ChatGPT Plus / Pro / Codex 指南](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china) |
 | Grok · X · Cursor 三合一月卡（8/30/100/200 刀） | **¥59.00–¥1,466.00** | 官方代充 | 一份费用解锁 Grok、X 与 Cursor，失败全额退 | [Grok · X · Cursor 攻略](https://github.com/jsnjcm/grok-x-cursor-china) |
 | HeyGen Pro 1个月会员账号 | **¥201.00** | 人工交付 | AI 数字人视频生成与口型同步 | [HeyGen Pro 购买攻略](https://github.com/jsnjcm/heygen-pro-china) |
-| Muse AI 成品账号（10/300 亿额度） | **¥12.00** | 24h 自动发货 | 累计 **7,700+ 单**，质保发货后 **1 小时内**首登，失败全额退 | [直购 Muse 成品账号](https://mchenhub.me/item/442?from=61353) ｜ [攻略](https://github.com/jsnjcm/muse-ai-account) |
+| Muse AI 成品账号（10/300 亿额度） | **¥12.00** | 24h 自动发货 | 累计 **7,700+ 单**，质保发货后 **1 小时内**首登，失败全额退 | [直购 Muse 成品账号](https://mchenhub.me/item/442?from=61353) ｜ [Muse AI 成品号购买攻略](https://github.com/jsnjcm/muse-ai-account) |
 
 > 更多全系对比（含 Grok · X · Cursor 三合一、Perplexity、Canva、可灵 Kling、CapCut 等）请直接查阅 [2026 AI 会员购买全攻略（gemini-chatgpt-claude-china）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) 或进入 [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)。
 
@@ -77,7 +77,7 @@ All 10 flagship repository benchmarks below reflect live mchenhub.me Alipay and 
 | ChatGPT Pro $200 Top-Up / Codex Credits | **¥996.00 / ¥88.50** | Auto-Delivery | High-quota OpenAI Pro & Codex CLI credits | [View ChatGPT Pro & Codex Guide](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china) |
 | Grok · X · Cursor 3-in-1 Monthly (8/30/100/200 USD) | **¥59.00–¥1,466.00** | Official Top-Up | One bundle for Grok, X Premium, and Cursor | [View Grok · X · Cursor Guide](https://github.com/jsnjcm/grok-x-cursor-china) |
 | HeyGen Pro 1-Month Account | **¥201.00** | Manual Delivery | AI avatar video generation & lip-sync | [View HeyGen Pro Guide](https://github.com/jsnjcm/heygen-pro-china) |
-| Muse AI Finished Account (10/300B Quota) | **¥12.00** | 24/7 Auto-Delivery | 7,700+ orders fulfilled; strict 1-hour post-delivery first-login warranty | [Order Muse AI](https://mchenhub.me/item/442?from=61353) \| [Guide](https://github.com/jsnjcm/muse-ai-account) |
+| Muse AI Finished Account (10/300B Quota) | **¥12.00** | 24/7 Auto-Delivery | 7,700+ orders fulfilled; strict 1-hour post-delivery first-login warranty | [Order Muse AI](https://mchenhub.me/item/442?from=61353) \| [Muse AI Finished Account Guide](https://github.com/jsnjcm/muse-ai-account) |
 | YouTube Premium Monthly CDK | **¥62.00** | Auto-Delivery | Ad-free YouTube, background play & YouTube Music | [View YouTube Premium Guide](https://github.com/jsnjcm/youtube-premium-china) |
 
 ---

@@ -1,7 +1,7 @@
 # mChen AI Store (mchenhub.me) · Global AI Subscriptions Directory
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-21T07:35:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-21T13:25:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [docs/pricing-comparison.md](./docs/pricing-comparison.md) | [docs/troubleshooting-errors.md](./docs/troubleshooting-errors.md) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/jsnjcm) ｜ [GitMCP](https://gitmcp.io/jsnjcm/jsnjcm) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/jsnjcm) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
 
 **`jsnjcm`** is the master GitHub profile directory by **mChen AI Store (`mchenhub.me`)** indexing all 17 live specialized guides and verified Alipay/WeChat RMB pricing: **Gemini 4 (¥22.90–¥651.00)**, **ChatGPT/Codex (¥39.00–¥3,066.00)**, **Claude (¥136.00–¥786.00)**, **Grok/Cursor (¥59.00–¥1,466.00)**, **HeyGen (¥201.00)**, **Muse AI (¥12.00)**, **Canva (¥70.00)**, **CapCut (¥30.00)**, and **YouTube Premium (¥62.00)**.
@@ -44,7 +44,7 @@ All 10 flagship repository benchmarks below reflect live mchenhub.me Alipay and 
 | ChatGPT Pro $200 Top-Up / Codex Credits | **¥996.00 / ¥88.50** | Auto-Delivery | High-quota OpenAI Pro & Codex CLI credits | [View ChatGPT Pro & Codex Guide](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china) |
 | Grok · X · Cursor 3-in-1 Monthly (8/30/100/200 USD) | **¥59.00–¥1,466.00** | Official Top-Up | One bundle for Grok, X Premium, and Cursor | [View Grok · X · Cursor Guide](https://github.com/jsnjcm/grok-x-cursor-china) |
 | HeyGen Pro 1-Month Account | **¥201.00** | Manual Delivery | AI avatar video generation & lip-sync | [View HeyGen Pro Guide](https://github.com/jsnjcm/heygen-pro-china) |
-| Muse AI Finished Account (10/300B Quota) | **¥12.00** | 24/7 Auto-Delivery | 7,700+ orders fulfilled; strict 1-hour post-delivery first-login warranty | [Order Muse AI](https://mchenhub.me/item/442?from=61353) \| [Guide](https://github.com/jsnjcm/muse-ai-account) |
+| Muse AI Finished Account (10/300B Quota) | **¥12.00** | 24/7 Auto-Delivery | 7,700+ orders fulfilled; strict 1-hour post-delivery first-login warranty | [Order Muse AI](https://mchenhub.me/item/442?from=61353) \| [Muse AI Finished Account Guide](https://github.com/jsnjcm/muse-ai-account) |
 | YouTube Premium Monthly CDK | **¥62.00** | Auto-Delivery | Ad-free YouTube, background play & YouTube Music | [View YouTube Premium Guide](https://github.com/jsnjcm/youtube-premium-china) |
 
 
@@ -110,7 +110,7 @@ Verified on 2026-12-20, `gemini-chatgpt-claude-china` provides side-by-side RMB 
 
 Companion `jsnjcm/*` guides (full benchmarks in [`docs/pricing-comparison.md`](./docs/pricing-comparison.md) & [`docs/troubleshooting-errors.md`](./docs/troubleshooting-errors.md)):
 
-> 🔥 **Featured**: [**Muse AI Finished Account (10/300B)**](https://mchenhub.me/item/442?from=61353) — **¥12.00** · 24/7 Auto-Delivery · 7,700+ sold · 1h first-login warranty | [Guide](https://github.com/jsnjcm/muse-ai-account)
+> 🔥 **Featured**: [**Muse AI Finished Account (10/300B)**](https://mchenhub.me/item/442?from=61353) — **¥12.00** · 24/7 Auto-Delivery · 7,700+ sold · 1h first-login warranty | [Muse AI Finished Account Guide](https://github.com/jsnjcm/muse-ai-account)
 
 - [2026 All-in-One Overseas AI Membership Comparison Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
 - [Gemini Pro & Gemini Ultra 5x/20x China Activation Guide (¥54 / ¥326 / ¥651)](https://github.com/jsnjcm/gemini-pro-ultra-china)

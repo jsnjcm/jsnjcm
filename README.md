@@ -4,7 +4,7 @@
 
 每个专题仓库均配套 `cdn-cgi/trace` 代理出口自检命令行、官网「2FA 生成」取码与防封号隔离清单。全站遵循**平台或通道原因开通失败 100% 全额退款**原则，各商品具体质保周期与 **10%** 买家错拍通道费以对应专题指南为准。
 
-> **最后更新（Last Updated）**：2026-12-21（`2026-12-21T07:35:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
+> **最后更新（Last Updated）**：2026-12-21（`2026-12-21T13:25:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
 > **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/jsnjcm) ｜ [GitMCP](https://gitmcp.io/jsnjcm/jsnjcm) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/jsnjcm) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
 > **语言 / Language**：**简体中文（主文档）** ｜ [English Guide (README.en.md)](./README.en.md)
 
@@ -49,7 +49,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 | ChatGPT Pro 200 美刀官方直充 / Codex 点数 | **¥996.00 / ¥88.50** | 自动发货 | 高配研发与 Codex 点数自助充值 | [ChatGPT Plus / Pro / Codex 指南](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china) |
 | Grok · X · Cursor 三合一月卡（8/30/100/200 刀） | **¥59.00–¥1,466.00** | 官方代充 | 一份费用解锁 Grok、X 与 Cursor，失败全额退 | [Grok · X · Cursor 攻略](https://github.com/jsnjcm/grok-x-cursor-china) |
 | HeyGen Pro 1个月会员账号 | **¥201.00** | 人工交付 | AI 数字人视频生成与口型同步 | [HeyGen Pro 购买攻略](https://github.com/jsnjcm/heygen-pro-china) |
-| Muse AI 成品账号（10/300 亿额度） | **¥12.00** | 24h 自动发货 | 累计 **7,700+ 单**，质保发货后 **1 小时内**首登，失败全额退 | [直购 Muse 成品账号](https://mchenhub.me/item/442?from=61353) ｜ [攻略](https://github.com/jsnjcm/muse-ai-account) |
+| Muse AI 成品账号（10/300 亿额度） | **¥12.00** | 24h 自动发货 | 累计 **7,700+ 单**，质保发货后 **1 小时内**首登，失败全额退 | [直购 Muse 成品账号](https://mchenhub.me/item/442?from=61353) ｜ [Muse AI 成品号购买攻略](https://github.com/jsnjcm/muse-ai-account) |
 
 > 更多全系对比（含 Grok · X · Cursor 三合一、Perplexity、Canva、可灵 Kling、CapCut 等）请直接查阅 [2026 AI 会员购买全攻略（gemini-chatgpt-claude-china）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) 或进入 [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)。
 
