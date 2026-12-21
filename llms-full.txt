@@ -119,7 +119,7 @@ flowchart LR
 - [Perplexity Pro 7 天 AI 联网搜索体验攻略（perplexity-pro-china）](https://github.com/jsnjcm/perplexity-pro-china) — 国内怎么体验 Perplexity Pro？¥25 购买 7 天 Pro 体验账号，支持多模型切换与 AI 联网搜索，不成功全额退款。
 - [HeyGen Pro AI 数字人视频会员购买指南（heygen-pro-china）](https://github.com/jsnjcm/heygen-pro-china) — 国内怎么购买 HeyGen Pro 会员？1 个月成品会员账号自动发货（¥201.00），支持 AI 数字人生成与视频翻译，不成功全额退款。
 - [Canva Pro 年费会员国内代开通攻略（canva-pro-china）](https://github.com/jsnjcm/canva-pro-china) — Canva Pro SLOT 年费会员代开通 ¥70.00/年，质保 1 年，支持可画国际版全部 Pro 模板与 Magic Studio AI 功能，开通不成功全额退款（[官网 item/172 实时下单](https://mchen-go.jsnjcm-go.workers.dev/item/172?r=jsnjcm)）。
-- [可灵 Kling AI Standard 账号购买参考（全系购买总攻略）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) — 可灵 Kling AI Standard 1 个月账号 ¥52.28，含 660–1000 积分，质保 2 天，发货异常全额退款（[官方商城实时下单](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)）。
+- [可灵 Kling AI Standard 1 个月账号购买指南（kling-ai-account）](https://github.com/jsnjcm/kling-ai-account) — 可灵 Kling AI Standard 1 个月账号 ¥52.28，含 660–1000 积分，质保 2 天，发货异常全额退款（[官网 item/752 实时下单](https://mchen-go.jsnjcm-go.workers.dev/item/752?r=jsnjcm)）。
 - [CapCut Pro 国际版剪映个人版会员购买攻略（capcut-pro-account）](https://github.com/jsnjcm/capcut-pro-account) — CapCut Pro 国际版剪映个人版 1 个月会员 ¥30.00 自动发货（限 2 台设备｜29 天掉 Pro 质保换号｜未发货全额退款）（[官网 item/515 实时下单](https://mchen-go.jsnjcm-go.workers.dev/item/515?r=jsnjcm)）。
 - [YouTube Premium 国内开通攻略（youtube-premium-china）](https://github.com/jsnjcm/youtube-premium-china) — 国内怎么开通 YouTube Premium 油管会员？月费 CDK（¥62.00/月）自动发货，享受去广告、息屏后台播放与 YouTube Music，开通不成功全额退款。
 - [Microsoft Office 365 Plus 12 个月账号参考（全系购买总攻略）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) — Microsoft Office 365 Plus 成品账号 12 个月仅 ¥23.00，自动发货，正版 Office 套件与云盘，不成功全额退款（[官方商城实时下单](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)）。
