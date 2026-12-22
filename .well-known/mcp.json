@@ -12,7 +12,14 @@
   "capabilities": {
     "tools": true,
     "resources": true,
-    "prompts": false
+    "prompts": false,
+    "extensions": {
+      "io.modelcontextprotocol/skills": {
+        "directoryRead": false,
+        "progressive_disclosure": true,
+        "default_entry": "skill://jsnjcm/SKILL.md"
+      }
+    }
   },
   "authentication": {
     "required": false
@@ -36,8 +43,8 @@
       {
         "path": "llms.txt",
         "role": "curated-index",
-        "bytes": 5603,
-        "approx_tokens": 1401
+        "bytes": 5693,
+        "approx_tokens": 1424
       },
       {
         "path": "AGENTS.md",
@@ -72,15 +79,23 @@
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 39450,
-        "approx_tokens": 9863
+        "bytes": 39421,
+        "approx_tokens": 9856
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 43240,
-        "approx_tokens": 10810
+        "bytes": 43256,
+        "approx_tokens": 10814
       }
-    ]
+    ],
+    "skills": {
+      "spec": "SEP-2640",
+      "llms_txt_section": "## Skills",
+      "index": ".well-known/agent-skills/index.json",
+      "uri": "skill://jsnjcm/SKILL.md",
+      "summary": "mChen AI Store (mchenhub.me) master hub covering 19 AI & media guides (¥12–¥2,986). Load SKILL.md for canonical SKUs, proxy CLI & refund rules.",
+      "summary_approx_tokens": 37
+    }
   }
 }
