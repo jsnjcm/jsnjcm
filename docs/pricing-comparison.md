@@ -1,7 +1,7 @@
 # mChen AI Store (mchenhub.me) · Global AI Subscriptions Directory — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
-> **Last Verified**: `2026-12-22` (`2026-12-22T20:00:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T01:30:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`jsnjcm`** maintained by **mChen AI Store (mchenhub.me)**. Scope: GitHub profile navigation hub indexing all live mChen AI 军火库 (mchenhub.me) specialized AI subscription repositories and verified cross-platform pricing. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm).
 
@@ -37,6 +37,7 @@
 | 可灵 Kling AI Standard 1 个月 | **¥52.28** | 自动发货 | 660–1000 积分，48h 质保换号 | [Kling AI 购买指南](https://github.com/jsnjcm/kling-ai-account) |
 | HeyGen Pro 1 个月成品账号 | **¥201.00** | 自动/预订 | `item/544` 24h 发货，2 天质保 | [HeyGen 成品号指南](https://github.com/jsnjcm/heygen-pro-account) |
 | Perplexity Pro 7 天体验号 | **¥25.00** | 自动发货 | 多模型联网搜索体验，失败全额退 | [Perplexity 7 天攻略](https://github.com/jsnjcm/perplexity-pro-china) |
+| Microsoft Office 365 Plus 12 个月 | **¥23.00** | 自动/预订 | 最多 5 台 Windows 电脑，24h 质保换号 | [Office 365 购买指南](https://github.com/jsnjcm/microsoft-office365-account) |
 | YouTube Premium 月费 CDK | **¥62.00** | 自动发货 | 24h 自动出卡，失败全额退 | [YouTube Premium 攻略](https://github.com/jsnjcm/youtube-premium-china) |
 
 > 更多全系对比（含 Grok · X · Cursor 三合一、Perplexity、Canva、可灵 Kling、CapCut 等）请直接查阅 [2026 AI 会员购买全攻略（gemini-chatgpt-claude-china）](https://github.com/jsnjcm/gemini-chatgpt-claude-china) 或进入 [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)。

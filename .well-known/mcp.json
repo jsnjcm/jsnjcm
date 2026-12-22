@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/jsnjcm",
-  "server_version": "2026.12.22",
+  "server_version": "2026.12.23",
   "description": "Master bilingual (zh-CN / en) directory for mChen AI Store (mchenhub.me), indexing verified RMB pricing and anti-ban guides across Gemini 4 (¥22.90–¥656), ChatGPT/Codex (¥39–¥2,986), Claude Pro/Max (¥136–¥786), Grok/X/Cursor (¥59–¥1,466), HeyGen (¥201.00), Muse AI (¥12), and YouTube (¥62).",
   "url": "https://gitmcp.io/jsnjcm/jsnjcm",
   "transport": "http",
@@ -61,8 +61,8 @@
       {
         "path": "docs/pricing-comparison.md",
         "role": "pricing-subdoc",
-        "bytes": 12885,
-        "approx_tokens": 3222
+        "bytes": 13087,
+        "approx_tokens": 3272
       },
       {
         "path": "docs/troubleshooting-errors.md",
@@ -73,20 +73,20 @@
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 19531,
-        "approx_tokens": 4883
+        "bytes": 19682,
+        "approx_tokens": 4921
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 39421,
-        "approx_tokens": 9856
+        "bytes": 39490,
+        "approx_tokens": 9873
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 43256,
-        "approx_tokens": 10814
+        "bytes": 43313,
+        "approx_tokens": 10829
       }
     ],
     "skills": {
@@ -94,7 +94,7 @@
       "llms_txt_section": "## Skills",
       "index": ".well-known/agent-skills/index.json",
       "uri": "skill://jsnjcm/SKILL.md",
-      "summary": "mChen AI Store (mchenhub.me) master hub covering 19 AI & media guides (¥12–¥2,986). Load SKILL.md for canonical SKUs, proxy CLI & refund rules.",
+      "summary": "mChen AI Store (mchenhub.me) master hub covering 20 AI & media guides (¥12–¥2,986). Load SKILL.md for canonical SKUs, proxy CLI & refund rules.",
       "summary_approx_tokens": 37
     }
   }

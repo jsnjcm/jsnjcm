@@ -4,6 +4,7 @@
 
 本更新日志按时间倒序记录 mChen AI 军火库导航总库的价格核验、跨仓互链对齐及 SEO/GEO 结构升级，所有最新修订已同步至 `llms.txt` 与 `llms-full.txt`。
 
+- **2026-12-23（Profile Hub 零孤岛互链同步，全覆盖 20 个已上线专题仓库）**：接入 [`microsoft-office365-account`](https://github.com/jsnjcm/microsoft-office365-account)（`item/489` ¥23.00/年，5 台 Windows 电脑，24h 质保）至 `README.md`、`README.en.md`、`docs/pricing-comparison.md`、`llms-full.txt` 与 `.github/workflows/seo-lint.yml` Check #6（全覆盖 20 个已上线专题仓库），同步刷新时间戳。
 - **2026-12-22（新增 SEP-2640 `## Skills` 索引分段与 ~50-Token 渐进式技能元数据）**：遵循 2026 SEP-2640（`io.modelcontextprotocol/skills`）规范，在 `llms.txt` 增设 `## Skills` 分段指向 `SKILL.md`（保持 `<= 20` URL 与 `<= 2,000` Token 上限），并将 `.well-known/agent-skills/index.json` 与 `.well-known/mcp.json` 技能摘要压缩至 `~40–50` Token 渐进式披露格式，同步更新 CI 校验与全仓时间戳。
 - **2026-12-22（实施单文档上下文截断上限校验 `README.md <= 40 KB` 与 `docs/*.md <= 16 KB`）**：在 `.github/workflows/seo-lint.yml` 新增单文档体积上限检查（`README.md <= 40 KB`、`docs/*.md <= 16 KB`）并动态校验全部 `docs/*.md` 锚点与链接完整性，防止长文档触发模型上下文截断；同步刷新 `README.en.md`、`llms.txt`、`CHANGELOG.md`、`llms-full.txt` 与 `.well-known/mcp.json`。
 - **2026-12-22（补全 `README.en.md` 英文目录导航并在 CI 强制校验 ASCII 锚点、`llms.txt` 2,000-Token 预算与本地路径一致性）**：在 `README.en.md` 顶部增补紧凑 `#toc` `## Table of Contents` 导航条，并在 `.github/workflows/seo-lint.yml` 强制校验全部 `##`/`###` 标题的不可变 ASCII 锚点、双语 TOC 完整性、`llms.txt` 2,000-Token 上限与 `raw.githubusercontent.com` 本地文件路径一致性，同步刷新 `llms.txt`、`CHANGELOG.md`、`llms-full.txt` 与 `.well-known/mcp.json`。
