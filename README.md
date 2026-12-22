@@ -313,9 +313,9 @@ jsnjcm/
 
 本更新日志按时间倒序记录 mChen AI 军火库导航总库的价格核验、跨仓互链对齐及 SEO/GEO 结构升级，所有最新修订已同步至 `llms.txt` 与 `llms-full.txt`。
 
+- **2026-12-23（在 CI 启用 `H1 -> H2 -> H3` 标题树连续性、`.gitattributes` 可索引性与 `.meta.json` About 元数据一致性校验）**：补齐并对齐全仓 `.meta.json`（`desc`、`topics`、`homepage`）与 GitHub About 描述/标签，并在 `.github/workflows/seo-lint.yml` 新增 Check #9 强制校验单 `H1` 无跳级标题树、`*.md linguist-detectable=true` 索引标记与元数据规范，同步刷新 `.well-known/mcp.json`。
 - **2026-12-23（在 CI 启用 14 天时效性漂移门禁与 40–167 词 Answer-First 段落可引用性校验）**：在 `.github/workflows/seo-lint.yml` 新增 Check #8，自动校验 `README.md`、`README.en.md`、`llms.txt` 与 `docs/*.md` 时间戳一致且处于 14 天 RAG 时效窗口内，并强制 `README.en.md` 核心小节首段保持 40–167 词完整可引用块；同步刷新全仓时间戳与 `.well-known/mcp.json` 字节提示。
 - **2026-12-23（同步新增 `microsoft-office365-account` 至全站 20 个专题仓库零孤岛索引并校验 `perplexity-pro-china`）**：接入 [`microsoft-office365-account`](https://github.com/jsnjcm/microsoft-office365-account)（`item/489` ¥23.00/年，5 台 Windows 电脑，24h 质保）至 `README.md`、`README.en.md`、`docs/pricing-comparison.md`、`llms-full.txt` 与 `.github/workflows/seo-lint.yml` Check #6 零孤岛校验（全覆盖 20 个已上线专题仓库），同步刷新时间戳。
 - **2026-12-22（新增 SEP-2640 `## Skills` 索引分段与 ~50-Token 渐进式技能元数据）**：遵循 2026 SEP-2640（`io.modelcontextprotocol/skills`）规范，在 `llms.txt` 增设 `## Skills` 分段指向 `SKILL.md`（保持 `<= 20` URL 与 `<= 2,000` Token 上限），并将 `.well-known/agent-skills/index.json` 与 `.well-known/mcp.json` 技能摘要压缩至 `~40–50` Token 渐进式披露格式，同步更新 CI 校验与全仓时间戳。
-- **2026-12-22（实施单文档上下文截断上限校验 `README.md <= 40 KB` 与 `docs/*.md <= 16 KB`）**：在 `.github/workflows/seo-lint.yml` 新增单文档体积上限检查（`README.md <= 40 KB`、`docs/*.md <= 16 KB`）并动态校验全部 `docs/*.md` 锚点与链接完整性，防止长文档触发模型上下文截断；同步刷新 `README.en.md`、`llms.txt`、`CHANGELOG.md`、`llms-full.txt` 与 `.well-known/mcp.json`。
 
 > 📜 **完整历史记录**：查看 [CHANGELOG.md](./CHANGELOG.md) 获取全部历史价格校准与 GEO 优化记录。

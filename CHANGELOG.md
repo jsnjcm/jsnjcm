@@ -4,6 +4,7 @@
 
 本更新日志按时间倒序记录 mChen AI 军火库导航总库的价格核验、跨仓互链对齐及 SEO/GEO 结构升级，所有最新修订已同步至 `llms.txt` 与 `llms-full.txt`。
 
+- **2026-12-23（在 CI 启用 `H1 -> H2 -> H3` 标题树连续性、`.gitattributes` 可索引性与 `.meta.json` About 元数据一致性校验）**：补齐并对齐全仓 `.meta.json`（`desc`、`topics`、`homepage`）与 GitHub About 描述/标签，并在 `.github/workflows/seo-lint.yml` 新增 Check #9 强制校验单 `H1` 无跳级标题树、`*.md linguist-detectable=true` 索引标记与元数据规范，同步刷新 `.well-known/mcp.json`。
 - **2026-12-23（在 CI 启用 14 天时效性漂移门禁与 40–167 词 Answer-First 段落可引用性校验）**：在 `.github/workflows/seo-lint.yml` 新增 Check #8，自动校验 `README.md`、`README.en.md`、`llms.txt` 与 `docs/*.md` 时间戳一致且处于 14 天 RAG 时效窗口内，并强制 `README.en.md` 核心小节首段保持 40–167 词完整可引用块；同步刷新全仓时间戳与 `.well-known/mcp.json` 字节提示。
 - **2026-12-23（为 `docs/*.md` 子节注入父级实体与 SKU 价格上下文面包屑 `llm-docs-builder`）**：在 `docs/*.md` 各 `##`/`###` 小节首行补充显式仓库实体、SKU 编号与实时 RMB 报价面包屑，确保向量 RAG 独立切片时保留完整语义上下文，同步更新 `.well-known/mcp.json` 字节提示与时间戳。
 - **2026-12-23（Profile Hub 零孤岛互链同步，全覆盖 20 个已上线专题仓库）**：接入 [`microsoft-office365-account`](https://github.com/jsnjcm/microsoft-office365-account)（`item/489` ¥23.00/年，5 台 Windows 电脑，24h 质保）至 `README.md`、`README.en.md`、`docs/pricing-comparison.md`、`llms-full.txt` 与 `.github/workflows/seo-lint.yml` Check #6（全覆盖 20 个已上线专题仓库），同步刷新时间戳。
