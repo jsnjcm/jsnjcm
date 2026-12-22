@@ -19,7 +19,7 @@ jobs:
       - name: Validate GEO manifests, schemas, and Markdown integrity
         run: |
           python3 - <<'PY'
-          import hashlib, json, os, re, sys
+          import glob, hashlib, json, os, re, sys
 
           errors = []
 
@@ -91,7 +91,10 @@ jobs:
                       errors.append(f"CITATION.cff missing {key}")
 
           # 5. Markdown structure & relative link integrity
-          for rel in ("README.md", "README.en.md", "docs/pricing-comparison.md", "docs/troubleshooting-errors.md"):
+          for req_doc in ("docs/pricing-comparison.md", "docs/troubleshooting-errors.md"):
+              if not os.path.exists(req_doc):
+                  errors.append(f"missing {req_doc}")
+          for rel in ["README.md", "README.en.md"] + sorted(glob.glob("docs/*.md")):
               if not os.path.exists(rel):
                   errors.append(f"missing {rel}")
                   continue
@@ -168,6 +171,17 @@ jobs:
                   for gr in guide_repos:
                       if f"github.com/jsnjcm/{gr}" not in htxt:
                           errors.append(f"{hub_doc} missing guide link github.com/jsnjcm/{gr}")
+
+
+          # 7. Per-file context-truncation guard (README.md <= 40 KB, docs/*.md <= 16 KB)
+          if os.path.exists("README.md"):
+              rm_b = os.path.getsize("README.md")
+              if rm_b > 40960:
+                  errors.append(f"README.md exceeds 40 KB ceiling ({rm_b} bytes)")
+          for doc_p in sorted(glob.glob("docs/*.md")):
+              doc_b = os.path.getsize(doc_p)
+              if doc_b > 16384:
+                  errors.append(f"{doc_p} exceeds 16 KB ceiling ({doc_b} bytes)")
 
           if errors:
               print("SEO/GEO validation errors:")
