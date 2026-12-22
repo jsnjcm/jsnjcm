@@ -61,14 +61,14 @@
       {
         "path": "docs/pricing-comparison.md",
         "role": "pricing-subdoc",
-        "bytes": 13087,
-        "approx_tokens": 3272
+        "bytes": 13643,
+        "approx_tokens": 3411
       },
       {
         "path": "docs/troubleshooting-errors.md",
         "role": "troubleshooting-subdoc",
-        "bytes": 8938,
-        "approx_tokens": 2235
+        "bytes": 9926,
+        "approx_tokens": 2482
       },
       {
         "path": "README.en.md",
