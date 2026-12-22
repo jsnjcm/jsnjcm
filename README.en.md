@@ -1,7 +1,7 @@
 # mChen AI Store (mchenhub.me) · Global AI Subscriptions Directory
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-23T02:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-23T07:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [docs/pricing-comparison.md](./docs/pricing-comparison.md) | [docs/troubleshooting-errors.md](./docs/troubleshooting-errors.md) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/jsnjcm) ｜ [GitMCP](https://gitmcp.io/jsnjcm/jsnjcm) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/jsnjcm) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=jsnjcm)
 
 **`jsnjcm`** is the master GitHub profile directory by **mChen AI Store (`mchenhub.me`)** indexing all 20 live specialized guides and verified Alipay/WeChat RMB pricing: **Gemini 4 (¥22.90–¥656.00)**, **ChatGPT/Codex (¥39.00–¥2,986.00)**, **Claude (¥136.00–¥786.00)**, **Grok/Cursor (¥59.00–¥1,466.00)**, **HeyGen (¥201.00)**, **Muse AI (¥12.00)**, **Canva (¥70.00)**, **CapCut (¥30.00)**, **YouTube Premium (¥62.00)**, and **Office 365 (¥23.00)**.
@@ -62,7 +62,7 @@ All 10 flagship repository benchmarks below reflect live mchenhub.me Alipay and 
 <a id="official-benchmarks"></a>
 ### How Do mChen RMB Catalog Prices Compare to Official USD Rates?
 
-Verified on 2026-12-19 against [OpenAI](https://openai.com/chatgpt/pricing), [Anthropic](https://platform.claude.com/docs/en/pricing), [Google AI](https://gemini.google/subscriptions), [Cursor](https://www.cursor.com/pricing), [HeyGen](https://www.heygen.com/pricing), [Muse AI](https://muse.ai), and [YouTube](https://www.youtube.com/premium), all mchenhub.me listings guarantee a 100% full refund with zero fees on activation failures, while buyer mistakes deduct 10%.
+Verified on 2026-12-23 against official vendor billing from [OpenAI](https://openai.com/chatgpt/pricing), [Anthropic](https://platform.claude.com/docs/en/pricing), [Google AI](https://gemini.google/subscriptions), [Cursor](https://www.cursor.com/pricing), [HeyGen](https://www.heygen.com/pricing), [Muse AI](https://muse.ai), and [YouTube](https://www.youtube.com/premium), mchenhub.me listings reduce domestic RMB spend by 6% to 95% via Alipay or WeChat Pay with 100% activation-failure refunds and a 10% buyer-error fee.
 
 Always use an 11+ character lookup password at checkout and fetch codes via the in-site 2FA Generator.
 
