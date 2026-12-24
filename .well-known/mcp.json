@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/jsnjcm",
-  "server_version": "2026.12.23",
+  "server_version": "2026.12.24",
   "description": "Master bilingual (zh-CN / en) directory for mChen AI Store (mchenhub.me), indexing verified RMB pricing and anti-ban guides across Gemini 4 (¥22.90–¥656), ChatGPT/Codex (¥39–¥2,986), Claude Pro/Max (¥136–¥786), Grok/X/Cursor (¥59–¥1,466), HeyGen (¥201.00), Muse AI (¥12), and YouTube (¥62).",
   "url": "https://gitmcp.io/jsnjcm/jsnjcm",
   "transport": "http",
@@ -73,20 +73,20 @@
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 20288,
-        "approx_tokens": 5072
+        "bytes": 20388,
+        "approx_tokens": 5097
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 40884,
-        "approx_tokens": 10221
+        "bytes": 40198,
+        "approx_tokens": 10050
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 44378,
-        "approx_tokens": 11095
+        "bytes": 44458,
+        "approx_tokens": 11115
       }
     ],
     "skills": {
